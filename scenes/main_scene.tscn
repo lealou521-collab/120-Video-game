@@ -1,0 +1,45 @@
+[gd_scene format=3 uid="uid://6dul0tmth5dw"]
+
+[ext_resource type="Texture2D" uid="uid://df684kqwkc2ef" path="res://assets/Background/Hagey Hall.jpg" id="1_7ykc4"]
+[ext_resource type="Script" uid="uid://7qr8c8pi1g5a" path="res://main_scene.gd" id="1_pu3yx"]
+[ext_resource type="PackedScene" uid="uid://dr63n6ab73pkg" path="res://assets/Sprite/character.tscn" id="2_pu3yx"]
+[ext_resource type="PackedScene" uid="uid://c5lnn6i3y35rr" path="res://scenes/dialogue_ui.tscn" id="3_gubc5"]
+
+[node name="Main Scene" type="Node2D" unique_id=956872831]
+script = ExtResource("1_pu3yx")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=879232422]
+layer = -1
+
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer" unique_id=541792234]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_7ykc4")
+
+[node name="CanvasLayer2" type="CanvasLayer" parent="." unique_id=452922159]
+layer = -1
+
+[node name="Control" type="Control" parent="CanvasLayer2" unique_id=982363553]
+layout_mode = 3
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 0
+
+[node name="Character" parent="CanvasLayer2/Control" unique_id=212107181 instance=ExtResource("2_pu3yx")]
+unique_name_in_owner = true
+position = Vector2(-202, 2)
+scale = Vector2(0.39, 0.39)
+
+[node name="Dialogue UI" parent="CanvasLayer2" unique_id=1311287659 instance=ExtResource("3_gubc5")]
+unique_name_in_owner = true
+offset_left = 126.0
+offset_top = 770.0
+offset_right = 126.0
+offset_bottom = 770.0

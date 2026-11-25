@@ -1,0 +1,66 @@
+[gd_scene format=3 uid="uid://c5lnn6i3y35rr"]
+
+[ext_resource type="Theme" uid="uid://drv3mjdgvdcbk" path="res://resources/new_theme.tres" id="1_6q285"]
+[ext_resource type="Script" uid="uid://dfs46okvg6uws" path="res://scenes/dialogue_ui.gd" id="2_e6usr"]
+[ext_resource type="Texture2D" uid="uid://qkoroiryxmi" path="res://resources/download (1).png" id="2_jx1sv"]
+
+[node name="Dialogue UI" type="Control" unique_id=1311287659]
+layout_mode = 3
+anchors_preset = 0
+theme = ExtResource("1_6q285")
+script = ExtResource("2_e6usr")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1986899405]
+
+[node name="Dialogue box" type="PanelContainer" parent="CanvasLayer" unique_id=213422748]
+custom_minimum_size = Vector2(0, 130)
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 0
+
+[node name="DialogueLine" type="RichTextLabel" parent="CanvasLayer/Dialogue box" unique_id=727731969]
+unique_name_in_owner = true
+layout_mode = 2
+theme = ExtResource("1_6q285")
+bbcode_enabled = true
+text = "line of [wave]dialogue
+"
+
+[node name="Name Box" type="PanelContainer" parent="CanvasLayer" unique_id=1243245075]
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_top = -179.0
+offset_right = 300.0
+offset_bottom = -129.0
+grow_vertical = 0
+
+[node name="SpeakerName" type="Label" parent="CanvasLayer/Name Box" unique_id=448975786]
+unique_name_in_owner = true
+layout_mode = 2
+text = "ARTS"
+
+[node name="Control" type="Control" parent="CanvasLayer" unique_id=1618732833]
+layout_mode = 3
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -40.0
+offset_top = -40.0
+grow_horizontal = 0
+grow_vertical = 0
+
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer/Control" unique_id=1066525255]
+layout_mode = 0
+offset_left = 23.999998
+offset_top = -19.999998
+offset_right = 456.0
+offset_bottom = 412.0
+rotation = 1.5707964
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("2_jx1sv")
