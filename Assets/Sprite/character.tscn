@@ -1,12 +1,13 @@
 [gd_scene format=3 uid="uid://dr63n6ab73pkg"]
 
-[ext_resource type="Texture2D" uid="uid://bmc1dqxqp1m2u" path="res://Assets/Sprite/download.png" id="1_agfs1"]
-[ext_resource type="Script" uid="uid://doruujag1x7oc" path="res://Programs/character.gd" id="1_o62he"]
+[ext_resource type="Script" uid="uid://doruujag1x7oc" path="res://assets/Sprite/character.gd" id="1_o62he"]
+[ext_resource type="Texture2D" uid="uid://cinuht8xl4kv5" path="res://assets/Sprite/arts_dpt.png" id="2_bgrim"]
 
 [node name="Character" type="Node2D" unique_id=212107181]
 script = ExtResource("1_o62he")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=626464334]
 unique_name_in_owner = true
-position = Vector2(568, 353)
-texture = ExtResource("1_agfs1")
+position = Vector2(505, -617)
+scale = Vector2(0.7324219, 0.7360908)
+texture = ExtResource("2_bgrim")
