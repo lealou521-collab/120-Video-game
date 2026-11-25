@@ -1,0 +1,9 @@
+[
+	{"speaker": "ARTS" , "text": "MmMamaA eEveRry SAatUurDday I CcaNn hEeAar yoOoOur soOouUthHerRn-"},
+	{"goto": "post_choice"},
+	{"speaker": "ARTS", "text":"Hello"},
+	{"anchor": "post_choice"},
+	{"speaker": "ARTS", "text": "ok"}
+	
+	
+]
