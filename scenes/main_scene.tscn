@@ -12,6 +12,7 @@ script = ExtResource("1_x6ack")
 layer = -1
 
 [node name="TextureRect" type="TextureRect" parent="CanvasLayer" unique_id=541792234]
+unique_name_in_owner = true
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
@@ -39,7 +40,3 @@ scale = Vector2(1.305, 1.305)
 
 [node name="Dialogue UI" parent="CanvasLayer2" unique_id=1311287659 instance=ExtResource("4_maf8m")]
 unique_name_in_owner = true
-offset_left = 126.0
-offset_top = 770.0
-offset_right = 126.0
-offset_bottom = 770.0

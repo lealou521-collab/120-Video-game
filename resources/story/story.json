@@ -1,9 +1,28 @@
 [
+	{"location": "Hagey Hall"},
 	{"speaker": "ARTS" , "text": "MmMamaA eEveRry SAatUurDday I CcaNn hEeAar yoOoOur soOouUthHerRn-"},
-	{"goto": "post_choice"},
-	{"speaker": "ARTS", "text":"Hello"},
-	{"anchor": "post_choice"},
-	{"speaker": "ARTS", "text": "ok"}
+	{"choices":
+		[
+			{"text": "Oh sorry I didn't mean to interrupt!","goto":"first_choice"},
+			{"text": "Sorry I heard something from outside and I wanted to check it out.", "goto":"second_choice"},
+			{"text": "What song is that? *his cover is unrecognizable to the original version*", "goto":"third_choice"}
+		]
+		},
+	{"anchor": "first_choice"},
+	{"speaker": "ARTS", "text":"Heh it's alright, just warming up my chords."},
+	{"speaker": "ARTS", "text":"What'd you think?"},
+	{"goto":"end"},
 	
+	{"anchor": "second_choice"},
+	{"speaker": "ARTS", "text":"Heh it's alright, just warming up my chords."},
+	{"speaker": "ARTS", "text":"What'd you think?"},
+	{"goto":"end"},
 	
+	{"anchor": "third_choice"},
+	{"speaker": "ARTS", "text": "Pink Pony Club duhh. It's lesbian visibility week next week so I gotta prepare something for my class."},
+	{"goto":"end"},
+	
+	{"anchor" : "end"},
+	{"speaker": "ARTS", "text": ":3"},
+	{"next_scene":"university_map", "transition":"fade"}
 ]

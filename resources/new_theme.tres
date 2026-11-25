@@ -1,7 +1,13 @@
 [gd_resource type="Theme" format=3 uid="uid://drv3mjdgvdcbk"]
 
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_3gjcu"]
+bg_color = Color(1, 1, 1, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_6ev3c"]
+bg_color = Color(0.16062862, 0.16062862, 0.16062856, 1)
+
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_njptv"]
-content_margin_left = 0.0
+content_margin_left = 14.0
 content_margin_top = 0.0
 content_margin_right = 0.0
 content_margin_bottom = 0.0
@@ -15,5 +21,9 @@ corner_radius_bottom_left = 3
 corner_detail = 5
 
 [resource]
+Button/colors/font_color = Color(0, 0, 0, 1)
+Button/styles/normal = SubResource("StyleBoxFlat_3gjcu")
+Button/styles/pressed = SubResource("StyleBoxFlat_6ev3c")
 PanelContainer/styles/panel = SubResource("StyleBoxFlat_njptv")
 RichTextLabel/font_sizes/normal_font_size = 25
+VBoxContainer/constants/separation = 40

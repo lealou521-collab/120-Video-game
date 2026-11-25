@@ -1,5 +1,6 @@
 extends Node2D
 
+@onready var background = %TextureRect
 @onready var character = %Character
 @onready var dialogue_ui = %"Dialogue UI"
 
@@ -10,14 +11,18 @@ var dialogue_lines : Array = []
 # Called when the node enters the scene tree for the first time.
 func _ready():
 	#load dialogue
-	dialogue_lines = load_dialog("res://resources/story/story.json")
+	dialogue_lines = load_dialog("res://Resources/story/story.json")
 	#Process first line of dialogue
 	dialogue_index = 0
+	dialogue_ui.choice_selected.connect(_on_choice_selected)
+
 	process_current_line()
 
 
 func _input(event):
-	if event.is_action_pressed("next_line"):
+	var line = dialogue_lines[dialogue_index]
+	var has_choices = line.has("choices")
+	if event.is_action_pressed("next_line") and not has_choices:
 		if dialogue_index < len(dialogue_lines) - 1:
 			dialogue_index += 1
 			process_current_line()
@@ -25,6 +30,16 @@ func _input(event):
 
 func process_current_line():
 	var line = dialogue_lines[dialogue_index]
+	#Check if we need to change the location
+	if line.has("location"):
+		#Change the background
+		var background_file = "res://Assets/Background/" + line["location"] +".jpg"
+		background.texture = load(background_file)
+		#Proceed to next line without waiting for user input
+		dialogue_index += 1
+		process_current_line()
+		return
+	
 	#check if this is a goto command
 	if line.has("goto"):
 		dialogue_index =  get_anchor_position(line["goto"])
@@ -37,10 +52,15 @@ func process_current_line():
 		process_current_line()
 		return
 	
-	#reading line of dialogue
-	var character_name = Character.get_enum_from_string(line["speaker"])
-	dialogue_ui.change_line(character_name, line["text"])
-	#character.change_character(character_name)
+	if line.has("choices"):
+		#display choices
+		dialogue_ui.display_choices(line["choices"])
+		
+	else:
+		#reading line of dialogue
+		var character_name = Character.get_enum_from_string(line["speaker"])
+		dialogue_ui.change_line(character_name, line["text"])
+		#character.change_character(character_name)
 
 func get_anchor_position(anchor: String):
 	#Find the anchor entry with matching name
@@ -69,3 +89,8 @@ func load_dialog(file_path):
 		printerr("Error: Failed to parse JSON from file: ", file_path)
 	
 	return json_content
+
+
+func _on_choice_selected(anchor : String):
+	dialogue_index = get_anchor_position(anchor)
+	process_current_line()
