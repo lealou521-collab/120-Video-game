@@ -13,7 +13,6 @@ config_version=5
 config/name="CHE120 Final Project"
 run/main_scene="uid://6dul0tmth5dw"
 config/features=PackedStringArray("4.7", "GL Compatibility")
-config/icon="res://icon.svg"
 
 [display]
 

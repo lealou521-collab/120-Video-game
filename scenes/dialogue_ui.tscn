@@ -1,14 +1,14 @@
 [gd_scene format=3 uid="uid://c5lnn6i3y35rr"]
 
-[ext_resource type="Theme" uid="uid://drv3mjdgvdcbk" path="res://resources/new_theme.tres" id="1_6q285"]
-[ext_resource type="Script" uid="uid://dfs46okvg6uws" path="res://scenes/dialogue_ui.gd" id="2_e6usr"]
-[ext_resource type="Texture2D" uid="uid://qkoroiryxmi" path="res://resources/download (1).png" id="2_jx1sv"]
+[ext_resource type="Theme" uid="uid://drv3mjdgvdcbk" path="res://Resources/new_theme.tres" id="1_3gjcu"]
+[ext_resource type="Script" uid="uid://dfs46okvg6uws" path="res://Programs/dialogue_ui.gd" id="2_ethgc"]
+[ext_resource type="Texture2D" uid="uid://qkoroiryxmi" path="res://Resources/download (1).png" id="3_xl4hb"]
 
 [node name="Dialogue UI" type="Control" unique_id=1311287659]
 layout_mode = 3
 anchors_preset = 0
-theme = ExtResource("1_6q285")
-script = ExtResource("2_e6usr")
+theme = ExtResource("1_3gjcu")
+script = ExtResource("2_ethgc")
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1986899405]
 
@@ -24,7 +24,7 @@ grow_vertical = 0
 [node name="DialogueLine" type="RichTextLabel" parent="CanvasLayer/Dialogue box" unique_id=727731969]
 unique_name_in_owner = true
 layout_mode = 2
-theme = ExtResource("1_6q285")
+theme = ExtResource("1_3gjcu")
 bbcode_enabled = true
 text = "line of [wave]dialogue
 "
@@ -63,4 +63,4 @@ offset_right = 456.0
 offset_bottom = 412.0
 rotation = 1.5707964
 scale = Vector2(0.1, 0.1)
-texture = ExtResource("2_jx1sv")
+texture = ExtResource("3_xl4hb")

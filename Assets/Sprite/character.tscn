@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://dr63n6ab73pkg"]
 
 [ext_resource type="Texture2D" uid="uid://bmc1dqxqp1m2u" path="res://Assets/Sprite/download.png" id="1_agfs1"]
-[ext_resource type="Script" uid="uid://doruujag1x7oc" path="res://Assets/Sprite/character.gd" id="1_o62he"]
+[ext_resource type="Script" uid="uid://doruujag1x7oc" path="res://Programs/character.gd" id="1_o62he"]
 
 [node name="Character" type="Node2D" unique_id=212107181]
 script = ExtResource("1_o62he")
