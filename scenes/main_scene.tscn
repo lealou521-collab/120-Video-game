@@ -35,8 +35,8 @@ grow_vertical = 0
 
 [node name="Character" parent="CanvasLayer2/Control" unique_id=212107181 instance=ExtResource("3_6ev3c")]
 unique_name_in_owner = true
-position = Vector2(-750, -710)
-scale = Vector2(1.305, 1.305)
+position = Vector2(-190, 0)
+scale = Vector2(0.35, 0.35)
 
 [node name="Dialogue UI" parent="CanvasLayer2" unique_id=1311287659 instance=ExtResource("4_maf8m")]
 unique_name_in_owner = true
