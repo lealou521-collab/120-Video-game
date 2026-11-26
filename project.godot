@@ -14,6 +14,10 @@ config/name="CHE120 Final Project"
 run/main_scene="uid://6dul0tmth5dw"
 config/features=PackedStringArray("4.7", "GL Compatibility")
 
+[autoload]
+
+SceneManager="*uid://co3c1cli1ggrb"
+
 [display]
 
 window/stretch/mode="canvas_items"

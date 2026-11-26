@@ -5,7 +5,7 @@ const CHARACTER_DETAILS: Dictionary = {
 	Name.ARTS: {
 		"name": "ARTS",
 		"gender": "male",
-		"sprite_frames":preload("res://Assets/Sprite/download.png")
+		"sprite_frames":preload("res://Assets/Sprite/arts_dpt.png")
 	}
 }
 

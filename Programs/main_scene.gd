@@ -4,6 +4,8 @@ extends Node2D
 @onready var character = %Character
 @onready var dialogue_ui = %"Dialogue UI"
 
+var transition_effect: String = "fade"
+var dialogue_file: String = "res://Resources/story/story.json"
 var dialogue_index : int = 0
 var dialogue_lines : Array = []
 
@@ -11,11 +13,12 @@ var dialogue_lines : Array = []
 # Called when the node enters the scene tree for the first time.
 func _ready():
 	#load dialogue
-	dialogue_lines = load_dialog("res://Resources/story/story.json")
+	dialogue_lines = load_dialogue(dialogue_file)
 	#Process first line of dialogue
 	dialogue_index = 0
 	dialogue_ui.choice_selected.connect(_on_choice_selected)
-
+	SceneManager.transition_out_completed.connect(_on_transition_out_completed)
+	SceneManager.transition_in_completed.connect(_on_transition_in_completed)
 	process_current_line()
 
 
@@ -30,6 +33,15 @@ func _input(event):
 
 func process_current_line():
 	var line = dialogue_lines[dialogue_index]
+	
+	#Check if this is the end of our scene
+	if line.has("next_scene"):
+		var next_scene = line["next_scene"]
+		dialogue_file = "res://Resources/story/" + next_scene + ".json" if !next_scene.is_empty() else ""
+		transition_effect = line.get("transition","fade")
+		SceneManager.transition_out(transition_effect)
+		return
+	
 	#Check if we need to change the location
 	if line.has("location"):
 		#Change the background
@@ -71,7 +83,7 @@ func get_anchor_position(anchor: String):
 	printerr("Error: Could not find anchor:" + anchor)
 	return null
 
-func load_dialog(file_path):
+func load_dialogue(file_path):
 	# Check if file exists
 	if not FileAccess.file_exists(file_path):
 		printerr("Error: File does not exist: ", file_path)
@@ -90,7 +102,23 @@ func load_dialog(file_path):
 	
 	return json_content
 
-
 func _on_choice_selected(anchor : String):
 	dialogue_index = get_anchor_position(anchor)
+	process_current_line()
+
+func _on_transition_out_completed():
+	#load new dialogue
+	if !dialogue_file.is_empty():
+		dialogue_lines = load_dialogue(dialogue_file)
+		dialogue_index = 0
+		var first_line = dialogue_lines[dialogue_index]
+		if first_line.has["location"]:
+			background.texture = load("res://Assets/Background/") + first_line["location"] + ".jpg"
+			dialogue_index += 1
+		SceneManager.transition_in(transition_effect)
+	else:
+		print("end") #link back to university map etc
+
+func _on_transition_in_completed():
+	#process new dialogue
 	process_current_line()

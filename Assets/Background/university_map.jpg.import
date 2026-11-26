@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bmc1dqxqp1m2u"
-path="res://.godot/imported/download.png-1f58a03c7021f5d91d33fb644a883221.ctex"
+uid="uid://dtrlg611nmqmc"
+path="res://.godot/imported/university_map.jpg-787f10f4ca94b6deb97bcb5794463926.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/Sprite/download.png"
-dest_files=["res://.godot/imported/download.png-1f58a03c7021f5d91d33fb644a883221.ctex"]
+source_file="res://Assets/Background/university_map.jpg"
+dest_files=["res://.godot/imported/university_map.jpg-787f10f4ca94b6deb97bcb5794463926.ctex"]
 
 [params]
 
