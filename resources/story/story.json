@@ -24,5 +24,5 @@
 	
 	{"anchor" : "end"},
 	{"speaker": "ARTS", "text": ":3"},
-	{"next_scene":"university_map", "transition":"fade"}
+	{"next_scene":"story2", "transition":"slide"}
 ]

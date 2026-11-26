@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="CHE120 Final Project"
-run/main_scene="uid://6dul0tmth5dw"
+run/main_scene="uid://drhpe5xr1jsms"
 config/features=PackedStringArray("4.7", "GL Compatibility")
 
 [autoload]

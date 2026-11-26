@@ -19,7 +19,7 @@ func _ready():
 	dialogue_ui.choice_selected.connect(_on_choice_selected)
 	SceneManager.transition_out_completed.connect(_on_transition_out_completed)
 	SceneManager.transition_in_completed.connect(_on_transition_in_completed)
-	process_current_line()
+	SceneManager.transition_in()
 
 
 func _input(event):
@@ -87,11 +87,13 @@ func load_dialogue(file_path):
 	# Check if file exists
 	if not FileAccess.file_exists(file_path):
 		printerr("Error: File does not exist: ", file_path)
+		return []
 	#Open the file
 	var file = FileAccess.open(file_path, FileAccess.READ)
 	#failing in opening file
 	if file == null:
 		printerr("Error: Failed to open file: ", file_path)
+		return []
 	#read the content as text
 	var content = file.get_as_text()
 	#parse json and transform into array
@@ -99,6 +101,7 @@ func load_dialogue(file_path):
 	#checking if there's content in json file
 	if json_content == null:
 		printerr("Error: Failed to parse JSON from file: ", file_path)
+		return []
 	
 	return json_content
 
@@ -112,8 +115,9 @@ func _on_transition_out_completed():
 		dialogue_lines = load_dialogue(dialogue_file)
 		dialogue_index = 0
 		var first_line = dialogue_lines[dialogue_index]
-		if first_line.has["location"]:
-			background.texture = load("res://Assets/Background/") + first_line["location"] + ".jpg"
+		
+		if first_line.has("location"):
+			background.texture = load("res://Assets/Background/" + first_line["location"] + ".jpg")
 			dialogue_index += 1
 		SceneManager.transition_in(transition_effect)
 	else:

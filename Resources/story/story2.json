@@ -1,6 +1,6 @@
 [
-	{"location": "university_map"},
-	{"next_scene":"", "transition":"fade"}
+	{"location": "Map 2"},
+	{"speaker": "ARTS", "text": ";P"}
 	
 	
 ]

@@ -31,6 +31,9 @@ func transition_out(effect: String = "fade"):
 			_slide_out()
 		_:
 			_fade_out()
+
+func transition_in(effect : String = "fade"):
+	match effect:
 		"fade":
 			_fade_in()
 		
@@ -41,8 +44,7 @@ func transition_out(effect: String = "fade"):
 
 func _fade_out():
 	transition_rect.position = Vector2.ZERO
-	transition_rect.modulate.a = 1
-	transition_rect.z_index = 999
+	transition_rect.modulate.a = 0
 	transition_rect.visible = true
 	
 	var tween = create_tween()
@@ -52,8 +54,7 @@ func _fade_out():
 
 func _fade_in():
 	transition_rect.position = Vector2.ZERO
-	transition_rect.modulate.a = 999
-	transition_rect.z_index = 0
+	transition_rect.modulate.a = 1
 	transition_rect.visible = true
 	
 	var tween = create_tween()
@@ -74,7 +75,7 @@ func _slide_out():
 	var tween = create_tween()
 	tween.tween_property(transition_rect, "position:x", 0, transition_time)
 	tween.tween_callback(func():
-		transition_in_completed.emit()
+		transition_out_completed.emit()
 	)
 
 func _slide_in():
@@ -91,3 +92,6 @@ func _slide_in():
 		transition_rect.visible = false
 		transition_in_completed.emit()
 	)
+
+func change_scene(path :String):
+	get_tree().change_scene_to_file(path)

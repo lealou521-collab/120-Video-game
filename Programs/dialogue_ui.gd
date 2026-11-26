@@ -13,6 +13,8 @@ var current_visible_characters : int = 0
 func _ready():
 	#Hide choice list until choice moment
 	choice_list.hide()
+	dialogue_line.text = ""
+	speaker_name. text = ""
 
 func change_line(character_name: Character.Name, line : String):
 	speaker_name.text = Character.CHARACTER_DETAILS[character_name]["name"]

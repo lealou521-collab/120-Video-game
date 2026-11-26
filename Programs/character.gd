@@ -2,6 +2,7 @@ extends Node2D
 @onready var sprite = %Sprite2D
 
 func _ready():
+	##MAKE CHARACTER FADE IN (previous tut)
 	pass
 
 #func change_character(character_name : Character.Name, is_talking : bool = true):

@@ -1,0 +1,64 @@
+[gd_scene format=3 uid="uid://drhpe5xr1jsms"]
+
+[ext_resource type="Script" uid="uid://cs4hwo4mpjk5g" path="res://Scenes/title_screen.gd" id="1_4gxqj"]
+[ext_resource type="Texture2D" uid="uid://b3ot8bxvf6jya" path="res://Assets/Background/title_screen.jpg" id="1_klylv"]
+[ext_resource type="Theme" uid="uid://drv3mjdgvdcbk" path="res://Resources/new_theme.tres" id="2_p3fck"]
+
+[node name="TitleScreen" type="Node2D" unique_id=1309015564]
+script = ExtResource("1_4gxqj")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1463987667]
+
+[node name="TitleScreen" type="TextureRect" parent="CanvasLayer" unique_id=1940993971]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 2.000001
+offset_top = -65.0
+offset_right = 770.0
+offset_bottom = 507.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.61, 0.61)
+texture = ExtResource("1_klylv")
+
+[node name="CanvasLayer2" type="CanvasLayer" parent="." unique_id=675851390]
+
+[node name="CenterContainer" type="CenterContainer" parent="CanvasLayer2" unique_id=1795184319]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer2/CenterContainer" unique_id=1676305673]
+layout_mode = 2
+theme_override_constants/separation = 30
+
+[node name="Title" type="RichTextLabel" parent="CanvasLayer2/CenterContainer/VBoxContainer" unique_id=974931153]
+custom_minimum_size = Vector2(600, 200)
+layout_mode = 2
+theme = ExtResource("2_p3fck")
+theme_override_constants/shadow_offset_x = 10
+theme_override_constants/shadow_offset_y = 5
+theme_override_constants/outline_size = 10
+theme_override_font_sizes/normal_font_size = 50
+text = "UW Dating Sim"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer2/CenterContainer/VBoxContainer" unique_id=1699240474]
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="NewGameButton" type="Button" parent="CanvasLayer2/CenterContainer/VBoxContainer/VBoxContainer" unique_id=1536344816]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+text = "New Game"
+
+[node name="QuitButton" type="Button" parent="CanvasLayer2/CenterContainer/VBoxContainer/VBoxContainer" unique_id=827998534]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+text = "Quit"
