@@ -55,6 +55,15 @@ func process_current_line():
 		process_current_line()
 		return
 	
+	#check if we need to return to Map/Home Screen
+	#Fix transition from Scene to Home screen
+	if line.has("Home Screen"):
+		#Direct to UW_Map
+		transition_effect = line.get("transition","fade")
+		SceneManager.transition_out(transition_effect)
+		SceneManager.change_scene("res://Scenes/UW_Map.tscn")
+		return
+	
 	#check if this is a goto command
 	if line.has("goto"):
 		dialogue_index =  get_anchor_position(line["goto"])

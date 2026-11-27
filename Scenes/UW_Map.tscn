@@ -1,0 +1,78 @@
+[gd_scene format=3 uid="uid://djln0vvycn0o7"]
+
+[ext_resource type="Texture2D" uid="uid://dwb3ben3gdenj" path="res://Assets/Background/UW_Map.jpg" id="1_sxig5"]
+[ext_resource type="Theme" uid="uid://bpwpfsxaof2de" path="res://Map Theme.tres" id="2_tuyib"]
+
+[node name="UwMap" type="Node2D" unique_id=35478919]
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=413215789]
+
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer" unique_id=2099189601]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -358.0
+offset_top = -323.0
+offset_right = 3690.0
+offset_bottom = 2709.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.395, 0.395)
+texture = ExtResource("1_sxig5")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="CanvasLayer" unique_id=1162445044]
+
+[node name="Button" type="Button" parent="CanvasLayer/CanvasLayer" unique_id=1598449931]
+custom_minimum_size = Vector2(100, 60)
+offset_left = 456.0
+offset_top = 421.0
+offset_right = 556.0
+offset_bottom = 481.0
+theme = ExtResource("2_tuyib")
+text = "DC"
+
+[node name="Button2" type="Button" parent="CanvasLayer/CanvasLayer" unique_id=1511378780]
+custom_minimum_size = Vector2(100, 60)
+offset_left = 168.0
+offset_top = 464.0
+offset_right = 268.0
+offset_bottom = 524.0
+theme = ExtResource("2_tuyib")
+text = "E7"
+
+[node name="Button3" type="Button" parent="CanvasLayer/CanvasLayer" unique_id=1605580716]
+custom_minimum_size = Vector2(100, 60)
+offset_left = 461.0
+offset_top = 159.0
+offset_right = 561.0
+offset_bottom = 219.0
+theme = ExtResource("2_tuyib")
+text = "EV3"
+
+[node name="Button4" type="Button" parent="CanvasLayer/CanvasLayer" unique_id=1751717221]
+custom_minimum_size = Vector2(100, 60)
+offset_left = 646.0
+offset_top = 334.0
+offset_right = 746.0
+offset_bottom = 394.0
+theme = ExtResource("2_tuyib")
+text = "MC"
+
+[node name="Button5" type="Button" parent="CanvasLayer/CanvasLayer" unique_id=875905156]
+custom_minimum_size = Vector2(100, 60)
+offset_left = 826.0
+offset_top = 349.0
+offset_right = 926.0
+offset_bottom = 409.0
+theme = ExtResource("2_tuyib")
+text = "SLC"
+
+[node name="Button6" type="Button" parent="CanvasLayer/CanvasLayer" unique_id=577171314]
+custom_minimum_size = Vector2(100, 60)
+offset_left = 312.0
+offset_top = 202.0
+offset_right = 412.0
+offset_bottom = 262.0
+theme = ExtResource("2_tuyib")
+text = "HH
+"

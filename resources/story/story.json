@@ -79,10 +79,19 @@
 		]
 		},
 	{"anchor":"insulted"},
-	{"speaker": "ARTS", "text":"Someone clearly doesn't know the cultural history behind vibrato."},
-	{"next_scene":"story2", "transition":"fade"},
+	{"speaker": "ARTS", "text":"Someone clearly doesn't know the cultural history behind vibrato.", "goto":"end"},
 	
 	{"anchor" : "end"},
 	{"speaker": "ARTS", "text": "Well if you ever wanted to practice singing together hit me up. I loooovvvee an audience. *winks*"},
-	{"next_scene":"story2", "transition":"fade"}
+	{"choices":
+		[
+			{"text": "Home Screen","goto":"Map"},
+			{"text":"Continue", "goto":"Continue"}
+		]
+		},
+	{"anchor": "Map"},
+	{"Home Screen": "UW_Map", "transition":"fade"},
+	
+	{"anchor":"Continue"},
+	{"next_scene":"story2", "transition": "fade"}
 ]
