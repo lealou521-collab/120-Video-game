@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://6dul0tmth5dw"]
 
 [ext_resource type="Script" uid="uid://7qr8c8pi1g5a" path="res://Programs/main_scene.gd" id="1_x6ack"]
-[ext_resource type="Texture2D" uid="uid://df684kqwkc2ef" path="res://Assets/Background/Hagey Hall.jpg" id="2_iacmt"]
+[ext_resource type="Texture2D" uid="uid://7hts2ld77lh4" path="res://Assets/Background/Arts Hall Back.jpg" id="2_x6ack"]
 [ext_resource type="PackedScene" uid="uid://dr63n6ab73pkg" path="res://Assets/Sprite/character.tscn" id="3_6ev3c"]
 [ext_resource type="PackedScene" uid="uid://c5lnn6i3y35rr" path="res://Scenes/dialogue_ui.tscn" id="4_maf8m"]
 
@@ -16,9 +16,14 @@ unique_name_in_owner = true
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
+offset_left = -28.0
+offset_top = -183.0
+offset_right = 2820.0
+offset_bottom = 2169.0
 grow_horizontal = 2
 grow_vertical = 2
-texture = ExtResource("2_iacmt")
+scale = Vector2(0.305, 0.305)
+texture = ExtResource("2_x6ack")
 
 [node name="CanvasLayer2" type="CanvasLayer" parent="." unique_id=452922159]
 layer = -1

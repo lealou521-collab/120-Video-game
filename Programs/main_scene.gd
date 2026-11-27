@@ -26,9 +26,12 @@ func _input(event):
 	var line = dialogue_lines[dialogue_index]
 	var has_choices = line.has("choices")
 	if event.is_action_pressed("next_line") and not has_choices:
-		if dialogue_index < len(dialogue_lines) - 1:
-			dialogue_index += 1
-			process_current_line()
+		if dialogue_ui.animate_text:
+			dialogue_ui.skip_text_animation()
+		else:
+			if dialogue_index < len(dialogue_lines) - 1:
+				dialogue_index += 1
+				process_current_line()
 
 
 func process_current_line():

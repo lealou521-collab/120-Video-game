@@ -4,13 +4,37 @@ extends Node
 const CHARACTER_DETAILS: Dictionary = {
 	Name.ARTS: {
 		"name": "ARTS",
-		"gender": "male",
 		"sprite_frames":preload("res://Assets/Sprite/arts_dpt.png")
+	},
+	Name.ENV: {
+		"name": "ENV",
+		"sprite_frames":preload("res://Assets/Sprite/environmental_dpt.png")
+	},
+	Name.ENG: {
+		"name": "ENG",
+		"sprite_frames":preload("res://Assets/Sprite/engineering_dpt.png")
+	},
+	Name.MATH: {
+		"name": "MATH",
+		"sprite_frames":preload("res://Assets/Sprite/math_dpt.png")
+	},
+	Name.SCI: {
+		"name": "SCI",
+		"sprite_frames":preload("res://Assets/Sprite/science_dpt.png")
+	},
+	Name.HEALTH: {
+		"name": "HEALTH",
+		"sprite_frames":preload("res://Assets/Sprite/health_dpt.png")
 	}
 }
 
 enum Name {
-	ARTS
+	ARTS,
+	ENV,
+	ENG,
+	SCI,
+	MATH,
+	HEALTH
 }
 
 static func get_enum_from_string(string_value: String) -> int:

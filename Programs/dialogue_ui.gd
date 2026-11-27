@@ -8,6 +8,8 @@ const ChoiceButtonScene = preload("res://Programs/button.tscn")
 @onready var speaker_name = %SpeakerName
 @onready var choice_list = %ChoiceList
 
+const ANIMATION_SPEED : int = 30
+var animate_text : bool = false
 var current_visible_characters : int = 0
 
 func _ready():
@@ -16,10 +18,25 @@ func _ready():
 	dialogue_line.text = ""
 	speaker_name. text = ""
 
+func _process(delta):
+	if animate_text:
+		if dialogue_line.visible_ratio < 1:
+			dialogue_line.visible_ratio += (1.0/dialogue_line.text.length()) * (ANIMATION_SPEED * delta)
+			current_visible_characters = dialogue_line.visible_characters
+		else:
+			animate_text = false
+		
+
 func change_line(character_name: Character.Name, line : String):
 	speaker_name.text = Character.CHARACTER_DETAILS[character_name]["name"]
 	current_visible_characters = 0
 	dialogue_line.text = line
+	dialogue_line.visible_characters = 0
+	# Start text animation
+	animate_text = true
+
+func skip_text_animation():
+	dialogue_line.visible_ratio = 1
 
 func display_choices(choices : Array):
 	#Clear exisiting choices
