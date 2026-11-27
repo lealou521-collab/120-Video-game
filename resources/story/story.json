@@ -45,6 +45,10 @@
 	{"speaker": "ARTS", "text":"Let me teach you some scales sometime!"},
 	{"goto":"pronouns"},
 	
+	{"anchor":"singer"},
+	{"speaker": "ARTS", "text":"Oooooooo I've always needed an ensemble"},
+	{"goto":"pronouns"},
+	
 	{"anchor":"pronouns"},
 	{"speaker": "ARTS", "text":"..."},
 	{"speaker": "ARTS", "text":"What are your pronouns by the way?"},
