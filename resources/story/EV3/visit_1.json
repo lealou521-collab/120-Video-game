@@ -1,6 +1,6 @@
 [
 	{"location": "EV3 Close up"},
-	{"text": "You're walking by EV3 and see a girl sprinkling seeds into one of the planters."},
+	{"speaker": "EV3", "text": "You're walking by EV3 and see a girl sprinkling seeds into one of the planters."},
 	{"choices":
 		[
 			{"text": "Hey, what are you doing?", "goto": "first_choice"},

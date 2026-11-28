@@ -34,7 +34,7 @@ enum Name {
 	ENG,
 	SCI,
 	MATH,
-	HEALTH
+	HEALTH,
 }
 
 static func get_enum_from_string(string_value: String) -> int:
