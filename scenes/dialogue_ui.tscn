@@ -93,3 +93,16 @@ layout_mode = 2
 
 [node name="FirstChoice" parent="CenterContainer/ChoiceList" unique_id=548465628 instance=ExtResource("4_ethgc")]
 layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=849771081]
+custom_minimum_size = Vector2(0, 180)
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 0
+
+[node name="TextureRect" type="TextureRect" parent="HBoxContainer" unique_id=835832083]
+layout_mode = 2

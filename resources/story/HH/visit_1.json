@@ -35,9 +35,9 @@
 	{"anchor":"resume"},
 	{"choices":
 		[
-			{"text": "Sometimes like in the shower","goto":"not qualified"},
-			{"text": "Not really", "goto":"not qualified"},
-			{"text": "I'm a professional singer.", "goto":"singer"}
+			{"text": "Sometimes like in the shower","goto":"not qualified", "affection":{"ARTS":1}},
+			{"text": "Not really", "goto":"not qualified", "affection":{"ARTS":1}},
+			{"text": "I'm a professional singer.", "goto":"singer", "affection":{"ARTS":1}}
 		]
 		},
 	
@@ -75,7 +75,7 @@
 		[
 			{"text": "It was fantastic","goto":"compliment"},
 			{"text": "Pretty good.", "goto":"compliment"},
-			{"text": "Never pick up the mic again.", "goto":"insulted"}
+			{"text": "Never pick up the mic again.", "goto":"insulted", "affection":{"ARTS":-1}}
 		]
 		},
 	{"anchor":"insulted"},

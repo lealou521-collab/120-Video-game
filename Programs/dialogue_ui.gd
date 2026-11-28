@@ -1,6 +1,6 @@
 extends Control
 
-signal choice_selected
+signal choice_selected 
 #Preload the player choice scene
 const ChoiceButtonScene = preload("res://Programs/button.tscn")
 
@@ -16,7 +16,7 @@ func _ready():
 	#Hide choice list until choice moment
 	choice_list.hide()
 	dialogue_line.text = ""
-	speaker_name. text = ""
+	speaker_name.text = ""
 
 func _process(delta):
 	if animate_text:
@@ -50,11 +50,11 @@ func display_choices(choices : Array):
 		#Add button to choice container
 		choice_list.add_child(choice_button)
 		#Attach signal to button
-		choice_button.pressed.connect(_on_choice_button_pressed.bind(choice["goto"]))
+		choice_button.pressed.connect(_on_choice_button_pressed.bind(choice))
 	
 	#Show the choice list
 	choice_list.show()
 
-func _on_choice_button_pressed(anchor:String):
-	choice_selected.emit(anchor)
+func _on_choice_button_pressed(choice : Dictionary):
+	choice_selected.emit(choice)
 	choice_list.hide()

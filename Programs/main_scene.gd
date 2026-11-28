@@ -15,6 +15,7 @@ var dialogue_lines : Array = []
 func _ready():
 	if !SceneManager.next_dialogue_file.is_empty():
 		dialogue_file = SceneManager.next_dialogue_file
+		SceneManager.next_dialogue_file = ""
 	#load dialogue
 	dialogue_lines = load_dialogue(dialogue_file)
 	#Process first line of dialogue
@@ -22,7 +23,6 @@ func _ready():
 	dialogue_ui.choice_selected.connect(_on_choice_selected)
 	SceneManager.transition_out_completed.connect(_on_transition_out_completed)
 	SceneManager.transition_in_completed.connect(_on_transition_in_completed)
-	SceneManager.transition_in()
 
 
 func _input(event):
@@ -123,8 +123,14 @@ func load_dialogue(file_path):
 	
 	return json_content
 
-func _on_choice_selected(anchor : String):
-	dialogue_index = get_anchor_position(anchor)
+func _on_choice_selected(choice : Dictionary):
+	#Get affection changes from .json file
+	var affection_changes = choice.get("affection",{})
+	#Apply affection changes
+	for character in affection_changes:
+		var amount = affection_changes[character]
+		AffectionManager.change_affection(character, amount)
+	dialogue_index = get_anchor_position(choice["goto"])
 	process_current_line()
 
 func _on_transition_out_completed():
@@ -139,8 +145,7 @@ func _on_transition_out_completed():
 			dialogue_index += 1
 		SceneManager.transition_in(transition_effect)
 	else:
-		print("end") #link back to university map etc
+		SceneManager.change_scene("res://Scenes/UW_Map.tscn") #link back to university map etc
 
 func _on_transition_in_completed():
-	#process new dialogue
 	process_current_line()

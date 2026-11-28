@@ -38,6 +38,8 @@ func _on_HH_pressed():
 func select_location(location: String):
 	# Record the visit
 	var visit_number = LocationManager.visit_location(location)
+	if visit_number == -1:
+		return
 	# Determine which dialogue file to load
 	var dialogue_path = ""
 	match location:

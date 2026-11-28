@@ -9,6 +9,7 @@ var transition_layer: CanvasLayer
 var transition_rect: ColorRect
 var transition_time: float = 0.5
 var next_dialogue_file: String = ""
+var changing_scene := false
 
 func _ready() -> void:
 	transition_layer = CanvasLayer.new()
@@ -95,4 +96,9 @@ func _slide_in():
 	)
 
 func change_scene(path :String):
+	changing_scene = true
 	get_tree().change_scene_to_file(path)
+	await get_tree().scene_changed
+	await get_tree().process_frame
+	changing_scene = true
+	transition_in()
