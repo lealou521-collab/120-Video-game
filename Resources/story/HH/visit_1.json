@@ -93,5 +93,5 @@
 	{"Home Screen": "UW_Map", "transition":"fade"},
 	
 	{"anchor":"Continue"},
-	{"next_scene":"story2", "transition": "fade"}
+	{"next_scene":"visit_2", "transition": "fade", "building": "HH"}
 ]

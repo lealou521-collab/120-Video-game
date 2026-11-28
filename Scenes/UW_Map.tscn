@@ -1,9 +1,11 @@
 [gd_scene format=3 uid="uid://djln0vvycn0o7"]
 
 [ext_resource type="Texture2D" uid="uid://dwb3ben3gdenj" path="res://Assets/Background/UW_Map.jpg" id="1_sxig5"]
+[ext_resource type="Script" uid="uid://iweuvqgnm5dx" path="res://Scenes/uw_map.gd" id="1_tuyib"]
 [ext_resource type="Theme" uid="uid://bpwpfsxaof2de" path="res://Map Theme.tres" id="2_tuyib"]
 
 [node name="UwMap" type="Node2D" unique_id=35478919]
+script = ExtResource("1_tuyib")
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=413215789]
 
@@ -22,7 +24,8 @@ texture = ExtResource("1_sxig5")
 
 [node name="CanvasLayer" type="CanvasLayer" parent="CanvasLayer" unique_id=1162445044]
 
-[node name="Button" type="Button" parent="CanvasLayer/CanvasLayer" unique_id=1598449931]
+[node name="DC" type="Button" parent="CanvasLayer/CanvasLayer" unique_id=1598449931]
+unique_name_in_owner = true
 custom_minimum_size = Vector2(100, 60)
 offset_left = 456.0
 offset_top = 421.0
@@ -31,16 +34,8 @@ offset_bottom = 481.0
 theme = ExtResource("2_tuyib")
 text = "DC"
 
-[node name="Button2" type="Button" parent="CanvasLayer/CanvasLayer" unique_id=1511378780]
-custom_minimum_size = Vector2(100, 60)
-offset_left = 168.0
-offset_top = 464.0
-offset_right = 268.0
-offset_bottom = 524.0
-theme = ExtResource("2_tuyib")
-text = "E7"
-
-[node name="Button3" type="Button" parent="CanvasLayer/CanvasLayer" unique_id=1605580716]
+[node name="EV3" type="Button" parent="CanvasLayer/CanvasLayer" unique_id=1605580716]
+unique_name_in_owner = true
 custom_minimum_size = Vector2(100, 60)
 offset_left = 461.0
 offset_top = 159.0
@@ -49,7 +44,18 @@ offset_bottom = 219.0
 theme = ExtResource("2_tuyib")
 text = "EV3"
 
-[node name="Button4" type="Button" parent="CanvasLayer/CanvasLayer" unique_id=1751717221]
+[node name="E7" type="Button" parent="CanvasLayer/CanvasLayer" unique_id=1511378780]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(100, 60)
+offset_left = 168.0
+offset_top = 464.0
+offset_right = 268.0
+offset_bottom = 524.0
+theme = ExtResource("2_tuyib")
+text = "E7"
+
+[node name="MC" type="Button" parent="CanvasLayer/CanvasLayer" unique_id=1751717221]
+unique_name_in_owner = true
 custom_minimum_size = Vector2(100, 60)
 offset_left = 646.0
 offset_top = 334.0
@@ -58,7 +64,8 @@ offset_bottom = 394.0
 theme = ExtResource("2_tuyib")
 text = "MC"
 
-[node name="Button5" type="Button" parent="CanvasLayer/CanvasLayer" unique_id=875905156]
+[node name="SLC" type="Button" parent="CanvasLayer/CanvasLayer" unique_id=875905156]
+unique_name_in_owner = true
 custom_minimum_size = Vector2(100, 60)
 offset_left = 826.0
 offset_top = 349.0
@@ -67,7 +74,8 @@ offset_bottom = 409.0
 theme = ExtResource("2_tuyib")
 text = "SLC"
 
-[node name="Button6" type="Button" parent="CanvasLayer/CanvasLayer" unique_id=577171314]
+[node name="HH" type="Button" parent="CanvasLayer/CanvasLayer" unique_id=577171314]
+unique_name_in_owner = true
 custom_minimum_size = Vector2(100, 60)
 offset_left = 312.0
 offset_top = 202.0

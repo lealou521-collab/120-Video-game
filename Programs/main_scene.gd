@@ -1,17 +1,20 @@
 extends Node2D
 
+##Loads main scene default 2D layer before hurt cutting to transformed layer from .json
 @onready var background = %TextureRect
 @onready var character = %Character
 @onready var dialogue_ui = %"Dialogue UI"
 
 var transition_effect: String = "fade"
-var dialogue_file: String = "res://Resources/story/story.json"
+var dialogue_file: String = ""
 var dialogue_index : int = 0
 var dialogue_lines : Array = []
 
 
 # Called when the node enters the scene tree for the first time.
 func _ready():
+	if !SceneManager.next_dialogue_file.is_empty():
+		dialogue_file = SceneManager.next_dialogue_file
 	#load dialogue
 	dialogue_lines = load_dialogue(dialogue_file)
 	#Process first line of dialogue
@@ -39,8 +42,9 @@ func process_current_line():
 	
 	#Check if this is the end of our scene
 	if line.has("next_scene"):
+		var building = line["building"]
 		var next_scene = line["next_scene"]
-		dialogue_file = "res://Resources/story/" + next_scene + ".json" if !next_scene.is_empty() else ""
+		dialogue_file = "res://Resources/story/" + building + "/" + next_scene + ".json" if !next_scene.is_empty() else ""
 		transition_effect = line.get("transition","fade")
 		SceneManager.transition_out(transition_effect)
 		return
@@ -58,6 +62,7 @@ func process_current_line():
 	#check if we need to return to Map/Home Screen
 	#Fix transition from Scene to Home screen
 	if line.has("Home Screen"):
+		dialogue_file = ""
 		#Direct to UW_Map
 		transition_effect = line.get("transition","fade")
 		SceneManager.transition_out(transition_effect)
@@ -83,8 +88,9 @@ func process_current_line():
 	else:
 		#reading line of dialogue
 		var character_name = Character.get_enum_from_string(line["speaker"])
+		# Switch character sprite
+		character.change_character(character_name)
 		dialogue_ui.change_line(character_name, line["text"])
-		#character.change_character(character_name)
 
 func get_anchor_position(anchor: String):
 	#Find the anchor entry with matching name

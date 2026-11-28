@@ -12,7 +12,7 @@ func _on_new_game_button_pressed():
 	SceneManager.transition_out()
 
 func _on_transition_out_completed():
-	SceneManager.change_scene("res://Scenes/main_scene.tscn")
+	SceneManager.change_scene("res://Scenes/UW_Map.tscn")
 
 func _on_quit_button_pressed():
 	get_tree().quit()
