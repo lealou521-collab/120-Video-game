@@ -1,0 +1,97 @@
+[
+	{"location": "Arts Hall Back"},
+	{"speaker": "ARTS" , "text": "MmMamaA eEveRry SAatUurDday I CcaNn hEeAar yoOoOur soOouUthHerRn-"},
+	{"choices": 
+		[
+			{"text": "Oh sorry I didn't mean to interrupt!","goto":"first_choice"},
+			{"text": "Sorry I heard something from outside and I wanted to check it out.", "goto":"second_choice"},
+			{"text": "What song is that? *his cover is unrecognizable to the original version*", "goto":"third_choice"}
+		]
+		},
+	{"anchor": "first_choice"},
+	{"speaker": "ARTS", "text":"Heh it's alright, just warming up my chords."},
+	{"speaker": "ARTS", "text":"What'd you think?"},
+	{"goto":"first_and_second"},
+	
+	{"anchor": "second_choice"},
+	{"speaker": "ARTS", "text":"Heh it's alright, just warming up my chords."},
+	{"speaker": "ARTS", "text":"What'd you think?"},
+	{"goto":"first_and_second"},
+	
+	{"anchor": "third_choice"},
+	{"speaker": "ARTS", "text": "Pink Pony Club duhh. It's lesbian visibility week next week so I gotta prepare something for my class."},
+	
+	{"anchor": "first_and_second"},
+	{"choices":
+		[
+			{"text": "It was great!","goto":"compliment"},
+			{"text": "I didn't hear the whole thing so I don't know...", "goto":"seranade"}
+		]
+		},
+	{"anchor":"compliment"},
+	{"speaker": "ARTS", "text":"You're too kind! Do you sing?"},
+	{"goto":"resume"},
+	
+	{"anchor":"resume"},
+	{"choices":
+		[
+			{"text": "Sometimes like in the shower","goto":"not qualified"},
+			{"text": "Not really", "goto":"not qualified"},
+			{"text": "I'm a professional singer.", "goto":"singer"}
+		]
+		},
+	
+	{"anchor":"not qualified"},
+	{"speaker": "ARTS", "text":"Let me teach you some scales sometime!"},
+	{"goto":"pronouns"},
+	
+	{"anchor":"singer"},
+	{"speaker": "ARTS", "text":"Oooooooo I've always needed an ensemble"},
+	{"goto":"pronouns"},
+	
+	{"anchor":"pronouns"},
+	{"speaker": "ARTS", "text":"..."},
+	{"speaker": "ARTS", "text":"What are your pronouns by the way?"},
+	{"choices":
+		[
+			{"text": "She/Her","goto":"satisfied"},
+			{"text": "They/Them", "goto":"judgemental"},
+			{"text": "He/Him", "goto":"satisfied"}
+		]
+		},
+	{"anchor":"satisfied"},
+	{"speaker": "ARTS", "text":"Heh nice just wanna stay respectful you know"},
+	{"goto":"end"},
+	
+	{"anchor":"judgemental"},
+	{"speaker": "ARTS", "text":"Oh, heh, didn't see that coming."},
+	{"speaker": "ARTS", "text":"Just wanna stay respectful you know"},
+	{"goto":"end"},
+	
+	{"anchor":"seranade"},
+	{"speaker": "ARTS", "text":"If you insist (Sings the entire song from the top)"},
+	{"speaker": "ARTS", "text":"How about now?"},
+	{"choices":
+		[
+			{"text": "It was fantastic","goto":"compliment"},
+			{"text": "Pretty good.", "goto":"compliment"},
+			{"text": "Never pick up the mic again.", "goto":"insulted"}
+		]
+		},
+	{"anchor":"insulted"},
+	{"speaker": "ARTS", "text":"Someone clearly doesn't know the cultural history behind vibrato.", "goto":"end"},
+	
+	{"anchor" : "end"},
+	{"speaker": "ARTS", "text": "Well if you ever wanted to practice singing together hit me up. I loooovvvee an audience. *winks*"},
+	{"choices":
+		[
+			{"text": "Home Screen","goto":"Map"},
+			{"text":"Continue", "goto":"Continue"}
+		]
+		},
+	{"anchor": "Map"},
+	{"Home Screen": "UW_Map", "transition":"fade"},
+	
+	{"anchor":"Continue"},
+	{"next_scene":"story2", "transition": "fade"}
+]

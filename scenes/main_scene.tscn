@@ -1,9 +1,9 @@
 [gd_scene format=3 uid="uid://6dul0tmth5dw"]
 
 [ext_resource type="Script" uid="uid://7qr8c8pi1g5a" path="res://Programs/main_scene.gd" id="1_x6ack"]
-[ext_resource type="Texture2D" uid="uid://7hts2ld77lh4" path="res://Assets/Background/Arts Hall Back.jpg" id="2_x6ack"]
-[ext_resource type="PackedScene" uid="uid://dr63n6ab73pkg" path="res://Assets/Sprite/character.tscn" id="3_6ev3c"]
-[ext_resource type="PackedScene" uid="uid://c5lnn6i3y35rr" path="res://Scenes/dialogue_ui.tscn" id="4_maf8m"]
+[ext_resource type="Texture2D" uid="uid://7hts2ld77lh4" path="res://assets/Background/Arts Hall Back.jpg" id="2_x6ack"]
+[ext_resource type="PackedScene" uid="uid://dr63n6ab73pkg" path="res://assets/Sprite/character.tscn" id="3_6ev3c"]
+[ext_resource type="PackedScene" uid="uid://c5lnn6i3y35rr" path="res://scenes/dialogue_ui.tscn" id="4_maf8m"]
 
 [node name="Main Scene" type="Node2D" unique_id=956872831]
 script = ExtResource("1_x6ack")
