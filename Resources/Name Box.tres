@@ -1,0 +1,13 @@
+[gd_resource type="Theme" format=3 uid="uid://dsim1aqiry7cy"]
+
+[ext_resource type="FontFile" uid="uid://b7eh54p7etmyd" path="res://Resources/Modernnotes-Regular.otf" id="1_m8s17"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_e6kqw"]
+content_margin_left = 100.0
+bg_color = Color(0.3137255, 0, 0.44313726, 0.6784314)
+
+[resource]
+Label/colors/font_color = Color(0.93333334, 0.8901961, 0.6901961, 1)
+Label/font_sizes/font_size = 50
+Label/fonts/font = ExtResource("1_m8s17")
+PanelContainer/styles/panel = SubResource("StyleBoxFlat_e6kqw")

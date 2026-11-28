@@ -1,0 +1,4 @@
+[gd_resource type="Theme" format=3 uid="uid://br0otn0cbc0v"]
+
+[resource]
+RichTextLabel/font_sizes/normal_font_size = 40

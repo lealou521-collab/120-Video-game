@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" uid="uid://cs4hwo4mpjk5g" path="res://Scenes/title_screen.gd" id="1_4gxqj"]
 [ext_resource type="Texture2D" uid="uid://b3ot8bxvf6jya" path="res://Assets/Background/title_screen.jpg" id="1_klylv"]
-[ext_resource type="Theme" uid="uid://drv3mjdgvdcbk" path="res://Resources/new_theme.tres" id="2_p3fck"]
+[ext_resource type="Theme" uid="uid://br0otn0cbc0v" path="res://title_theme.tres" id="3_4gxqj"]
 
 [node name="TitleScreen" type="Node2D" unique_id=1309015564]
 script = ExtResource("1_4gxqj")
@@ -38,7 +38,7 @@ theme_override_constants/separation = 30
 [node name="Title" type="RichTextLabel" parent="CanvasLayer2/CenterContainer/VBoxContainer" unique_id=974931153]
 custom_minimum_size = Vector2(600, 200)
 layout_mode = 2
-theme = ExtResource("2_p3fck")
+theme = ExtResource("3_4gxqj")
 theme_override_constants/shadow_offset_x = 10
 theme_override_constants/shadow_offset_y = 5
 theme_override_constants/outline_size = 10
