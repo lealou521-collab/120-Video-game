@@ -1,5 +1,5 @@
 [
-  {"location": "E7"},
+  {"location": "E7_inside"},
   {"choices": [
 	{"text": "Hey, is it okay if I study here too?", "goto": "study_here"},
 	{"text": "Hey are you using both whiteboards?", "goto": "whiteboards"},
@@ -11,11 +11,11 @@
   {"choices": [
 	{"text": "Sorry, *sits down, unpacks items*", "goto": "sat_down"}
   ]},
-  {"anchor": "sat_down"},
+   {"anchor": "sat_down"},
+  {"speaker": "ENG", "text": "*Goes back to filling up the whiteboard*"},
   {"choices": [
 	{"text": "What you writing?", "goto": "writing"}
   ]},
-
   {"anchor": "whiteboards"},
   {"speaker": "ENG", "text": "*Turns around slightly annoyed* Does it look like I'm using the other one?"},
   {"choices": [
@@ -124,12 +124,7 @@
   {"goto": "wrap_up"},
 
   {"anchor": "wrap_up"},
-  {"speaker": "ENG", "text": "I have to get back to work. It was nice meeting you..."},
-  {"choices": [
-	{"text": "y/n", "goto": "nice_meeting"}
-  ]},
-  {"anchor": "nice_meeting"},
-  {"speaker": "ENG", "text": "Nice meeting you y/n"},
+  {"speaker": "ENG", "text": "I have to get back to work. It was nice meeting you."},
   {"goto": "end"},
 
   {"anchor": "end"}
