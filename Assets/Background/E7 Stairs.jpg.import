@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cyns5q5kn85k"
-path="res://.godot/imported/E7 Stairs.jpg-fc73dfaec5c48e785309cea4642806b9.ctex"
+path="res://.godot/imported/E7 Stairs.jpg-00906705bcf48fd2ad86a94e8939fe43.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/Background/E7 Stairs.jpg"
-dest_files=["res://.godot/imported/E7 Stairs.jpg-fc73dfaec5c48e785309cea4642806b9.ctex"]
+source_file="res://assets/Background/E7 Stairs.jpg"
+dest_files=["res://.godot/imported/E7 Stairs.jpg-00906705bcf48fd2ad86a94e8939fe43.ctex"]
 
 [params]
 

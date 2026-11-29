@@ -1,6 +1,124 @@
 [
 	{"location": "DC Front"},
-	{"speaker": "SCI", "text": ";P"},
+	{"speaker": "SCI", "text": "*You heard there was an orientation event for science outside DC, you quickly run over to check it out...*"},
+	{"speaker": "SCI", "text": "*An orientation leader comes up to you.*"},
+	{"speaker": "SCI", "text": "Hey! What's your name?"},
+	{"choices":
+		[
+			{"text": "[y/n]", "goto": "neutral"},
+			{"text": "Who are you?", "goto": "neutral"},
+			{"text": "Can you move? I'm trying to get to the booth.", "goto": "move"}
+		]},
 	
-	{"Home Screen": "UW_Map"}
+	{"anchor": "move"},
+	{"speaker": "SCI", "text": "Um.. okay."},
+	{"goto": "end"},
+	
+	{"anchor": "neutral"},
+	{"speaker": "SCI", "text": "I'm Joules, I'm helping out this year for orientation. Ask me whatever."},
+	{"choices": 
+		[
+			{"text": "What are labs like?", "goto": "labs"},
+			{"text": "How're the professors?", "goto": "professors"},
+			{"text": "Is this your co-op?", "goto": "coop"}
+		]},
+		
+	{"anchor": "labs"},
+	{"speaker": "SCI", "text": "They're okay... like the biology labs can get super gross."},
+	{"speaker": "SCI", "text": "But, oh my God there's a Starbucks in STC. So like sweet treat after :P"},
+	{"choices": 
+		[
+			{"text": "Ooooh love Starbucks, what's your favourite drink?", "goto": "fav_drink"},
+			{"text": "Oh I don't drink coffee :c", "goto": "no_coffee"}
+		]
+		},
+		
+	{"anchor": "professors"},
+	{"speaker": "SCI", "text": "Chill, all the general physics professors are sooo mad they're teaching baby physics instead of some quantum bs."},
+	{"choices": 
+		[	
+			{"text": "What! What do they do?", "goto": "prof_story"},
+			{"text": "Ugh, that's so stupid.", "goto": "prof_story"}
+		]
+		},
+
+	{"anchor": "coop"},
+	{"speaker": "SCI", "text": "Uh yeah... So what? Science co-ops are line non-existent okay."},
+	{"goto": "end"},
+	
+	{"anchor": "fav_drink"},
+	{"speaker": "SCI", "text": "Ube! We should got there someime."},
+	{"speaker": "SCI", "text": "You know, so you can like get used to everything."},
+	{"goto": "invite_choices"},
+	
+	{"anchor": "no_coffee"},
+	{"speaker": "SCI", "text": "That's okay. They have pastries–I'll get you one sometime :3"},
+	{"goto": "invite_choices"},
+		
+	{"anchor": "invite_choices"},
+	{"choices": 
+		[
+			{"text": "That sounds fun! Let's do it.", "goto": "compliment"},
+			{"text": "If I see you around I'll say hi :]", "goto": "compliment"},
+			{"text": "I'm good.", "goto": "end"}
+		]
+		},
+	
+	{"anchor": "compliment"},
+	{"speaker": "SCI", "text": "Yay! I love your outfit by the way."},
+	{"speaker": "SCI", "text": "*You have no distinguishable features, but the compliment feels nice."},
+	{"choices":
+		[
+			{"text": "Thanks!", "goto": "end"}
+		]
+		},
+		
+	{"anchor": "prof_story"},
+	{"speaker": "SCI", "text": "One of them kept telling us we were stupid and to ask someone smarter instead of asking him questions."},
+	{"speaker": "SCI", "text": "Like you're the professor , hello. ;-;"},
+	{"choices": 
+		[
+			{"text": "Well, he's wrong, you seem super smart.", "goto": "thanks"},
+			{"text": "He's so rude >:C I'm sorry about that.", "goto": "rude"},
+			{"text": "Well maybe he's right.", "goto": "hes_right"}
+		]
+		},
+		
+	{"anchor": "thanks"},
+	{"speaker": "SCI", "text": "Aw, thanks! You too."},
+	{"goto": "end"},
+	
+	{"anchor": "rude"},
+	{"speaker": "SCI", "text": "It's whatever. At least it's over now :P"},
+	{"goto": "end"},
+	
+	{"anchor": "hes_right"},
+	{"speaker": "SCI", "text": "Oh."},
+	{"goto": "end"},
+	
+	{"anchor" : "end"},
+	{"speaker": "SCI", "text": "*phone buzzing* Oh! I gotta take this, it was nice meeting you."},
+	{"choices":
+		[
+			{"text": "Home Screen","goto":"Map"},
+			{"text":"Continue", "goto":"Continue"}
+		]
+		},
+	{"anchor": "Map"},
+	{"Home Screen": "UW_Map", "transition":"fade"},
+	
+	{"anchor":"Continue"},
+	{"next_scene":"visit_2", "transition": "fade", "building": "DC"}
+	
+	
+		
+	
+	
+	
+	
+	
+	
+	
+	
+	
 ]

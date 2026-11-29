@@ -1,6 +1,6 @@
 [
 	{"location": "EV3 Close up"},
-	{"speaker": "ENV", "text": "You're walking by EV3 and see a girl sprinkling seeds into one of the planters."},
+	{"speaker": "ENV", "text": "*You're walking by EV3 and see a girl sprinkling seeds into one of the planters.*"},
 	{"choices":
 		[
 			{"text": "Hey, what are you doing?", "goto": "first_choice"},
@@ -35,26 +35,32 @@
 		},
 		
 	{"anchor": "flowers_native?"},
-	{"text": "+1 affection!"},
 	{"speaker": "ENV", "text": "Tons! I'm planting Woodland Strawberries and Butterfly Milkweed."},
 	{"speaker": "ENV", "text": "Our campus is way too brutalist."},
 	{"goto": "further_qns"},
 	
 	{"anchor": "rip_out"},
 	{"speaker": "ENV", "text": "Well native flowers are a protected species so they can't *smiles*"},
+	{"goto": "after_rip"},
+	
+	{"anchor": "after_rip"},
+	{"choices":
+		[
+			{"text": "Haha, True. What flowers are native?", "goto": "flowers_native?"}
+		]
+		},
 	
 	{"anchor": "ugly"},
 	{"speaker": "ENV", "text": "*Irritated* Mother nature doesn't make mistakes. Lawn grass isn't the epitome of beauty." },
-	{"text": "-1 affection"},
+	{"goto": "end"},
 	
 	{"anchor": "shovel"},
-	{"text": "+1 affection!"},
 	{"speaker": "ENV", "text": "I know right I'm just trying to help out in whatever way I can. And if planting flowers is the first step I'll do it!"},
 	{"goto": "fc_choices"},
 	
 	{"anchor": "irritated"},
-	{"text": "-1 affection"},
 	{"speaker": "ENV", "text": "*Irritated* If you want to live on a sad depressing campus be my guest. I'd rather be happy than a robot for capitalism."},
+	{"goto": "end"},
 	
 	{"anchor": "further_qns"},
 	{"choices":
@@ -65,13 +71,19 @@
 		},
 	
 	{"anchor": "forage"},
-	{"text": "+1 affection"},
 	{"speaker": "ENV", "text": "All the time! There's so many chestnut trees here one time I gathered about 40 nuts in one afternoon."},
 	{"goto": "forage_qns"},
 	
 	{"anchor": "geese"},
-	{"text": "-1 affection"},
-	{"speaker": "*Her mood sours* This campus was actually built on a natural geese migration path so it's not their fault they flock here. We are in their way not the other way around."},
+	{"speaker": "ENV", "text": "*Her mood sours* This campus was actually built on a natural geese migration path so it's not their fault they flock here. We are in their way not the other way around."},
+	{"goto": "post_mood"},
+	
+	{"anchor": "post_mood"},
+	{"choices": 
+		[
+			{"text": "Yeah... so uh, do you go foraging?", "goto": "forage"}
+		]
+		},
 	
 	{"anchor": "forage_qns"},
 	{"choices":
@@ -83,15 +95,14 @@
 		},
 		
 	{"anchor": "eat"},
-	{"text": "+1 affection"},
 	{"speaker": "ENV", "text": "Oh my god there's so many factors. We should go together sometime and I'll teach you!"},
+	{"goto": "end"},
 	
 	{"anchor": "gross"},
-	{"text": "-1 affection"},
 	{"speaker": "ENV", "text": "Mother nature gives back to us. If you don't want her gifts then suit yourself."},
+	{"goto": "end"},
 	
 	{"anchor": "gardening"},
-	{"text": "+1 affection"},
 	{"speaker": "ENV", "text": "Gardening! I'm terrible with plants :c I keep killing my succulents."},
 	{"goto": "garden_choices"},
 	
@@ -104,11 +115,12 @@
 		},
 		
 	{"anchor": "basics"},
-	{"text": "+1 affection"},
-	{"speaker": "ENV", "text": "I would love that ^^"},
+	{"speaker": "ENV", "text": "I would love that!"},
+	{"goto": "end"},
 	
 	{"anchor": "no_garden"},
-	{"speaker": "Heh, maybe not. I'll leave it to the gardening centres."},
+	{"speaker": "ENV", "text": "Heh, maybe not. I'll leave it to the gardening centres."},
+	{"goto": "end"},
 	
 	{"anchor" : "end"},
 	{"speaker": "ENV", "text": "*checks pocket watch* I really lost track of time! I've got to get to class now–it was nice meeting you."},
