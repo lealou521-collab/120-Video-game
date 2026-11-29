@@ -1,6 +1,5 @@
 [
   {"location": "E7"},
-  {"speaker": "Narrator", "text": "You walk into a study room to see ENG filling up a white board with calculations"},
   {"choices": [
 	{"text": "Hey, is it okay if I study here too?", "goto": "study_here"},
 	{"text": "Hey are you using both whiteboards?", "goto": "whiteboards"},
