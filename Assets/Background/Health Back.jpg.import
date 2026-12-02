@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://yghppka7b5d8"
-path="res://.godot/imported/Health Back.jpg-0b4be992dbd39dba93a3f2e1dcb7519d.ctex"
+path="res://.godot/imported/Health Back.jpg-9670f49e49bedae47a326599df8b1916.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/Background/Health Back.jpg"
-dest_files=["res://.godot/imported/Health Back.jpg-0b4be992dbd39dba93a3f2e1dcb7519d.ctex"]
+source_file="res://Assets/Background/Health Back.jpg"
+dest_files=["res://.godot/imported/Health Back.jpg-9670f49e49bedae47a326599df8b1916.ctex"]
 
 [params]
 
