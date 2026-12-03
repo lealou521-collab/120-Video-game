@@ -4,11 +4,13 @@ extends Node2D
 @onready var background = %TextureRect
 @onready var character = %Character
 @onready var dialogue_ui = %"Dialogue UI"
+@onready var next_sentence_sound = %NextSentenceSound
 
 var transition_effect: String = "fade"
 var dialogue_file: String = ""
 var dialogue_index : int = 0
 var dialogue_lines : Array = []
+var choices_made: Array[String] = []
 
 
 # Called when the node enters the scene tree for the first time.
@@ -16,13 +18,16 @@ func _ready():
 	if !SceneManager.next_dialogue_file.is_empty():
 		dialogue_file = SceneManager.next_dialogue_file
 		SceneManager.next_dialogue_file = ""
+	
+	dialogue_index = GameState.dialogue_index
+	choices_made = GameState.choices_made.duplicate()
 	#load dialogue
 	dialogue_lines = load_dialogue(dialogue_file)
-	#Process first line of dialogue
-	dialogue_index = 0
 	dialogue_ui.choice_selected.connect(_on_choice_selected)
 	SceneManager.transition_out_completed.connect(_on_transition_out_completed)
 	SceneManager.transition_in_completed.connect(_on_transition_in_completed)
+	SaveManager.game_loaded.connect(_on_game_loaded)
+	SceneManager.transition_in()
 
 
 func _input(event):
@@ -34,8 +39,19 @@ func _input(event):
 		else:
 			if dialogue_index < len(dialogue_lines) - 1:
 				dialogue_index += 1
+				#next_sentence_sound.play()
 				process_current_line()
 
+func _sync_game_state() -> void:
+	# Extract chapter_id from the file path (e.g. "res://story/chapter_1.json" -> "chapter_1")
+	#GameState.chapter_id = dialogue_file.get_file().get_basename()
+	GameState.dialogue_index = dialogue_index
+	GameState.choices_made = choices_made.duplicate()
+
+func _on_game_loaded(_slot: int) -> void:
+	# Reload the scene to apply the loaded state
+	# GameState has already been updated by SaveManager
+	SceneManager.change_scene("res://scenes/main_scene.tscn")
 
 func process_current_line():
 	var line = dialogue_lines[dialogue_index]
@@ -124,16 +140,19 @@ func load_dialogue(file_path):
 	return json_content
 
 func _on_choice_selected(choice : Dictionary):
+	choices_made.append(choice["goto"])
 	#Get affection changes from .json file
 	var affection_changes = choice.get("affection",{})
 	#Apply affection changes
-	for character in affection_changes:
-		var amount = affection_changes[character]
-		AffectionManager.change_affection(character, amount)
+	for person in affection_changes:
+		var amount = affection_changes[person]
+		AffectionManager.change_affection(person, amount)
 	dialogue_index = get_anchor_position(choice["goto"])
 	process_current_line()
+	next_sentence_sound.play()
 
 func _on_transition_out_completed():
+	character.hide_character()
 	#load new dialogue
 	if !dialogue_file.is_empty():
 		dialogue_lines = load_dialogue(dialogue_file)

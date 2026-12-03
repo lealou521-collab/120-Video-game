@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://dq6pfjm1n0f2p"]
+
+[ext_resource type="Texture2D" uid="uid://pfnqcoo0bpib" path="res://Assets/empty_heart.png" id="1_17tlr"]
+
+[node name="Hearts" type="Node2D" unique_id=828415497]
+
+[node name="Empty" type="HBoxContainer" parent="." unique_id=1748818426]
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Heart1" type="TextureRect" parent="Empty" unique_id=1163893888]
+layout_mode = 2
+texture = ExtResource("1_17tlr")
+
+[node name="Heart2" type="TextureRect" parent="Empty" unique_id=100138573]
+layout_mode = 2
+texture = ExtResource("1_17tlr")
+
+[node name="Heart3" type="TextureRect" parent="Empty" unique_id=2034831048]
+layout_mode = 2
+texture = ExtResource("1_17tlr")

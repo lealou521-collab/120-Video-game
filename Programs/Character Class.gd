@@ -4,26 +4,32 @@ extends Node
 const CHARACTER_DETAILS: Dictionary = {
 	Name.ARTS: {
 		"name": "ARTS",
+		"gender":"male",
 		"sprite_frames":preload("res://Assets/Sprite/arts_dpt.png")
 	},
 	Name.ENV: {
 		"name": "ENV",
+		"gender":"female",
 		"sprite_frames":preload("res://Assets/Sprite/environmental_dpt.png")
 	},
 	Name.ENG: {
 		"name": "ENG",
+		"gender":"female",
 		"sprite_frames":preload("res://Assets/Sprite/engineering_dpt.png")
 	},
 	Name.MATH: {
 		"name": "MATH",
+		"gender":"male",
 		"sprite_frames":preload("res://Assets/Sprite/math_dpt.png")
 	},
 	Name.SCI: {
 		"name": "SCI",
+		"gender":"female",
 		"sprite_frames":preload("res://Assets/Sprite/science_dpt.png")
 	},
 	Name.HEALTH: {
 		"name": "HEALTH",
+		"gender":"male",
 		"sprite_frames":preload("res://Assets/Sprite/health_dpt.png")
 	}
 }

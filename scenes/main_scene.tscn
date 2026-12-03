@@ -45,3 +45,8 @@ scale = Vector2(0.35, 0.35)
 
 [node name="Dialogue UI" parent="CanvasLayer2" unique_id=1311287659 instance=ExtResource("4_maf8m")]
 unique_name_in_owner = true
+
+[node name="NextSentenceSound" type="AudioStreamPlayer2D" parent="." unique_id=1991718778]
+unique_name_in_owner = true
+position = Vector2(386, 648)
+scale = Vector2(0.35, 0.35)

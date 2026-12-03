@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://djln0vvycn0o7"]
 
 [ext_resource type="Texture2D" uid="uid://dwb3ben3gdenj" path="res://Assets/Background/UW_Map.jpg" id="1_sxig5"]
-[ext_resource type="Script" uid="uid://iweuvqgnm5dx" path="res://Scenes/uw_map.gd" id="1_tuyib"]
+[ext_resource type="Script" uid="uid://iweuvqgnm5dx" path="res://Programs/uw_map.gd" id="1_tuyib"]
 [ext_resource type="Theme" uid="uid://bpwpfsxaof2de" path="res://Resources/Map Theme.tres" id="2_tuyib"]
 
 [node name="UwMap" type="Node2D" unique_id=35478919]
