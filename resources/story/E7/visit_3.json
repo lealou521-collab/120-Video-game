@@ -1,0 +1,76 @@
+[
+  {"location": "E7"},
+  {"speaker": "ENG", "text": "*Steps out of the E7 glass doors carrying a lab bin and a data clipboard, taking a deep breath of fresh air*"},
+  {"speaker": "ENG", "text": "*Spots you walking past the building and perks up immediately* Oh! Hey! Perfect timing."},
+  {"choices": [
+	{"text": "How did the soap property tests go in the lab?", "goto": "ask_tests"},
+	{"text": "Did you survive the vortex mixers and spec machine without any errors?", "goto": "tease_lab", "affection": {"ENG": 1}},
+	{"text": "I was hoping I'd catch you coming out of E7.", "goto": "hoping_catch", "affection": {"ENG": 2}}
+  ]},
+
+  {"anchor": "ask_tests"},
+  {"speaker": "ENG", "text": "*Grins proudly* Nailed it! The foam stability held steady across all three 10-minute intervals, and the Shore A durometer hardness reading gave us a solid average."},
+  {"speaker": "ENG", "text": "Even our 490 nm absorbance spec readings for the cleansing test came back clean. The oil-in-water emulsion actually worked."},
+  {"goto": "soap_gift_intro"},
+
+  {"anchor": "tease_lab"},
+  {"speaker": "ENG", "text": "*Rolls her eyes with a laugh* Almost! Though I did almost drop a cuvette into the spectrophotometer compartment, and the vortex mixer at level 8 nearly shook my centrifuge tubes to pieces."},
+  {"speaker": "ENG", "text": "Honestly, after getting past those territorial geese on the stairs earlier, running absorbance values felt like a breeze."},
+  {"goto": "soap_gift_intro"},
+
+  {"anchor": "hoping_catch"},
+  {"speaker": "ENG", "text": "*Cheeks flush a light pink, looking down at her clipboard for a second* W-were you? ...Well, I'm really glad you did."},
+  {"speaker": "ENG", "text": "We just finished running all the property tests upstairs—lather height, hardness, and oil removal—and the data actually looks amazing."},
+  {"goto": "soap_gift_intro"},
+
+  {"anchor": "soap_gift_intro"},
+  {"speaker": "ENG", "text": "*Reaches into her lab bin and pulls out a small, neatly wrapped sample bar*"},
+  {"speaker": "ENG", "text": "We had one extra bar left over after testing. It's the one stamped with our final geometric design."},
+  {"speaker": "ENG", "text": "Since you helped me rescue the whole batch from the geese earlier, it's only fair you get an officially property-tested prototype."},
+  {"choices": [
+	{"text": "Accept the soap and tell her you're impressed by her lab data.", "goto": "impressed_soap", "affection": {"ENG": 3}},
+	{"text": "Ask if it's safe to wash your hands with or if it belongs in a centrifuge tube.", "goto": "safe_joke", "affection": {"ENG": 2}},
+	{"text": "Tease her again about the stamp looking like a childhood cartoon.", "goto": "stamp_tease", "affection": {"ENG": 1}}
+  ]},
+
+  {"anchor": "impressed_soap"},
+  {"speaker": "ENG", "text": "*A genuine, warm smile spreads across her face* Thanks. It's nice having someone around who actually understands the amount of work that goes into quantitative data collection."},
+  {"goto": "date_invite"},
+
+  {"anchor": "safe_joke"},
+  {"speaker": "ENG", "text": "*Laughs* Yes, it's completely skin-safe! I checked the pH and solubility myself. You won't turn into a fluorescein dye experiment, I promise."},
+  {"goto": "date_invite"},
+
+  {"anchor": "stamp_tease"},
+  {"speaker": "ENG", "text": "*Gasps playfully and lightly nudges your shoulder* Hey! I told you, it is a strictly geometric star stamp! Do not ruin my scientific credibility on data day!"},
+  {"goto": "date_invite"},
+
+  {"anchor": "date_invite"},
+  {"speaker": "ENG", "text": "*Tucks her clipboard under her arm, looking a little shy all of a sudden*"},
+  {"speaker": "ENG", "text": "Anyway... I'm officially done with lab hours for the day, and I don't have to touch a pipette or a balance for the rest of the afternoon."},
+  {"speaker": "ENG", "text": "I was wondering... if you're free right now... do you want to walk over to the plaza and grab coffee or bubble tea? My treat."},
+  {"choices": [
+	{"text": "I'd love to. Lead the way!", "goto": "accept_date", "affection": {"ENG": 3}},
+	{"text": "Only if we promise not to talk about spectrophotometers.", "goto": "tease_date", "affection": {"ENG": 2}}
+  ]},
+
+  {"anchor": "accept_date"},
+  {"speaker": "ENG", "text": "*Smiles brightly* Awesome. Let's head out before another flock of geese decides to block the walkway."},
+  {"goto": "end"},
+
+  {"anchor": "tease_date"},
+  {"speaker": "ENG", "text": "*Laughs* Deal! Zero absorbance curves, zero lab reports, and absolutely no waterfowl. Come on."},
+  {"goto": "end"},
+
+  {"anchor": "end"},
+  {"speaker": "ENG", "text": "*Starts walking down the path beside you, glancing over with a happy smile*"},
+  {"choices": [
+	{"text": "Home Screen", "goto": "Map"},
+	{"text": "Continue", "goto": "Continue"}
+  ]},
+  {"anchor": "Map"},
+  {"Home Screen": "UW_Map", "transition": "fade"},
+
+  {"anchor": "Continue"},
+  {"next_scene": "epilogue", "transition": "fade", "building": "E7"}
+]
