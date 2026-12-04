@@ -3,12 +3,12 @@
 importer="wav"
 type="AudioStreamWAV"
 uid="uid://cblf4vqp1w1jg"
-path="res://.godot/imported/sfx-blipmale.wav-40086f2e45993ad826500eca50fea99d.sample"
+path="res://.godot/imported/sfx-blipmale.wav-dfe2740523c3c77fcabe421236fde505.sample"
 
 [deps]
 
-source_file="res://Assets/Sounds/sfx-blipmale.wav"
-dest_files=["res://.godot/imported/sfx-blipmale.wav-40086f2e45993ad826500eca50fea99d.sample"]
+source_file="res://assets/Sounds/sfx-blipmale.wav"
+dest_files=["res://.godot/imported/sfx-blipmale.wav-dfe2740523c3c77fcabe421236fde505.sample"]
 
 [params]
 

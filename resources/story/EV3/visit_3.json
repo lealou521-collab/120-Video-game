@@ -1,0 +1,195 @@
+[
+	{"location": "EV3 Close up"},
+	{"speaker": "ENV", "text": "*You are waiting on a bench for Dawn while scrolling on your phone*"},
+	{"speaker": "ENV", "text": "*clunk clunk clunk*"},
+	{"speaker": "ENV", "text": "Dawn walks over carrying a huge satchel thats bursting at the seems"},
+	{"speaker": "ENV", "text": "Y/N I'm sorry I'm late!"},
+	{"speaker": "ENV", "text": "I spotted a rufous hummingbird on the way over here and I just had to document it for my scrapbook!"},
+	{"choices":
+		[
+			{"text": "Can I see the photo?", "goto": "photo"},
+			{"text": "Whats in the satchel?", "goto": "satchel"}
+		]
+		},
+	
+	{"anchor": "photo"},
+	{"speaker": "ENV", "text": "*Dawn whips out her big camera from her satchel and shows you the photo.*"},
+	{"choices":
+		[
+			{"text": "Oh.", "goto": "oh", "affection":{"ENV":-1}},
+			{"text": "So cute! It was worth being late.", "goto": "worth", "affection":{"ENV":1}}
+		]
+		},
+		
+	{"anchor": "oh"},
+	{"speaker": "ENV", "text": "Well... I think it's beautiful."},
+	{"choices":
+		[
+			{"text": "What's in the satchel?", "goto": "satchel"}
+		]
+		},
+		
+	{"anchor": "worth"},
+	{"speaker": "ENV", "text": "I know right!!!"},
+	{"choices":
+		[
+			{"text": "What's in the satchel?", "goto": "satchel"}
+		]
+		},
+		
+	{"anchor": "satchel"},
+	{"speaker": "ENV", "text": "Well, since we're going foraging, I brought all the supplies we could need!"},
+	{"speaker": "ENV", "text": "I've got a basket, hori-hori, fixed-blade knife, binoculars, canvas tarp, paracordm nut roller, berry rake, and some containers!"},
+	{"choices":
+		[
+			{"text": "Why do you have so many knives...", "goto": "knives"},
+			{"text": "That's awesome! You came so prepared :3", "goto": "prepared", "affection":{"ENV":1}},
+			{"text": "You didn't need to bring allat, aren't we just like collecting pinecones", "goto": "pinecones", "affection":{"ENV":-1}}
+		]
+		},
+		
+	{"anchor": "knives"},
+	{"speaker": "ENV", "text": "hehe you don't wanna know...."},
+	{"speaker": "ENV", "text": "Just kidding! It's useful for cutting samples of thing like mushrooms, branches, weeds, etc!"},
+	{"goto": "forest"},
+	
+	{"anchor": "prepared"},
+	{"speaker": "ENV", "text": "We're going to have so much fun!"},
+	{"goto": "forest"},
+	
+	{"anchor": "pinecones"},
+	{"speaker": "ENV", "text": "Do you actually wanna do this or not."},
+	{"goto": "forest"},
+	
+	{"anchor": "forest"},
+	{"speaker": "ENV", "text": "*The two of you head to the forest and begin down a trail.*"},
+	{"speaker": "ENV", "text": "What would you like to forage for?"},
+	{"choices":
+		[
+			{"text": "Mushrooms", "goto": "mushrooms"},
+			{"text": "Pond samples", "goto": "pond"},
+			{"text": "Flowers for dye making", "goto": "flowers"}
+		]
+		},
+		
+	{"anchor": "mushrooms"},
+	{"speaker": "ENV", "text": "Yay! That's my favourite! and it's the perfect season for it too!"},
+	{"speaker": "ENV", "text": "*The two of you wander the forest, knives in hand, grabbing mushrooms you come across.*"},
+	{"speaker": "ENV", "text": "*You fill a few containers.*"},
+	{"speaker": "ENV", "text": "Y/N Look! Morels! You can eat those y'know.."},
+	{"choices":
+		[
+			{"text": "Hell no, that's gross", "goto": "gross", "affection":{"ENV":-1}},
+			{"text": "Take a bite reluctantly", "goto": "bite"}
+		]
+		},
+		
+	{"anchor": "gross"},
+	{"speaker": "ENV", "text": "Rebelling against capitalists who want to monetize of the hunger and nutritional needs of the public is gross?"},
+	{"speaker": "ENV", "text": "Educate yourself."},
+	{"speaker": "ENV", "text": "*She then eats the mushroom whole*"},
+	{"goto": "final"},
+	
+	{"anchor": "bite"},
+	{"speaker": "ENV", "text": "*It certainly is edible...*"},
+	{"speaker": "ENV", "text": "So?? How is it?"},
+	{"choices":
+		[
+			{"text": "Spit it out and gag", "goto": "gag"},
+			{"text": "It actually doesn't taste half bad!", "goto": "not_bad"}
+		]
+		},
+		
+	{"anchor": "gag"},
+	{"speaker": "ENV", "text": "*She laughs*"},
+	{"goto": "final"},
+	
+	{"anchor": "not_bad"},
+	{"speaker": "ENV", "text": "See! Free tasty food!"},
+	{"goto": "final"},
+	
+	{"anchor": "pond"},
+	{"speaker": "ENV", "text": "Cool! I have a few jars, we could make mini terrariums!"},
+	{"speaker": "ENV", "text": "*The two of you spend a lot of time by the pond."},
+	{"speaker": "ENV", "text": "*You collect different mud, rock and insect samples and scoop them into jars."},
+	{"speaker": "ENV", "text": "*SQUEEL*"},
+	{"speaker": "ENV", "text": "*Dawn runs over to you holding a frog*"},
+	{"speaker": "ENV", "text": "Isn't it cute?"},
+	{"choices":
+		[
+			{"text": "EW! Get that thing away from me!", "goto": "away", "affection":{"ENV":-2}},
+			{"text": "*Start petting it*", "goto": "pet"}
+		]
+		},
+		
+	{"anchor": "away"},
+	{"speaker": "ENV", "text": "Hey, he's a beautiful creature deserving of love just like the rest of us!"},
+	{"goto":  "final"},
+	
+	{"anchor": "pet"},
+	{"speaker": "ENV", "text": "Wow, he really seems to like you! He stopped trying to jump out of my hands!"},
+	{"speaker": "ENV", "text": "Here, hold him so I can take a photo of him while he's still."},
+	{"speaker": "ENV", "text": "*She whips out her big camera"},
+	{"choices":
+		[
+			{"text": "Hold the frog still", "goto": "photoshoot"},
+			{"text": "Put him in a silly pose", "goto": "photoshoot"},		
+		]
+		},
+		
+	{"anchor": "photoshoot"},
+	{"speaker": "ENV", "text": "Dawn does a whole photo shoot from various angles."},
+	{"goto": "final"},
+	
+	{"anchor": "flowers"},
+	{"speaker": "ENV", "text": "Perfect! I brought my plant guidebook, and it includes the dye colours of different plants!"},
+	{"speaker": "ENV", "text": "*The two of you collect flowers, cross referencing them with the guidebook.*"},
+	{"choices": 
+		[
+			{"text": "*Put a flower behind her ear*", "goto": "ear", "affection":{"ENV":1}},
+			{"text": "*Make her a bouquet*", "goto": "bouquet"}
+		]
+		},
+		
+	{"anchor": "ear"},
+	{"speaker": "ENV", "text": "Dawn gazes into your eyes and. blushes."},
+	{"goto": "final"},
+	
+	{"goto": "bouquet"},
+	{"speaker": "ENV", "text": "Awesome these look great!"},
+	{"speaker": "ENV", "text": "*she completely misunderstands the gesture and seperates the flowers and puts them in the bag.*"},
+	{"goto": "final"},
+	
+	{"anchor": "final"},
+	{"speaker": "ENV", "text": "*The two of you continue to forage until the sun goes down.*"},
+	{"speaker": "ENV", "text": "I had so much fun today, but I really need to get home to cook dinner."},
+	{"speaker": "ENV", "text": "...Is there anything you want to tell me before I go?"},
+	{"choices":
+		[
+			{"text": "I had a lot of fun too... goodnight Dawn", "goto": "end"},
+			{"text": "I like you a lot, Dawn", "goto": "accept"}
+		]
+		},
+		
+	{"anchor": "accept"},
+	{"speaker": "ENV", "text": "*She kisses you on the cheek before leaving*"},
+	{"goto": "end"},
+	
+	{"anchor" : "end"},
+	{"speaker": "ENV", "text": "Cya!"},
+	{"choices":
+		[
+			{"text": "Home Screen","goto":"Map"},
+		]
+		},
+	{"anchor": "Map"},
+	{"Home Screen": "UW_Map", "transition":"fade"},
+	
+		
+		
+	
+	
+	
+	
+	
+]

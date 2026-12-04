@@ -3,12 +3,12 @@
 importer="wav"
 type="AudioStreamWAV"
 uid="uid://dwl044n74152q"
-path="res://.godot/imported/sfx-blipfemale.wav-0a973c329e98f83c19c0d133023d5c1b.sample"
+path="res://.godot/imported/sfx-blipfemale.wav-ee5cac002850004e03138976dfcbfb3c.sample"
 
 [deps]
 
-source_file="res://Assets/Sounds/sfx-blipfemale.wav"
-dest_files=["res://.godot/imported/sfx-blipfemale.wav-0a973c329e98f83c19c0d133023d5c1b.sample"]
+source_file="res://assets/Sounds/sfx-blipfemale.wav"
+dest_files=["res://.godot/imported/sfx-blipfemale.wav-ee5cac002850004e03138976dfcbfb3c.sample"]
 
 [params]
 

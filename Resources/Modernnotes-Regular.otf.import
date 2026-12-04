@@ -3,12 +3,12 @@
 importer="font_data_dynamic"
 type="FontFile"
 uid="uid://b7eh54p7etmyd"
-path="res://.godot/imported/Modernnotes-Regular.otf-10830bf340b6414099809ee57a2f5513.fontdata"
+path="res://.godot/imported/Modernnotes-Regular.otf-14749ddbb55e54fc3eb6a400ea0236d8.fontdata"
 
 [deps]
 
-source_file="res://Resources/Modernnotes-Regular.otf"
-dest_files=["res://.godot/imported/Modernnotes-Regular.otf-10830bf340b6414099809ee57a2f5513.fontdata"]
+source_file="res://resources/Modernnotes-Regular.otf"
+dest_files=["res://.godot/imported/Modernnotes-Regular.otf-14749ddbb55e54fc3eb6a400ea0236d8.fontdata"]
 
 [params]
 
