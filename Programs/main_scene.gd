@@ -98,6 +98,14 @@ func process_current_line():
 		SceneManager.change_scene("res://Scenes/UW_Map.tscn")
 		return
 	
+	if line.has("Letter Screen"):
+		dialogue_file = ""
+		#Direct to letter screen
+		transition_effect = line.get("transition","fade")
+		SceneManager.transition_out(transition_effect)
+		SceneManager.change_scene("res://Scenes/Letter.tscn")
+		return
+	
 	#check if this is a goto command
 	if line.has("goto"):
 		dialogue_index =  get_anchor_position(line["goto"])
@@ -168,7 +176,7 @@ func _on_choice_selected(choice : Dictionary):
 	next_sentence_sound.play()
 
 func _on_transition_out_completed():
-	character.hide_character()
+	character.hide()
 	#load new dialogue
 	if !dialogue_file.is_empty():
 		dialogue_lines = load_dialogue(dialogue_file)

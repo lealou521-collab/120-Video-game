@@ -1,0 +1,20 @@
+[gd_resource type="Theme" format=3 uid="uid://bfge7ci05r2bm"]
+
+[ext_resource type="FontFile" uid="uid://finrhn8pvnes" path="res://Resources/Hugh is Life Personal Use .ttf" id="1_q1nvm"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_bkikp"]
+bg_color = Color(0.7528846, 0.48141593, 0.63519424, 0.7411765)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_tj78e"]
+bg_color = Color(0.84313726, 0.627451, 0.74509805, 0.7411765)
+corner_radius_top_left = 1000
+corner_radius_top_right = 1000
+corner_radius_bottom_right = 1000
+corner_radius_bottom_left = 1000
+
+[resource]
+Button/styles/normal = SubResource("StyleBoxFlat_bkikp")
+RichTextLabel/colors/default_color = Color(0, 0, 0, 1)
+RichTextLabel/font_sizes/normal_font_size = 100
+RichTextLabel/fonts/normal_font = ExtResource("1_q1nvm")
+RichTextLabel/styles/normal = SubResource("StyleBoxFlat_tj78e")

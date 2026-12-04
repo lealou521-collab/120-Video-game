@@ -1,0 +1,86 @@
+[gd_scene format=3 uid="uid://4yghqmbggitu"]
+
+[ext_resource type="Script" uid="uid://dra0fnkdmhxx7" path="res://Scenes/letter.gd" id="1_s7cx6"]
+[ext_resource type="Texture2D" uid="uid://bth1658fkiqc4" path="res://Assets/Background/cherry_blossoms.jpg" id="1_t1jbu"]
+[ext_resource type="Texture2D" uid="uid://pfnqcoo0bpib" path="res://Assets/empty_heart.png" id="2_s7cx6"]
+[ext_resource type="Theme" uid="uid://bfge7ci05r2bm" path="res://Resources/letter_theme.tres" id="4_tj78e"]
+
+[node name="Letter" type="Node2D" unique_id=1883192494]
+script = ExtResource("1_s7cx6")
+
+[node name="CanvasLayer2" type="CanvasLayer" parent="." unique_id=1552855689]
+
+[node name="Background" type="TextureRect" parent="CanvasLayer2" unique_id=969058048]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -8.0
+offset_top = -73.0
+offset_right = 2830.0
+offset_bottom = 1939.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.325, 0.325)
+texture = ExtResource("1_t1jbu")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=407910612]
+
+[node name="CenterContainer" type="CenterContainer" parent="CanvasLayer" unique_id=1203187375]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="AcceptanceLetter" type="TextureRect" parent="CanvasLayer/CenterContainer" unique_id=1480997949]
+layout_mode = 2
+texture = ExtResource("2_s7cx6")
+
+[node name="Welcome_to_Waterloo" type="RichTextLabel" parent="CanvasLayer" unique_id=1662861065]
+unique_name_in_owner = true
+visible = false
+custom_minimum_size = Vector2(0, 100)
+anchors_preset = 14
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_top = -221.0
+offset_bottom = -121.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("4_tj78e")
+text = "Welcome to Waterloo"
+horizontal_alignment = 1
+
+[node name="CanvasLayer3" type="CanvasLayer" parent="." unique_id=1344011088]
+
+[node name="Control" type="Control" parent="CanvasLayer3" unique_id=1522825587]
+layout_mode = 3
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 0
+theme = ExtResource("4_tj78e")
+
+[node name="CenterContainer" type="CenterContainer" parent="CanvasLayer3/Control" unique_id=1825057448]
+layout_mode = 0
+offset_top = -126.0
+offset_right = 1160.0
+offset_bottom = 24.0
+
+[node name="HBoxContainer" type="HBoxContainer" parent="CanvasLayer3/Control/CenterContainer" unique_id=1750440898]
+layout_mode = 2
+theme_override_constants/separation = 50
+
+[node name="Accept" type="Button" parent="CanvasLayer3/Control/CenterContainer/HBoxContainer" unique_id=1262205786]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+text = "Accept"
+
+[node name="Reject" type="Button" parent="CanvasLayer3/Control/CenterContainer/HBoxContainer" unique_id=2103851682]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Reject"

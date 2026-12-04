@@ -6,8 +6,8 @@
 [ext_resource type="Texture2D" uid="uid://qkoroiryxmi" path="res://Resources/download (1).png" id="3_xl4hb"]
 [ext_resource type="PackedScene" uid="uid://bghjnn8l1kami" path="res://Scenes/button.tscn" id="4_ethgc"]
 [ext_resource type="PackedScene" uid="uid://dq6pfjm1n0f2p" path="res://Scenes/hearts.tscn" id="6_01l7h"]
-[ext_resource type="Theme" uid="uid://b6watt374vnff" path="res://save_slot.tres" id="7_84eoy"]
-[ext_resource type="Script" uid="uid://wu80vef6mpp0" path="res://Scenes/hearts.gd" id="7_coevy"]
+[ext_resource type="Theme" uid="uid://b6watt374vnff" path="res://Resources/save_slot.tres" id="7_84eoy"]
+[ext_resource type="Script" uid="uid://wu80vef6mpp0" path="res://Programs/hearts.gd" id="7_coevy"]
 
 [node name="Dialogue UI" type="Control" unique_id=1311287659]
 layout_mode = 3

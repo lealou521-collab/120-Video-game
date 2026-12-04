@@ -1,6 +1,235 @@
 [
 	{"location": "Arts Close up"},
-	{"speaker": "ARTS", "text": ";P"},
+	{"speaker": "ARTS", "text": "*whistling Beethoven*"},
+	{"speaker": "ARTS", "text": "Oh hey, didn't see you there heh"},
+	{"choices":
+		[
+			{"text": "What are you whistling?","goto":"first_choice"},
+			{"text": "Oh it's you again.", "goto":"second_choice"},
+			{"text": "*Whistle louder to assert dominace*", "goto":"third_choice", "affection":{"ARTS":-1}}
+		]
+		},
+	{"anchor": "first_choice"},
+	{"speaker": "ARTS", "text": "A niche feminist partially disabled minority artist."},
+	{"speaker": "ARTS", "text": "I don't think you'd know him."},
+	{"choices":
+		[
+			{"text": "What are you whistling?","goto":"name"},
+			{"text": "Sounds like terrible music.", "goto":"bigot"},
+			{"text": "You're really good at whistling.", "goto":"love_whistling"}
+		]
+		},
+	{"anchor": "name"},
+	{"speaker": "ARTS", "text": "Ludwig van Beethoven."},
+	{"speaker": "ARTS", "text": "His rhythm is unmatched despite his struggles."},
+	{"choices":
+		[
+			{"text": "I love him!","goto":"love_ludwig", "affection":{"ARTS":1}},
+			{"text": "Classical music sucks.", "goto":"hate_classical", "affection":{"ARTS":-1}},
+			{"text": "Cool, can you whistle anything else?", "goto":"love_whistling"}
+		]
+		},
+	{"anchor": "love_ludwig"},
+	{"speaker": "ARTS", "text": "You have great taste."},
+	{"speaker": "ARTS", "text": "I know this great jazz club, we should go together!"},
+	{"ADD CHOICE":"HOME"},
 	
-	{"Home Screen": "UW_Map"}
+	{"anchor": "hate_classical"},
+	{"speaker": "ARTS", "text": "You uncultured vulture."},
+	{"speaker": "ARTS", "text": "You are void of all forms of musical appreciation and talent."},
+	{"Home Screen": "UW_Map", "transition":"fade"},
+	
+	{"anchor": "love_whistling"},
+	{"speaker": "ARTS", "text": "I can whistle any song ever made."},
+	{"speaker": "ARTS", "text": "Try me."},
+	{"choices":
+		[
+			{"text": "Toccata by Bach","goto":"bach"},
+			{"text": "Super Bass by Nicki Minaj", "goto":"singer_woman"},
+			{"text": "Pink Pony Club by Chappell Roan", "goto":"singer_woman"}
+		]
+		},
+	{"anchor": "bach"},
+	{"speaker": "ARTS", "text": "*whistles*"},
+	{"choices":
+		[
+			{"text": "Love it!","goto":"love_ludwig"},
+			{"text": "Stop. My ears hurt :(", "goto":"insult_talent", "affection":{"ARTS":-1}},
+			{"text": "Oh I'm deaf I can't hear you I forgot", "goto":"ludwig_like", "affection":{"ARTS":1}}
+		]
+		},
+	{"anchor": "insult_talent"},
+	{"speaker": "ARTS", "text": "You can't handle supreme unrestrained talent like mine."},
+	{"Home Screen": "UW_Map", "transition":"fade"},
+	
+	{"anchor": "ludwig_like"},
+	{"speaker": "ARTS", "text": "Wow! just like my favorite Ludwig van Beethoven."},
+	{"speaker": "ARTS", "text": "Maybe prolonged exposure to amazing music will repair your hearing."},
+	{"speaker": "ARTS", "text": "You should come to the jazz club with me."},
+	
+	{"anchor": "singer_woman"},
+	{"speaker": "ARTS", "text": "Ah...those songs have no rhythm."},
+	{"choices":
+		[
+			{"text": "I love her though :(","goto":"love_singer"},
+			{"text": "The chorus has rhythm just do that.", "goto":"rhythm"},
+			{"text": "Ah okay sorry. I'm a beginner whistler", "goto":"level_one"}
+		]
+		},
+	
+	{"anchor": "rhythm"},
+	{"speaker": "ARTS", "text": "I just can't okay!"},
+	{"choices":
+		[
+			{"text": "Did whistling kill your grandma?","goto":"low_level_whistler", "affection":{"ARTS":-1}},
+			{"text": "That's okay maybe you're only a beginnger whistler too.", "goto":"low_level_whistler", "affection":{"ARTS":-1}},
+			{"text": "Well Beethoven's way more impressive anyways.", "goto":"recovery"}
+		]
+		},
+	{"anchor": "low_level_whistler"},
+	{"speaker": "ARTS", "text": "How dare you say that!"},
+	{"speaker": "ARTS", "text": "You are a petulant fool. I've never been more insulted."},
+	{"Home Screen": "UW_Map", "transition":"fade"},
+	
+	{"anchor": "recovery"},
+	{"speaker": "ARTS", "text": "Yeah...heh."},
+	{"speaker": "ARTS", "text": "He's not as good as the niche artist I found at the local jazz club. Let me take you to one of his shows."},
+	{"CHOICE":"HOME"},
+	
+	{"anchor": "level_one"},
+	{"speaker": "ARTS", "text": "That's okay I'll whistle you some Bach instead."},
+	{"speaker": "ARTS", "text": "A much more advanced performance.", "goto":"bach"},
+	
+	{"anchor": "love_singer"},
+	{"speaker": "ARTS", "text": "FIX DIALOGUE"},
+	
+	{"anchor":"third_choice"},
+	{"speaker": "ARTS", "text": "Heh that's cute."},
+	{"speaker": "ARTS", "text": "but you don't have the lung capacity to keep up with me."},
+	{"Home Screen": "UW_Map", "transition":"fade"},
+	
+	{"anchor":"second_choice"},
+	{"speaker": "ARTS", "text": "In all my glory ;)"},
+	{"choices":
+		[
+			{"text": "What are those pins on your purse?", "goto":"pins"},
+			{"text": "You're amazing <3", "goto":"praise"}
+		]
+		},
+	
+	{"anchor":"praise"},
+	{"speaker": "ARTS", "text": "What's your favorite thing about me?"},
+	{"choices":
+		[
+			{"text": "Your sense of style", "goto":"thrift"},
+			{"text": "Your soul", "goto":"soul", "affection":{"ARTS":1}}
+		]
+		},
+	{"anchor":"soul"},
+	{"speaker": "ARTS", "text": "Wow! T-that's really beautiful."},
+	{"speaker": "ARTS", "text": "*wipes tear from his eye because he's a sensitive boy and men can cry too.*"},
+	{"speaker": "ARTS", "text": "Speaking of soul...heh. You should come with me to the jazz club downtown."},
+	
+	{"anchor":"thrift"},
+	{"speaker": "ARTS", "text": "Thanks, I frequent my local family owned small business third space, Goodwill for all my accessories."},
+	{"choices":
+		[
+			{"text": "Oh I love thrifting!", "goto":"love_thrift"},
+			{"text": "Ew you wear people's old clothes? I can smell it.", "goto":"dirty_clothes", "affection":{"ARTS":-1}},
+			{"text": "Do you swap tags?", "goto":"swapping_tags", "affection":{"ARTS":-1}}
+		]
+		},
+	{"anchor":"dirty_clothes"},
+	{"speaker": "ARTS", "text": "No you can't I lather myself in Dior Sauvage."},
+	{"speaker": "ARTS", "text": "Your nose is clearly desensitized from all the dollar store deodorant you buy."},
+	{"Home Screen": "UW_Map", "transition":"fade"},
+	
+	{"anchor":"swapping_tags"},
+	{"speaker": "ARTS", "text": "Of course not!"},
+	{"speaker": "ARTS", "text": "I'd be stealing from the poor. I could never."},
+	{"Home Screen": "UW_Map", "transition":"fade"},
+	
+	{"anchor":"love_thrift"},
+	{"speaker": "ARTS", "text": "I should come with you next time and give you some advice."},
+	{"choices":
+		[
+			{"text": "I'm okay, I'm a boss at it.", "goto":"boss", "affection":{"ARTS":-1}},
+			{"text": "Wow I'd really appreciate it!", "goto":"together_thrift", "affection":{"ARTS":1}},
+			{"text": "Sure, you can be my eyes.", "goto":"together_thrift", "affection":{"ARTS":1}}
+		]
+		},
+	{"anchor":"together_thrift"},
+	{"speaker": "ARTS", "text": "Okay, let's go together later today :)"},
+	{"CHOICE":"HOME"},
+	
+	{"anchor":"boss"},
+	{"speaker": "ARTS", "text": "Uhm...okay your majesty. Those shoes say otherwise."},
+	{"Home Screen": "UW_Map", "transition":"fade"},
+	
+	{"anchor":"pins"},
+	{"speaker": "ARTS", "text": "It's not a purse it's a satchel actually."},
+	{"speaker": "ARTS", "text": "Vegan leather obviously."},
+	{"speaker": "ARTS", "text": "As for the pins they are queer, feminist, women, woke, and equality."},
+	{"choices":
+		[
+			{"text": "They're so cute, where did you get them?", "goto":"thrift"},
+			{"text": "What do you do for minorities?", "goto":"minorities"},
+			{"text": "I don't like any of those things.", "goto":"bigot", "affection":{"ARTS":-1}}
+		]
+		},
+	{"anchor":"bigot"},
+	{"speaker": "ARTS", "text": "You b-Bigot!"},
+	{"Home Screen": "UW_Map", "transition":"fade"},
+	
+	{"anchor":"minorities"},
+	{"speaker": "ARTS", "text": "I sing at non violent, police regulated protests on the weekends."},
+	{"choices":
+		[
+			{"text": "I hate violence it has no place in revolution", "goto":"non_violent"},
+			{"text": "You're not doing anything useful.", "goto":"uselss", "affection":{"ARTS":-1}},
+		]
+		},
+	{"anchor":"useless"},
+	{"speaker": "ARTS", "text": "How dare you!"},
+	{"speaker": "ARTS", "text": "My voice has touched the hearts of millions."},
+	
+	{"anchor":"non_violent"},
+	{"speaker": "ARTS", "text": "Finally someone agrees."},
+	{"speaker": "ARTS", "text": "You wouldn't believe how many animals there are out here."},
+	{"choices":
+		[
+			{"text": "What's your spirit animal?", "goto":"spirit_animal"},
+			{"text": "You shouldn't call people that.", "goto":"human_animal"},
+		]
+		},
+	{"anchor":"human_animal"},
+	{"speaker": "ARTS", "text": "Oh! I wasn't talking about people I was the local wildlife."},
+	{"speaker": "ARTS", "text": "I volunteer at the family owned local animal shelter."},
+	{"speaker": "ARTS", "text": "We should go there sometime."},
+	{"CHOICE":"HOME"},
+	
+	{"anchor":"spirit_animal"},
+	{"speaker": "ARTS", "text": "Golden retriever for sure :)."},
+	{"speaker": "ARTS", "text": "What's yours? Black cat?"},
+	{"choices":
+		[
+			{"text": "Has to be, I love cats :)", "goto":"cats", "affection":{"ARTS":1}},
+			{"text": "I'm allergic to cats :(", "goto":"no_cats", "affection":{"ARTS":-1}},
+			{"text": "Oh it's an anteater Buzzfeed told me.", "goto":"buzzfeed", "affection":{"ARTS":1}},
+		]
+		},
+	{"anchor":"cats"},
+	{"speaker": "ARTS", "text": "Seems like we're a match."},
+	{"speaker": "ARTS", "text": "I volunteer at the local family-owned animal shelter."},
+	{"speaker": "ARTS", "text": "We should go there sometime."},
+	{"CHOICE":"HOME"},
+	
+	{"anchor":"no_cats"},
+	{"speaker": "ARTS", "text": "Campus has free health insurance you should get some allergy pills."},
+	{"Home Screen": "UW_Map", "transition":"fade"},
+	
+	{"anchor":"buzzfeed"},
+	{"speaker": "ARTS", "text": "Really? What a coincidence I love to eat"},
+	{"speaker": "ARTS", "text": "I know a jazz club that has amazzzzing food. Let me take you out sometime."},
+	{"CHOICE":"HOME"},
 ]
