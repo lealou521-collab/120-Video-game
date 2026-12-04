@@ -176,7 +176,7 @@ func _on_choice_selected(choice : Dictionary):
 	next_sentence_sound.play()
 
 func _on_transition_out_completed():
-	character.hide()
+	#character.hide_character()
 	#load new dialogue
 	if !dialogue_file.is_empty():
 		dialogue_lines = load_dialogue(dialogue_file)

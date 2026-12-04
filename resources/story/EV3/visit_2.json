@@ -1,0 +1,216 @@
+[
+	{"location": "EV3 Close up"},
+	{"speaker": "ENV", "text": "*You spot Dawn while walking down a path to EV3 after grabbing a coffee*"},
+	{"speaker": "ENV", "text": "*She's holding a large fancy looking camera*"},
+	{"choices": 
+		[
+			{"text": "HEY DAWN!!! *you yell from across the street*", "goto": "yell", "affection":{"ENV":-1}},
+			{"text": "*Cross the street and say hi*", "goto":"say_hi"},
+			{"text": "*Sneak up behind her and tap her on the shoulder*", "goto":"sneak"}
+		]
+		},
+		
+	{"anchor": "yell"},
+	{"speaker": "ENV", "text": "*People around you start staring and laughing after you accidentally screamed TOO loud...*"},
+	{"speaker": "ENV", "text": "*Dawn covers her face with her hands out of embarassment*"},
+	{"choices":
+		[
+			{"text": "*Cross the street and say hi*", "goto":"say_hi"},
+		]
+		},
+		
+	{"anchor": "say_hi"},
+	{"speaker": "ENV", "text": "Oh! Hey Y/N *she says yawning*"},
+	{"choices": 
+		[
+			{"text": "Hey... uhh are you okay?", "goto": "okay?"},
+			{"text": "Soooo how many hours of sleep did you get last night?", "goto": "sleep"}
+		]
+		},
+		
+	{"anchor": "sneak"},
+	{"speaker": "ENV", "text": "*She barely flinches and just turns around to you slowly*"},
+	{"speaker": "ENV", "text": "*Her undereyes are dark*"},
+	{"goto": "say_hi"},
+	
+	{"anchor": "okay?"},
+	{"speaker": "ENV", "text": "Yeaaaah..."},
+	{"goto": "all_night"},
+	
+	{"anchor": "sleep"},
+	{"speaker": "ENV", "text": "None."},
+	{"goto": "all_night"},
+	
+	{"anchor": "all_night"},
+	{"speaker": "ENV", "text": "I accidentally stayed up all night reading...The book was just toooo good."},
+	{"choices":
+		[
+			{"text": "What book?", "goto": "book"},
+			{"text": "Sounds like you need a coffee", "goto": "coffee"}
+		]
+		},
+	
+	{"anchor": "book"},
+	{"speaker": "ENV", "text": "Okay well, it wasn't exactly a book."},
+	{"speaker": "ENV", "text": "It was more like... online"},
+	{"speaker": "ENV", "text": "OKAY IT WAS FANFICTION."},
+	{"choices":
+		[
+			{"text": "That's so weird", "goto": "weird", "affection": {"ENV":-1}},
+			{"text": "Ha, were you reading Drary fiics or something?", "goto": "drary", "affection":{"ENV":-1}},
+			{"text": "Waaaaait valid", "goto": "valid", "affection":{"ENV":1}}	
+		]
+		},
+		
+	{"anchor": "weird"},
+	{"speaker": "ENV", "text": "This has fundamentally changed the way I view you as a person."},
+	{"goto": "end"},
+	
+	{"anchor": "drary"},
+	{"speaker": "ENV", "text": "HELL no. I have that tag blocked."},
+	{"goto": "yawn"},
+	
+	{"anchor": "valid"},
+	{"speaker": "ENV", "text": "I know right?!?"},
+	{"goto": "yawn"},
+	
+	{"anchor": "yawn"},
+	{"speaker": "ENV", "text": "*yawns again*"},
+	{"choices":
+		[
+			{"text": "Sounds like you need a Monster", "goto": "monster"},
+			{"text": "Sounds like you need a coffee", "goto": "coffee"}
+		]
+		},
+		
+	{"anchor": "monster"},
+	{"speaker": "ENV", "text": "Are you kidding?? Can you even pronounce half of the chemicals that are in those things?"},
+	{"speaker": "ENV", "text": "Not to mention they're like $5.50 on campus which is INSANE."},
+	{"choices": 
+		[
+			{"text": "Ok... well what about coffee?", "goto": "coffee"}
+		]
+		},
+		
+	{"anchor": "coffee"},
+	{"speaker": "ENV", "text": "I've actually never drank one before.."},
+	{"speaker": "ENV", "text": "I mean, I only ever drank my first soda when I was 13."},
+	{"speaker": "ENV", "text": "My parents were always strict with those things."},
+	{"choices":
+		[
+			{"text": "Ok... then let's get you your first coffee! My treat!", "goto": "my_treat", "affection":{"ENV":1}},
+			{"text": "If you want coffee you should get coffee, you're an adult now!", "goto": "adult"}
+		]
+		},
+		
+	{"anchor": "my_treat"},
+	{"speaker": "ENV", "text": "Awe thanks! Shall we go to SLC then? *she smiles*"},
+	{"goto": "SLC"},
+	
+	{"anchor": "adult"},
+	{"speaker": "ENV", "text": "Hmmm.. You're right. I'll try it. To SLC we go!"},
+	{"goto": "SLC"},
+	
+	{"anchor": "SLC"},
+	{"location": "SLC"},
+	{"speaker": "ENV", "text": "*The two of you arrive at the Tim Hortons"},
+	{"speaker": "ENV", "text": "Hmm.. I don't even know what do get... What do you think I'll like?"},
+	{"choices":
+		[
+			{"text": "Ice caap", "goto": "ice_caap"},
+			{"text": "French vanilla", "goto": "vanilla", "affection":{"ENV":1}},
+			{"text": "Original blend", "goto": "original"}
+		]
+		},
+		
+	{"anchor": "ice_caap"},
+	{"speaker": "ENV", "text": "*Dawn picks up her drink after ordering*"},
+	{"speaker": "ENV", "text": "Hmmm... it tastes okay. Not sure how I feel about the slushy consistency."},
+	{"goto": "continue_chat"},
+	
+	{"anchor": "vanilla"},
+	{"speaker": "ENV", "text": "*Dawn picks up her drink after ordering*"},
+	{"speaker": "ENV", "text": "WOW, I actually really enjoy this! It's like–comforting."},
+	{"goto": "continue_chat"},
+	
+	{"anchor": "original"},
+	{"speaker": "ENV", "text": "*Dawn picks up her drink after ordering*"},
+	{"speaker": "ENV", "text": "Hmm.. it's not bad, but it could use a little extra something to make it stand out."},
+	{"goto": "continue_chat"},
+	
+	{"anchor": "continue_chat"},
+	{"speaker": "ENV", "text": "The two of you take a seat and continue to chat over coffee."},
+	{"speaker": "ENV", "text": "...You notice Dawns leg start to bounce."},
+	{"speaker": "ENV", "text": "...Then she starts rambling"},
+	{"choices":
+		[
+			{"text": "Uhhh Dawn, don't tell me you're getting a caffiene high.", "goto": "caffiene"},
+			{"text": "So... was there a reason your parents didn't allow soda when you were a kid?", "goto": "caffiene"}
+		]
+		},
+		
+	{"anchor": "caffiene"},
+	{"speaker": "ENV", "text": "I meaaaan I think I'm definitely energized enough to finish my photography now!"},
+	{"speaker": "ENV", "text": "And by the way you're coming with me. This isn't an option."},
+	{"goto": "EV3"},
+	
+	{"anchor": "EV3"},
+	{"location": "EV3 Close up"},
+	{"speaker": "ENV", "text": "Around 200 photos and 2 hours later Dawn begins to crash."},
+	{"choices":
+		[
+			{"text": "I guess we can conclude that you cannot handle caffiene.", "goto": "handle"},
+			{"text": "Can I go home yet?", "goto": "home_yet", "affection":{"ENV":-1}}
+		]
+		},
+		
+	{"anchor": "handle"},
+	{"speaker": "ENV", "text": "Perhaps not..."},
+	{"speaker": "ENV", "text": "Or... perhaps I need to grow my tolerance as much as yours!"},
+	{"choices":
+		[
+			{"text": "Okay maybe not AS much as mine...", "goto": "final"}
+		]
+		},
+	
+	{"anchor": "home_yet"},
+	{"speaker": "ENV", "text": "I thought we were having fun? *she frowns*"},
+	{"choices":
+		[
+			{"text": "We are! I was only joking.", "goto": "oh"},
+			{"text": "YOU were.", "anchor": "mean"}
+		]
+		},
+		
+	{"anchor": "oh"},
+	{"speaker": "ENV", "text": "OH"},
+	{"choices":
+		[
+			{"text": "I guess we can conclude that you cannot handle caffiene.", "goto": "handle"}
+		]
+		},
+		
+	{"anchor": "mean"},
+	{"speaker": "ENV", "text": "Wow, I see how it is."},
+	{"goto": "end"},
+	
+	{"anchor": "final"},
+	{"speaker": "ENV", "text": "*Returns to yawning*"},
+	{"speaker": "ENV", "text": "I think I really do need to catch up on my sleep now."},
+	{"goto": "end"},
+	
+	{"anchor" : "end"},
+	{"speaker": "ENV", "text": "We should do this again sometime."},
+	{"choices":
+		[
+			{"text": "Home Screen","goto":"Map"},
+			{"text":"Continue", "goto":"Continue"}
+		]
+		},
+	{"anchor": "Map"},
+	{"Home Screen": "UW_Map", "transition":"fade"},
+	
+	{"anchor":"Continue"},
+	{"next_scene":"visit_3", "transition": "fade", "building": "EV3"}
+	
+]

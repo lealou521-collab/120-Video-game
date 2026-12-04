@@ -15,12 +15,12 @@
   ]},
 
   {"anchor": "stare_together"},
-  {"speaker": "ENG", "text": "*Glances over, startled, before letting out a quiet, relieved sigh* Oh, it's you from E7. Thank goodness you understand the tactical danger here."},
+  {"speaker": "ENG", "text": "*Glances over* Oh, it's you from E7. Thank goodness you understand the tactical danger here."},
   {"goto": "explain_situation"},
 
   {"anchor": "recognize_her"},
-  {"speaker": "ENG", "text": "*Winces and waves both hands frantically* Shh! Keep your voice down! Do you want us both to get chased down the ION tracks?!"},
-  {"speaker": "ENG", "text": "*Looks at you properly and softens slightly* ...Oh, hey. It's you from the study hall. Bad timing."},
+  {"speaker": "ENG", "text": "Shh! Keep your voice down! Do you want us both to get chased by geese down the ION tracks?!"},
+  {"speaker": "ENG", "text": " ...Oh, hey. It's you from the study hall. Bad timing."},
   {"goto": "explain_situation"},
 
   {"anchor": "provoke_geese"},
@@ -41,11 +41,11 @@
   ]},
 
   {"anchor": "ask_stamp"},
-  {"speaker": "ENG", "text": "*Cheeks turn slightly pink* You remembered that? ...I went with the one you saw earlier. Completely original. Definitely not from any childhood show."},
+  {"speaker": "ENG", "text": "You remembered that? ...I went with the one you saw earlier. Completely original. Definitely not from any childhood show."},
   {"goto": "goose_standoff"},
 
   {"anchor": "offer_carry"},
-  {"speaker": "ENG", "text": "*Hesitates before handing over the container* Okay, hold it completely level. If we lose these cube samples before I even get to the microplane grater, I'm failing this lab."},
+  {"speaker": "ENG", "text": "*Hesitates before handing over the container* Okay, hold it completely level. If we lose these samples, I'm failing this lab."},
   {"goto": "goose_standoff"},
 
   {"anchor": "soap_slide"},
@@ -54,7 +54,7 @@
 
   {"anchor": "goose_standoff"},
   {"speaker": "ENG", "text": "*The lead goose lets out a loud hiss, forcing both of you to take a synchronized step backward*"},
-  {"speaker": "ENG", "text": "*Mutters* Unbelievable. I'm ready to operate a spectrophotometer at 490 nanometers, and I'm defeated by a water fowl."},
+  {"speaker": "ENG", "text": "*Mutters* Unbelievable. I survived lin alg midterm, but i'm defeated by those stupid creatures."},
   {"choices": [
 	{"text": "Offer to act as a decoy so she can make a run for the E7 doors.", "goto": "decoy_plan", "affection": {"ENG": 2}},
 	{"text": "Tell her you don't mind being stuck on the stairs if it's with her.", "goto": "flirt_stairs", "affection": {"ENG": 3}},
@@ -62,7 +62,7 @@
   ]},
 
   {"anchor": "decoy_plan"},
-  {"speaker": "ENG", "text": "*Blinks in surprise* You'd seriously sacrifice your ankles to a Waterloo goose just to save my cube soap samples? ...That's weirdly sweet."},
+  {"speaker": "ENG", "text": "*Blinks in surprise* You'd seriously sacrifice your ankles to a Waterloo goose just to save my soap samples? ...That's weirdly sweet."},
   {"goto": "geese_clear"},
 
   {"anchor": "flirt_stairs"},
