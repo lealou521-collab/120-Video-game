@@ -4,7 +4,8 @@
 [ext_resource type="Script" uid="uid://dfs46okvg6uws" path="res://Programs/dialogue_ui.gd" id="2_ethgc"]
 [ext_resource type="Theme" uid="uid://dsim1aqiry7cy" path="res://Resources/Name Box.tres" id="3_01l7h"]
 [ext_resource type="Texture2D" uid="uid://qkoroiryxmi" path="res://Resources/download (1).png" id="3_xl4hb"]
-[ext_resource type="PackedScene" uid="uid://bghjnn8l1kami" path="res://Programs/button.tscn" id="4_ethgc"]
+[ext_resource type="PackedScene" uid="uid://bghjnn8l1kami" path="res://Scenes/button.tscn" id="4_ethgc"]
+[ext_resource type="PackedScene" uid="uid://dq6pfjm1n0f2p" path="res://Scenes/hearts.tscn" id="6_01l7h"]
 
 [node name="Dialogue UI" type="Control" unique_id=1311287659]
 layout_mode = 3
@@ -42,9 +43,9 @@ layout_mode = 1
 anchors_preset = 2
 anchor_top = 1.0
 anchor_bottom = 1.0
-offset_top = -179.0
+offset_top = -180.0
 offset_right = 300.0
-offset_bottom = -129.0
+offset_bottom = -130.0
 grow_vertical = 0
 theme = ExtResource("3_01l7h")
 
@@ -94,15 +95,49 @@ layout_mode = 2
 [node name="FirstChoice" parent="CenterContainer/ChoiceList" unique_id=548465628 instance=ExtResource("4_ethgc")]
 layout_mode = 2
 
-[node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=849771081]
-custom_minimum_size = Vector2(0, 180)
+[node name="SentencePauseTimer" type="Timer" parent="." unique_id=1076844871]
+unique_name_in_owner = true
+wait_time = 0.35
+one_shot = true
+
+[node name="TextBlipTimer" type="Timer" parent="." unique_id=867836756]
+unique_name_in_owner = true
+wait_time = 0.09
+
+[node name="TextBlipSound" type="AudioStreamPlayer2D" parent="." unique_id=1026417206]
+unique_name_in_owner = true
+
+[node name="Hearts" parent="." unique_id=828415497 instance=ExtResource("6_01l7h")]
+position = Vector2(990, 461.99997)
+scale = Vector2(0.19, 0.19)
+
+[node name="PanelContainer" type="PanelContainer" parent="Hearts" unique_id=1542763395]
+custom_minimum_size = Vector2(1000, 300)
+offset_left = -73.68457
+offset_top = -5.2631836
+offset_right = 926.3155
+offset_bottom = 294.73685
+theme = ExtResource("3_01l7h")
+
+[node name="CenterContainer2" type="CenterContainer" parent="." unique_id=166693962]
 layout_mode = 1
 anchors_preset = 12
 anchor_top = 1.0
 anchor_right = 1.0
 anchor_bottom = 1.0
+offset_top = -22.0
 grow_horizontal = 2
 grow_vertical = 0
 
-[node name="TextureRect" type="TextureRect" parent="HBoxContainer" unique_id=835832083]
+[node name="HBoxContainer" type="HBoxContainer" parent="CenterContainer2" unique_id=689281649]
 layout_mode = 2
+theme_override_constants/separation = 30
+
+[node name="Save" type="Button" parent="CenterContainer2/HBoxContainer" unique_id=858515914]
+layout_mode = 2
+text = "Save"
+
+[node name="Load" type="Button" parent="CenterContainer2/HBoxContainer" unique_id=639780236]
+layout_mode = 2
+text = "Load
+"

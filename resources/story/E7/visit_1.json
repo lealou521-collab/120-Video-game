@@ -1,10 +1,11 @@
 [
-  {"location": "E7_inside"},
-  {"choices": [
-	{"text": "Hey, is it okay if I study here too?", "goto": "study_here"},
-	{"text": "Hey are you using both whiteboards?", "goto": "whiteboards"},
-	{"text": "What you writing?", "goto": "writing"}
-  ]},
+	{"location": "E7_inside"},
+	{"speaker": "ENG", "text": "You walk into a study room to see ENG filling up a white board with calculations"},
+	{"choices": [
+		{"text": "Hey, is it okay if I study here too?", "goto": "study_here"},
+		{"text": "Hey are you using both whiteboards?", "goto": "whiteboards"},
+		{"text": "What you writing?", "goto": "writing"}
+	  ]},
 
   {"anchor": "study_here"},
   {"speaker": "ENG", "text": "*Turns around slightly annoyed* Uh yeah obviously its a open study hall"},
@@ -24,17 +25,17 @@
 	{"text": "No...Just wanna give you space", "goto": "give_space", "affection": {"ENG": 1}}
   ]},
 
-  {"anchor": "no_space"},
-  {"speaker": "ENG", "text": "Sorry. Working on a big project."},
-  {"choices": [
-	{"text": "Oh my god! What's your final project?", "goto": "final_project"}
-  ]},
+	  {"anchor": "no_space"},
+	  {"speaker": "ENG", "text": "Sorry. Working on a big project."},
+	  {"choices": [
+		{"text": "Oh my god! What's your final project?", "goto": "final_project"}
+	  ]},
 
-  {"anchor": "give_space"},
-  {"speaker": "ENG", "text": "*Nods*"},
-  {"choices": [
-	{"text": "What you writing?", "goto": "writing"}
-  ]},
+	  {"anchor": "give_space"},
+	  {"speaker": "ENG", "text": "*Nods*"},
+	  {"choices": [
+		{"text": "What you writing?", "goto": "writing"}
+	  ]},
 
   {"anchor": "writing"},
   {"speaker": "ENG", "text": "*Irritated* Something for design studio what's it to you?"},
@@ -43,20 +44,20 @@
 	{"text": "Just curious it looks super detailed *show picture of whiteboard full of crude drawings of stamp designs*", "goto": "curious", "affection": {"ENG": 1}}
   ]},
 
-  {"anchor": "final_project"},
-  {"speaker": "ENG", "text": "We're making soap."},
-  {"goto": "stamp_choices"},
+	  {"anchor": "final_project"},
+	  {"speaker": "ENG", "text": "We're making soap."},
+	  {"goto": "stamp_choices"},
 
-  {"anchor": "curious"},
-  {"speaker": "ENG", "text": "Thanks I guess. I can't decide between which soap design to do."},
-  {"goto": "stamp_choices"},
+	  {"anchor": "curious"},
+	  {"speaker": "ENG", "text": "Thanks I guess. I can't decide between which soap design to do."},
+	  {"goto": "stamp_choices"},
 
-  {"anchor": "stamp_choices"},
-  {"choices": [
-	{"text": "Is that the LPS logo on the stamp?", "goto": "lps_denial"},
-	{"text": "Is this MLP?", "goto": "mlp_denial"},
-	{"text": "Is that a Lalaloopsy doll head on the stamp?", "goto": "lala_denial"}
-  ]},
+	  {"anchor": "stamp_choices"},
+	  {"choices": [
+		{"text": "Is that the LPS logo on the stamp?", "goto": "lps_denial"},
+		{"text": "Is this MLP?", "goto": "mlp_denial"},
+		{"text": "Is that a Lalaloopsy doll head on the stamp?", "goto": "lala_denial"}
+	  ]},
 
   {"anchor": "lps_denial"},
   {"speaker": "ENG", "text": "*Embarrassed* What! No. I made these up. I'm not a child."},
@@ -82,13 +83,13 @@
 	{"text": "That's good I don't think anybody would buy that soap.", "goto": "would_not_buy", "affection": {"ENG": -2}}
   ]},
 
-  {"anchor": "would_buy"},
-  {"speaker": "ENG", "text": "Thanks *slight smile before turning back to the board*"},
-  {"goto": "end"},
+	  {"anchor": "would_buy"},
+	  {"speaker": "ENG", "text": "Thanks *slight smile before turning back to the board*"},
+	  {"goto": "end"},
 
-  {"anchor": "would_not_buy"},
-  {"speaker": "ENG", "text": "Good thing you're not in my target demographic. *Turns back to whiteboard*"},
-  {"goto": "end"},
+	  {"anchor": "would_not_buy"},
+	  {"speaker": "ENG", "text": "Good thing you're not in my target demographic. *Turns back to whiteboard*"},
+	  {"goto": "end"},
 
   {"anchor": "lps_fav_show"},
   {"speaker": "ENG", "text": "*Quieter and hesitant* Really? I watched them a lot as a kid...who's your favorite character?"},
@@ -120,13 +121,13 @@
   {"speaker": "ENG", "text": "Mittens! Oh cool, good choice."},
   {"goto": "wrap_up"},
 
-  {"anchor": "diff_char"},
-  {"speaker": "ENG", "text": "They're alright I guess."},
-  {"goto": "wrap_up"},
+	  {"anchor": "diff_char"},
+	  {"speaker": "ENG", "text": "They're alright I guess."},
+	  {"goto": "wrap_up"},
 
-  {"anchor": "wrap_up"},
-  {"speaker": "ENG", "text": "I have to get back to work. It was nice meeting you."},
-  {"goto": "end"},
+	  {"anchor": "wrap_up"},
+	  {"speaker": "ENG", "text": "I have to get back to work. It was nice meeting you."},
+	  {"goto": "end"},
 
   {"anchor": "end"},
   {"speaker": "ENG", "text": "*Goes back to sketching on the whiteboard, glancing over once before you leave*"},

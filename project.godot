@@ -19,6 +19,9 @@ config/features=PackedStringArray("4.7", "GL Compatibility")
 SceneManager="*uid://co3c1cli1ggrb"
 LocationManager="*uid://cksisg1nfufqq"
 AffectionManager="*uid://bm3ye8awvg820"
+SaveManager="*uid://bo54f72bwe6wy"
+GameState="*uid://bo3bitosmgne1"
+TextBlipSound="*uid://b3aee1un38vcl"
 
 [display]
 
