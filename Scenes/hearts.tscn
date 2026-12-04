@@ -4,18 +4,19 @@
 
 [node name="Hearts" type="Node2D" unique_id=828415497]
 
-[node name="Empty" type="HBoxContainer" parent="." unique_id=1748818426]
+[node name="HeartContainer" type="HBoxContainer" parent="." unique_id=1748818426]
+unique_name_in_owner = true
 offset_right = 40.0
 offset_bottom = 40.0
 
-[node name="Heart1" type="TextureRect" parent="Empty" unique_id=1163893888]
+[node name="Heart1" type="TextureRect" parent="HeartContainer" unique_id=1163893888]
 layout_mode = 2
 texture = ExtResource("1_17tlr")
 
-[node name="Heart2" type="TextureRect" parent="Empty" unique_id=100138573]
+[node name="Heart2" type="TextureRect" parent="HeartContainer" unique_id=100138573]
 layout_mode = 2
 texture = ExtResource("1_17tlr")
 
-[node name="Heart3" type="TextureRect" parent="Empty" unique_id=2034831048]
+[node name="Heart3" type="TextureRect" parent="HeartContainer" unique_id=2034831048]
 layout_mode = 2
 texture = ExtResource("1_17tlr")

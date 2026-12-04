@@ -6,6 +6,8 @@
 [ext_resource type="Texture2D" uid="uid://qkoroiryxmi" path="res://Resources/download (1).png" id="3_xl4hb"]
 [ext_resource type="PackedScene" uid="uid://bghjnn8l1kami" path="res://Scenes/button.tscn" id="4_ethgc"]
 [ext_resource type="PackedScene" uid="uid://dq6pfjm1n0f2p" path="res://Scenes/hearts.tscn" id="6_01l7h"]
+[ext_resource type="Theme" uid="uid://b6watt374vnff" path="res://save_slot.tres" id="7_84eoy"]
+[ext_resource type="Script" uid="uid://wu80vef6mpp0" path="res://Scenes/hearts.gd" id="7_coevy"]
 
 [node name="Dialogue UI" type="Control" unique_id=1311287659]
 layout_mode = 3
@@ -108,8 +110,10 @@ wait_time = 0.09
 unique_name_in_owner = true
 
 [node name="Hearts" parent="." unique_id=828415497 instance=ExtResource("6_01l7h")]
+unique_name_in_owner = true
 position = Vector2(990, 461.99997)
 scale = Vector2(0.19, 0.19)
+script = ExtResource("7_coevy")
 
 [node name="PanelContainer" type="PanelContainer" parent="Hearts" unique_id=1542763395]
 custom_minimum_size = Vector2(1000, 300)
@@ -134,10 +138,35 @@ layout_mode = 2
 theme_override_constants/separation = 30
 
 [node name="Save" type="Button" parent="CenterContainer2/HBoxContainer" unique_id=858515914]
+unique_name_in_owner = true
 layout_mode = 2
 text = "Save"
 
 [node name="Load" type="Button" parent="CenterContainer2/HBoxContainer" unique_id=639780236]
+unique_name_in_owner = true
 layout_mode = 2
 text = "Load
 "
+
+[node name="Back" type="Button" parent="CenterContainer2/HBoxContainer" unique_id=132043902]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Back"
+
+[node name="SaveMenuPanel" type="PanelContainer" parent="." unique_id=100824367]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 250)
+layout_mode = 1
+anchors_preset = 14
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_top = -5.0
+offset_bottom = 5.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("7_84eoy")
+
+[node name="SaveSlotsContainer" type="HBoxContainer" parent="SaveMenuPanel" unique_id=83377599]
+unique_name_in_owner = true
+layout_mode = 2

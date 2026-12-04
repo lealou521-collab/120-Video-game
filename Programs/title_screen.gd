@@ -19,31 +19,35 @@ func _ready():
 	# Ensure NameInputPanel starts hidden
 	name_input_panel.modulate.a = 0.0
 	name_input_panel.hide()
+	
 	# Connect signals
 	new_game_button.pressed.connect(_on_new_game_button_pressed)
+	load_game_button.pressed.connect(_on_load_game_pressed)
 	quit_button.pressed.connect(_on_quit_button_pressed)
 	continue_button.pressed.connect(_on_continue_pressed)
-	SceneManager.transition_out_completed.connect(_on_transition_out_completed, CONNECT_ONE_SHOT)
+	back_button.pressed.connect(_on_back_pressed)
+	#SceneManager.transition_out_completed.connect(_on_transition_out_completed, CONNECT_ONE_SHOT)
 
 func _on_new_game_button_pressed():
 	GameState.reset()
+	AffectionManager.reset()
+	LocationManager.reset()
 	_fade_out_node(title_menu, func():
 		name_input_panel.show()
 		_fade_in_node(name_input_panel)
 		name_input.grab_focus()
 	)
-	SceneManager.transition_out()
 
 func _on_continue_pressed() -> void:
 	var chosen_name := name_input.text.strip_edges()
 	if chosen_name.is_empty():
 		chosen_name = "Y/N"
 	GameState.player_name = chosen_name
-	SceneManager.transition_out()
 	SceneManager.transition_out_completed.connect(
 		func(): SceneManager.change_scene("res://scenes/UW_Map.tscn"),
 		CONNECT_ONE_SHOT
 	)
+	SceneManager.transition_out()
 
 func _on_load_game_pressed() -> void:
 	# Check if any saves exist at all
