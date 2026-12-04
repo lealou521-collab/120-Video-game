@@ -1,7 +1,7 @@
 [
   {"location": "E7"},
   {"speaker": "ENG", "text": "*Steps out of the E7 glass doors carrying a lab bin and a data clipboard, taking a deep breath of fresh air*"},
-  {"speaker": "ENG", "text": "*Spots you walking past the building and perks up immediately* Oh! Hey! Perfect timing."},
+  {"speaker": "ENG", "text": "*Spots you walking past the building* Oh! Hey! Perfect timing."},
   {"choices": [
 	{"text": "How did the soap property tests go in the lab?", "goto": "ask_tests"},
 	{"text": "Did you survive the vortex mixers and spec machine without any errors?", "goto": "tease_lab", "affection": {"ENG": 1}},
@@ -25,7 +25,7 @@
 
   {"anchor": "soap_gift_intro"},
   {"speaker": "ENG", "text": "*Reaches into her lab bin and pulls out a small, neatly wrapped sample bar*"},
-  {"speaker": "ENG", "text": "We had one extra bar left over after testing. It's the one stamped with our final geometric design."},
+  {"speaker": "ENG", "text": "We had one extra bar left over after testing. It's the one stamped with my design you saw earlier."},
   {"speaker": "ENG", "text": "Since you helped me rescue the whole batch from the geese earlier, it's only fair you get an officially property-tested prototype."},
   {"choices": [
 	{"text": "Accept the soap and tell her you're impressed by her lab data.", "goto": "impressed_soap", "affection": {"ENG": 3}},
@@ -42,7 +42,7 @@
   {"goto": "date_invite"},
 
   {"anchor": "stamp_tease"},
-  {"speaker": "ENG", "text": "*Gasps playfully and lightly nudges your shoulder* Hey! I told you, it is a strictly geometric star stamp! Do not ruin my scientific credibility on data day!"},
+  {"speaker": "ENG", "text": "*Gasps playfully and lightly nudges your shoulder* Hey! I told you, it is a strictly imaginary design! Do not ruin my scientific credibility on data day!"},
   {"goto": "date_invite"},
 
   {"anchor": "date_invite"},
