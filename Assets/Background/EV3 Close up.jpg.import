@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cvjglnfkac0mo"
-path="res://.godot/imported/EV3 Close up.jpg-6b3a899afa43c7445394927fe9294d2d.ctex"
+path="res://.godot/imported/EV3 Close up.jpg-b324bbc4d98c579c96fc8cfe55c786a3.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/Background/EV3 Close up.jpg"
-dest_files=["res://.godot/imported/EV3 Close up.jpg-6b3a899afa43c7445394927fe9294d2d.ctex"]
+source_file="res://Assets/Background/EV3 Close up.jpg"
+dest_files=["res://.godot/imported/EV3 Close up.jpg-b324bbc4d98c579c96fc8cfe55c786a3.ctex"]
 
 [params]
 
