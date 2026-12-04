@@ -1,10 +1,12 @@
 extends Node2D
+signal acceptance_letter_texture
 
-##Loads main scene default 2D layer before hurt cutting to transformed layer from .json
+##Loads main scene default 2D layer before changing to the assets set in the .json file
 @onready var background = %TextureRect
 @onready var character = %Character
 @onready var dialogue_ui = %"Dialogue UI"
 @onready var next_sentence_sound = %NextSentenceSound
+@onready var acceptance_letter = %AcceptanceLetter
 
 var transition_effect: String = "fade"
 var dialogue_file: String = ""
@@ -101,7 +103,9 @@ func process_current_line():
 	if line.has("Letter Screen"):
 		dialogue_file = ""
 		#Direct to letter screen
+		var letter_file =  "res://Assets/acceptance letters/"+ line["Letter Screen"]+ "_" +"letter"+".png"
 		transition_effect = line.get("transition","fade")
+		acceptance_letter_texture.emit(letter_file)
 		SceneManager.transition_out(transition_effect)
 		SceneManager.change_scene("res://Scenes/Letter.tscn")
 		return

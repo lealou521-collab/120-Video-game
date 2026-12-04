@@ -79,7 +79,8 @@
 		]
 		},
 	{"anchor":"insulted"},
-	{"speaker": "ARTS", "text":"Someone clearly doesn't know the cultural history behind vibrato.", "goto":"end"},
+	{"speaker": "ARTS", "text":"Someone clearly doesn't know the cultural history behind vibrato."},
+	{"Home Screen": "UW_Map", "transition":"fade"},
 	
 	{"anchor" : "end"},
 	{"speaker": "ARTS", "text": "Well if you ever wanted to practice singing together hit me up. I loooovvvee an audience. *winks*"},

@@ -4,7 +4,7 @@
 	{"speaker": "ENV", "text": "*She's holding a large fancy looking camera*"},
 	{"choices": 
 		[
-			{"text": "HEY DAWN!!! *you yell from across the street*", "goto": "yell", "affection":{"ENV":-1}},
+			{"text": "HEY DAWN!!! *you yell from across the street*", "goto": "yell"},
 			{"text": "*Cross the street and say hi*", "goto":"say_hi"},
 			{"text": "*Sneak up behind her and tap her on the shoulder*", "goto":"sneak"}
 		]
@@ -20,7 +20,7 @@
 		},
 		
 	{"anchor": "say_hi"},
-	{"speaker": "ENV", "text": "Oh! Hey Y/N *she says yawning*"},
+	{"speaker": "ENV", "text": "Oh! Hey *she says yawning*"},
 	{"choices": 
 		[
 			{"text": "Hey... uhh are you okay?", "goto": "okay?"},
@@ -29,7 +29,7 @@
 		},
 		
 	{"anchor": "sneak"},
-	{"speaker": "ENV", "text": "*She barely flinches and just turns around to you slowly*"},
+	{"speaker": "ENV", "text": "*She barely flinches and turns around to face you slowly*"},
 	{"speaker": "ENV", "text": "*Her undereyes are dark*"},
 	{"goto": "say_hi"},
 	
@@ -57,14 +57,14 @@
 	{"choices":
 		[
 			{"text": "That's so weird", "goto": "weird", "affection": {"ENV":-1}},
-			{"text": "Ha, were you reading Drary fiics or something?", "goto": "drary", "affection":{"ENV":-1}},
-			{"text": "Waaaaait valid", "goto": "valid", "affection":{"ENV":1}}	
+			{"text": "Ha, were you reading Drary fics or something?", "goto": "drary"},
+			{"text": "Waaaaait valid", "goto": "valid"}	
 		]
 		},
 		
 	{"anchor": "weird"},
 	{"speaker": "ENV", "text": "This has fundamentally changed the way I view you as a person."},
-	{"goto": "end"},
+	{"Home Screen": "UW_Map", "transition":"fade"},
 	
 	{"anchor": "drary"},
 	{"speaker": "ENV", "text": "HELL no. I have that tag blocked."},
@@ -113,7 +113,7 @@
 	
 	{"anchor": "SLC"},
 	{"location": "SLC"},
-	{"speaker": "ENV", "text": "*The two of you arrive at the Tim Hortons"},
+	{"speaker": "ENV", "text": "*The two of you arrive at the Tim Hortons*"},
 	{"speaker": "ENV", "text": "Hmm.. I don't even know what do get... What do you think I'll like?"},
 	{"choices":
 		[
@@ -160,7 +160,7 @@
 	{"choices":
 		[
 			{"text": "I guess we can conclude that you cannot handle caffiene.", "goto": "handle"},
-			{"text": "Can I go home yet?", "goto": "home_yet", "affection":{"ENV":-1}}
+			{"text": "Can I go home yet?", "goto": "home_yet"}
 		]
 		},
 		
@@ -178,7 +178,7 @@
 	{"choices":
 		[
 			{"text": "We are! I was only joking.", "goto": "oh"},
-			{"text": "YOU were.", "anchor": "mean"}
+			{"text": "YOU were.", "goto": "mean", "affection":{"ENV":-1}}
 		]
 		},
 		
@@ -192,7 +192,7 @@
 		
 	{"anchor": "mean"},
 	{"speaker": "ENV", "text": "Wow, I see how it is."},
-	{"goto": "end"},
+	{"Home Screen": "UW_Map", "transition":"fade"},
 	
 	{"anchor": "final"},
 	{"speaker": "ENV", "text": "*Returns to yawning*"},

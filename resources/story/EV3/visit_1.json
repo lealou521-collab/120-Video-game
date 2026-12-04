@@ -21,7 +21,7 @@
 		[
 			{"text": "That's so smart, what flowers are native?", "goto": "flowers_native?"},
 			{"text": "What if they just rip it out?", "goto": "rip_out"},
-			{"text": "Native flowers are so ugly.", "goto": "ugly"}
+			{"text": "Native flowers are so ugly.", "goto": "ugly", "affection":{"ENV":-1}}
 		]
 		},
 		
@@ -30,7 +30,7 @@
 		[
 			{"text": "That's fair, they don't even shovel", "goto":"shovel"},
 			{"text": "Yeah, what are you planting?", "goto": "first_choice"},
-			{"text": "The university doesn't owe you anything but education.", "goto": "irritated"}
+			{"text": "The university doesn't owe you anything but education.", "goto": "irritated", "affection":{"ENV":-1}}
 		]
 		},
 		
@@ -52,7 +52,7 @@
 	
 	{"anchor": "ugly"},
 	{"speaker": "ENV", "text": "*Irritated* Mother nature doesn't make mistakes. Lawn grass isn't the epitome of beauty." },
-	{"goto": "end"},
+	{"Home Screen": "UW_Map", "transition":"fade"},
 	
 	{"anchor": "shovel"},
 	{"speaker": "ENV", "text": "I know right I'm just trying to help out in whatever way I can. And if planting flowers is the first step I'll do it!"},
@@ -60,7 +60,7 @@
 	
 	{"anchor": "irritated"},
 	{"speaker": "ENV", "text": "*Irritated* If you want to live on a sad depressing campus be my guest. I'd rather be happy than a robot for capitalism."},
-	{"goto": "end"},
+	{"Home Screen": "UW_Map", "transition":"fade"},
 	
 	{"anchor": "further_qns"},
 	{"choices":
@@ -88,8 +88,8 @@
 	{"anchor": "forage_qns"},
 	{"choices":
 		[
-			{"text": "How can you tell if they're good to eat?", "goto": "eat"},
-			{"text": "You eat food off the ground? Gross", "goto": "gross"},
+			{"text": "How can you tell if they're good to eat?", "goto": "eat", "affection":{"ENV":1}},
+			{"text": "You eat food off the ground? Gross", "goto": "gross", "affection":{"ENV":-1}},
 			{"text": "I grow plants at home, herbs are so expensive.", "goto": "gardening"}
 		]
 		},
@@ -100,7 +100,7 @@
 	
 	{"anchor": "gross"},
 	{"speaker": "ENV", "text": "Mother nature gives back to us. If you don't want her gifts then suit yourself."},
-	{"goto": "end"},
+	{"Home Screen": "UW_Map", "transition":"fade"},
 	
 	{"anchor": "gardening"},
 	{"speaker": "ENV", "text": "Gardening! I'm terrible with plants :c I keep killing my succulents."},
@@ -109,8 +109,8 @@
 	{"anchor": "garden_choices"},
 	{"choices":
 		[
-			{"text": "I can show you the basics!", "goto": "basics"},
-			{"text": "It's not for everybody.", "goto": "no_garden"}
+			{"text": "I can show you the basics!", "goto": "basics", "affection":{"ENV":1}},
+			{"text": "It's not for everybody.", "goto": "no_garden", "affection":{"ENV":-1}}
 		]
 		},
 		
@@ -120,7 +120,7 @@
 	
 	{"anchor": "no_garden"},
 	{"speaker": "ENV", "text": "Heh, maybe not. I'll leave it to the gardening centres."},
-	{"goto": "end"},
+	{"Home Screen": "UW_Map", "transition":"fade"},
 	
 	{"anchor" : "end"},
 	{"speaker": "ENV", "text": "*checks pocket watch* I really lost track of time! I've got to get to class now–it was nice meeting you."},

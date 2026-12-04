@@ -14,7 +14,7 @@
 	{"speaker": "ARTS", "text": "I don't think you'd know him."},
 	{"choices":
 		[
-			{"text": "What are you whistling?","goto":"name"},
+			{"text": "What's his name?'","goto":"name"},
 			{"text": "Sounds like terrible music.", "goto":"bigot"},
 			{"text": "You're really good at whistling.", "goto":"love_whistling"}
 		]
@@ -32,7 +32,17 @@
 	{"anchor": "love_ludwig"},
 	{"speaker": "ARTS", "text": "You have great taste."},
 	{"speaker": "ARTS", "text": "I know this great jazz club, we should go together!"},
-	{"ADD CHOICE":"HOME"},
+	{"choices":
+		[
+			{"text": "Home Screen","goto":"Map"},
+			{"text":"Continue", "goto":"Continue"}
+		]
+		},
+	{"anchor": "Map"},
+	{"Home Screen": "UW_Map", "transition":"fade"},
+	
+	{"anchor":"Continue"},
+	{"next_scene":"visit_3", "transition": "fade", "building": "HH"},
 	
 	{"anchor": "hate_classical"},
 	{"speaker": "ARTS", "text": "You uncultured vulture."},
@@ -105,7 +115,7 @@
 	
 	{"anchor":"third_choice"},
 	{"speaker": "ARTS", "text": "Heh that's cute."},
-	{"speaker": "ARTS", "text": "but you don't have the lung capacity to keep up with me."},
+	{"speaker": "ARTS", "text": "But you don't have the lung capacity to keep up with me."},
 	{"Home Screen": "UW_Map", "transition":"fade"},
 	
 	{"anchor":"second_choice"},
@@ -160,7 +170,12 @@
 		},
 	{"anchor":"together_thrift"},
 	{"speaker": "ARTS", "text": "Okay, let's go together later today :)"},
-	{"CHOICE":"HOME"},
+	{"choices":
+		[
+			{"text": "Home Screen","goto":"Map"},
+			{"text":"Continue", "goto":"Continue"}
+		]
+		},
 	
 	{"anchor":"boss"},
 	{"speaker": "ARTS", "text": "Uhm...okay your majesty. Those shoes say otherwise."},
@@ -206,7 +221,12 @@
 	{"speaker": "ARTS", "text": "Oh! I wasn't talking about people I was the local wildlife."},
 	{"speaker": "ARTS", "text": "I volunteer at the family owned local animal shelter."},
 	{"speaker": "ARTS", "text": "We should go there sometime."},
-	{"CHOICE":"HOME"},
+	{"choices":
+		[
+			{"text": "Home Screen","goto":"Map"},
+			{"text":"Continue", "goto":"Continue"}
+		]
+		},
 	
 	{"anchor":"spirit_animal"},
 	{"speaker": "ARTS", "text": "Golden retriever for sure :)."},
@@ -222,7 +242,12 @@
 	{"speaker": "ARTS", "text": "Seems like we're a match."},
 	{"speaker": "ARTS", "text": "I volunteer at the local family-owned animal shelter."},
 	{"speaker": "ARTS", "text": "We should go there sometime."},
-	{"CHOICE":"HOME"},
+	{"choices":
+		[
+			{"text": "Home Screen","goto":"Map"},
+			{"text":"Continue", "goto":"Continue"}
+		]
+		},
 	
 	{"anchor":"no_cats"},
 	{"speaker": "ARTS", "text": "Campus has free health insurance you should get some allergy pills."},
@@ -231,5 +256,10 @@
 	{"anchor":"buzzfeed"},
 	{"speaker": "ARTS", "text": "Really? What a coincidence I love to eat"},
 	{"speaker": "ARTS", "text": "I know a jazz club that has amazzzzing food. Let me take you out sometime."},
-	{"CHOICE":"HOME"},
+	{"choices":
+		[
+			{"text": "Home Screen","goto":"Map"},
+			{"text":"Continue", "goto":"Continue"}
+		]
+		},
 ]

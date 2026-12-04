@@ -3,7 +3,7 @@
 	{"speaker": "ENV", "text": "*You are waiting on a bench for Dawn while scrolling on your phone*"},
 	{"speaker": "ENV", "text": "*clunk clunk clunk*"},
 	{"speaker": "ENV", "text": "Dawn walks over carrying a huge satchel thats bursting at the seems"},
-	{"speaker": "ENV", "text": "Y/N I'm sorry I'm late!"},
+	{"speaker": "ENV", "text": "I'm sorry I'm late!"},
 	{"speaker": "ENV", "text": "I spotted a rufous hummingbird on the way over here and I just had to document it for my scrapbook!"},
 	{"choices":
 		[
@@ -16,8 +16,8 @@
 	{"speaker": "ENV", "text": "*Dawn whips out her big camera from her satchel and shows you the photo.*"},
 	{"choices":
 		[
-			{"text": "Oh.", "goto": "oh", "affection":{"ENV":-1}},
-			{"text": "So cute! It was worth being late.", "goto": "worth", "affection":{"ENV":1}}
+			{"text": "Oh.", "goto": "oh"},
+			{"text": "So cute! It was worth being late.", "goto": "worth"}
 		]
 		},
 		
@@ -43,8 +43,8 @@
 	{"choices":
 		[
 			{"text": "Why do you have so many knives...", "goto": "knives"},
-			{"text": "That's awesome! You came so prepared :3", "goto": "prepared", "affection":{"ENV":1}},
-			{"text": "You didn't need to bring allat, aren't we just like collecting pinecones", "goto": "pinecones", "affection":{"ENV":-1}}
+			{"text": "That's awesome! You came so prepared :3", "goto": "prepared"},
+			{"text": "You didn't need to bring allat, aren't we just like collecting pinecones", "goto": "pinecones"}
 		]
 		},
 		
@@ -76,7 +76,7 @@
 	{"speaker": "ENV", "text": "Yay! That's my favourite! and it's the perfect season for it too!"},
 	{"speaker": "ENV", "text": "*The two of you wander the forest, knives in hand, grabbing mushrooms you come across.*"},
 	{"speaker": "ENV", "text": "*You fill a few containers.*"},
-	{"speaker": "ENV", "text": "Y/N Look! Morels! You can eat those y'know.."},
+	{"speaker": "ENV", "text": "Look! Morels! You can eat those y'know.."},
 	{"choices":
 		[
 			{"text": "Hell no, that's gross", "goto": "gross", "affection":{"ENV":-1}},
@@ -167,29 +167,20 @@
 	{"choices":
 		[
 			{"text": "I had a lot of fun too... goodnight Dawn", "goto": "end"},
-			{"text": "I like you a lot, Dawn", "goto": "accept"}
+			{"text": "I like you a lot, Dawn", "goto": "accept", "affection":{"ENV":1}}
 		]
 		},
 		
 	{"anchor": "accept"},
 	{"speaker": "ENV", "text": "*She kisses you on the cheek before leaving*"},
-	{"goto": "end"},
+	{"goto": "end_accept"},
 	
 	{"anchor" : "end"},
 	{"speaker": "ENV", "text": "Cya!"},
-	{"choices":
-		[
-			{"text": "Home Screen","goto":"Map"},
-		]
-		},
-	{"anchor": "Map"},
 	{"Home Screen": "UW_Map", "transition":"fade"},
 	
-		
-		
-	
-	
-	
-	
+	{"anchor" : "end_accept"},
+	{"speaker": "ENV", "text": "Cya!"},
+	{"Letter Screen":"env", "transition":"fade"}
 	
 ]
