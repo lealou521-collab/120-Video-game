@@ -16,15 +16,20 @@ const CURRENT_SAVE_VERSION: int = 1
 
 func _ready() -> void:
 	#Ensure the saves directory exists when teh game starts
-	DirAccess.make_dir_recursive_absolute(SAVE_DIR)
+	#DirAccess.make_dir_recursive_absolute(SAVE_DIR)
+	var absolute_path = ProjectSettings.globalize_path(SAVE_DIR)
+	DirAccess.make_dir_recursive_absolute(absolute_path)
+	for i in range(MAX_SLOTS):
+		delete_save(i)
 
 # Save the current game state to the given slot (0-index)
 # Reads all data from the GameState autoload and writes it to a file
 # Using whichever method is currently selected
-func save_game(slot: int) -> void:
-	_save_json(slot)
-	game_saved.emit(slot)
-	pass # Replace with function body.
+func save_game(slot: int) -> bool:
+	var success = _save_json(slot)
+	if success:
+		game_saved.emit(slot)
+	return success
 
 
 # Load game state from the given slot (0-index).
@@ -61,9 +66,13 @@ func _get_path(slot: int, extension: String) -> String:
 	return SAVE_DIR + "slot_%d.%s" % [slot, extension]
 
 
-func _save_json(slot: int) -> void:
+func _save_json(slot: int) -> bool:
 	# Get all game states as a dictionary
 	var data: Dictionary = GameState.to_dict()
+	# Save individual affection levels
+	data["affection_levels"] = AffectionManager.to_dict()
+	# Save location visits
+	data["location_data"] = LocationManager.to_dict()
 	# Convert the dictionary to a JSON string
 	# The second argument adds indentation for readability (2 spaces).
 	var json_string: String = JSON.stringify(data, "	")
@@ -71,8 +80,10 @@ func _save_json(slot: int) -> void:
 	var file := FileAccess.open(_get_path(slot, "json"), FileAccess.WRITE)
 	if file == null:
 		push_error("SaveManager: Failed to open JSON file for writing: "+ error_string(FileAccess.get_open_error()))
-		return
+		return false
 	file.store_string(json_string)
+	file.close()
+	return true
 
 func _load_json(slot: int) -> bool:
 	var path := _get_path(slot, "json")
@@ -108,6 +119,8 @@ func _load_json(slot: int) -> bool:
 
 	# Apply the loaded data to GameState.
 	GameState.from_dict(data)
+	AffectionManager.from_dict(data.get("affection_levels", {}))
+	LocationManager.from_dict(data.get("location_data", {}))
 	return true
 
 func _migrate_save_data(data: Dictionary) -> Dictionary:

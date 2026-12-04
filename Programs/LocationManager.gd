@@ -1,10 +1,5 @@
 extends Node
 
-
-# Called when the node enters the scene tree for the first time.
-func _ready() -> void:
-	pass # Replace with function body.
-
 var affection_requirements = {
 	"HH": {
 		2: {
@@ -83,6 +78,9 @@ var current_location: String = ""
 var current_scene: String = ""
 
 func visit_location(location: String):
+	if not location_visits.has(location):
+		location_visits[location] = 0
+	
 	var next_visit = location_visits.get(location, 0) + 1
 	# Check if this visit has an affection requirement
 	if affection_requirements.has(location):
@@ -99,6 +97,26 @@ func visit_location(location: String):
 	location_visits[location] = next_visit
 	return next_visit 
 
-
 func get_visit_count(location: String):
 	return location_visits.get(location, 0)
+
+# Convert location data into a dictionary for saving
+func to_dict() -> Dictionary:
+	return {
+		"location_visits": location_visits.duplicate(true),
+		"current_location": current_location,
+		"current_scene": current_scene
+	}
+
+# Restore location data from a save file
+func from_dict(data: Dictionary) -> void:
+	location_visits = data.get("location_visits", location_visits).duplicate(true)
+	current_location = data.get("current_location", "")
+	current_scene = data.get("current_scene", "")
+
+# Reset location progress for a new game
+func reset() -> void:
+	for location in location_visits:
+		location_visits[location] = 0
+	current_location = ""
+	current_scene = ""
