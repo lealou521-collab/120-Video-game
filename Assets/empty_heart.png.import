@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://pfnqcoo0bpib"
-path="res://.godot/imported/empty_heart.png-d5162c5e8e7a097759d4ac469ed443a5.ctex"
+path="res://.godot/imported/empty_heart.png-e80183786a88520a50837852b234b16f.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/empty_heart.png"
-dest_files=["res://.godot/imported/empty_heart.png-d5162c5e8e7a097759d4ac469ed443a5.ctex"]
+source_file="res://Assets/empty_heart.png"
+dest_files=["res://.godot/imported/empty_heart.png-e80183786a88520a50837852b234b16f.ctex"]
 
 [params]
 

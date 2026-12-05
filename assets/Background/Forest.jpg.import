@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bp0obnsugn4g2"
-path="res://.godot/imported/Forest.jpg-37dcb5c32de4fbfc910df8f0d021e598.ctex"
+path="res://.godot/imported/Forest.jpg-1e7d59ffe203fd613f9fc030e43dad0e.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/Background/Forest.jpg"
-dest_files=["res://.godot/imported/Forest.jpg-37dcb5c32de4fbfc910df8f0d021e598.ctex"]
+source_file="res://Assets/Background/Forest.jpg"
+dest_files=["res://.godot/imported/Forest.jpg-1e7d59ffe203fd613f9fc030e43dad0e.ctex"]
 
 [params]
 

@@ -80,8 +80,9 @@ var current_scene: String = ""
 func visit_location(location: String):
 	if not location_visits.has(location):
 		location_visits[location] = 0
-	
-	var next_visit = location_visits.get(location, 0) + 1
+		
+	var current_visit = location_visits.get(location, 0)
+	var next_visit = current_visit + 1
 	# Check if this visit has an affection requirement
 	if affection_requirements.has(location):
 		var requirements = affection_requirements[location]
@@ -99,6 +100,11 @@ func visit_location(location: String):
 
 func get_visit_count(location: String):
 	return location_visits.get(location, 0)
+
+func increase_visit_from_continue(location: String):
+	var current_visit = location_visits.get(location, 0)
+	current_visit  += 1
+	return current_visit
 
 # Convert location data into a dictionary for saving
 func to_dict() -> Dictionary:

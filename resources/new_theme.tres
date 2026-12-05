@@ -3,13 +3,13 @@
 [ext_resource type="FontFile" uid="uid://b7eh54p7etmyd" path="res://Resources/Modernnotes-Regular.otf" id="1_e6kqw"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_xl4hb"]
-bg_color = Color(0.5251371, 0.47065508, 0.21811938, 0.5921569)
+bg_color = Color(0.6252016, 0.5625109, 0.27688628, 0.5921569)
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_3gjcu"]
 bg_color = Color(0.93333334, 0.8901961, 0.6901961, 0.5921569)
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_6ev3c"]
-bg_color = Color(0.16062862, 0.16062862, 0.16062856, 1)
+bg_color = Color(0.32532164, 0.2883638, 0.12091345, 0.5921569)
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_wlmsd"]
 content_margin_left = 14.0

@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cf1jcu0wee8ur"
-path="res://.godot/imported/env_letter.png-3ab79da8201165035360f1ff79dc62ba.ctex"
+path="res://.godot/imported/env_letter.png-faceb1eaead815bbf33e723a7c6aee0d.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/acceptance letters/env_letter.png"
-dest_files=["res://.godot/imported/env_letter.png-3ab79da8201165035360f1ff79dc62ba.ctex"]
+source_file="res://Assets/acceptance letters/env_letter.png"
+dest_files=["res://.godot/imported/env_letter.png-faceb1eaead815bbf33e723a7c6aee0d.ctex"]
 
 [params]
 

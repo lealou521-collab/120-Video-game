@@ -2,7 +2,8 @@
 
 [ext_resource type="Script" uid="uid://cs4hwo4mpjk5g" path="res://Programs/title_screen.gd" id="1_4gxqj"]
 [ext_resource type="Texture2D" uid="uid://b3ot8bxvf6jya" path="res://Assets/Background/title_screen.jpg" id="1_klylv"]
-[ext_resource type="Theme" uid="uid://br0otn0cbc0v" path="res://Resources/title_theme.tres" id="3_4gxqj"]
+[ext_resource type="Theme" uid="uid://bpwpfsxaof2de" path="res://Resources/Map Theme.tres" id="3_4gxqj"]
+[ext_resource type="Theme" uid="uid://bc3xcectrpc3m" path="res://Resources/save_theme.tres" id="4_twnyg"]
 
 [node name="TitleScreen" type="Node2D" unique_id=1309015564]
 script = ExtResource("1_4gxqj")
@@ -30,41 +31,32 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+theme = ExtResource("3_4gxqj")
 
 [node name="TitleMenu" type="VBoxContainer" parent="CanvasLayer2/CenterContainer" unique_id=1676305673]
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_constants/separation = 30
 
-[node name="Title" type="RichTextLabel" parent="CanvasLayer2/CenterContainer/TitleMenu" unique_id=974931153]
-custom_minimum_size = Vector2(600, 200)
+[node name="Title" type="RichTextLabel" parent="CanvasLayer2/CenterContainer/TitleMenu" unique_id=1023662832]
+custom_minimum_size = Vector2(600, 120)
 layout_mode = 2
-theme = ExtResource("3_4gxqj")
-theme_override_constants/shadow_offset_x = 10
-theme_override_constants/shadow_offset_y = 5
-theme_override_constants/outline_size = 10
-theme_override_font_sizes/normal_font_size = 50
 text = "UW Dating Sim"
 horizontal_alignment = 1
-vertical_alignment = 1
 
-[node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer2/CenterContainer/TitleMenu" unique_id=1699240474]
-layout_mode = 2
-theme_override_constants/separation = 20
-
-[node name="NewGameButton" type="Button" parent="CanvasLayer2/CenterContainer/TitleMenu/VBoxContainer" unique_id=1536344816]
+[node name="NewGameButton" type="Button" parent="CanvasLayer2/CenterContainer/TitleMenu" unique_id=1536344816]
 unique_name_in_owner = true
 custom_minimum_size = Vector2(0, 50)
 layout_mode = 2
 text = "New Game"
 
-[node name="LoadGameButton" type="Button" parent="CanvasLayer2/CenterContainer/TitleMenu/VBoxContainer" unique_id=202414030]
+[node name="LoadGameButton" type="Button" parent="CanvasLayer2/CenterContainer/TitleMenu" unique_id=202414030]
 unique_name_in_owner = true
 custom_minimum_size = Vector2(0, 50)
 layout_mode = 2
 text = "Load Game"
 
-[node name="QuitButton" type="Button" parent="CanvasLayer2/CenterContainer/TitleMenu/VBoxContainer" unique_id=827998534]
+[node name="QuitButton" type="Button" parent="CanvasLayer2/CenterContainer/TitleMenu" unique_id=827998534]
 unique_name_in_owner = true
 custom_minimum_size = Vector2(0, 50)
 layout_mode = 2
@@ -74,6 +66,7 @@ text = "Quit"
 unique_name_in_owner = true
 visible = false
 layout_mode = 2
+theme = ExtResource("3_4gxqj")
 
 [node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer2/CenterContainer/NameInputPanel" unique_id=2016070205]
 layout_mode = 2
@@ -86,17 +79,21 @@ text = "Enter your name:"
 unique_name_in_owner = true
 layout_mode = 2
 
-[node name="HBoxContainer" type="HBoxContainer" parent="CanvasLayer2/CenterContainer/NameInputPanel/VBoxContainer" unique_id=1583910803]
+[node name="CenterContainer" type="CenterContainer" parent="CanvasLayer2/CenterContainer/NameInputPanel/VBoxContainer" unique_id=1311293599]
 layout_mode = 2
-theme_override_constants/separation = 20
 
-[node name="ContinueButton" type="Button" parent="CanvasLayer2/CenterContainer/NameInputPanel/VBoxContainer/HBoxContainer" unique_id=1097616278]
+[node name="HBoxContainer" type="HBoxContainer" parent="CanvasLayer2/CenterContainer/NameInputPanel/VBoxContainer/CenterContainer" unique_id=1583910803]
+layout_mode = 2
+theme = ExtResource("4_twnyg")
+theme_override_constants/separation = 60
+
+[node name="ContinueButton" type="Button" parent="CanvasLayer2/CenterContainer/NameInputPanel/VBoxContainer/CenterContainer/HBoxContainer" unique_id=1097616278]
 unique_name_in_owner = true
 layout_mode = 2
 text = "Continue
 "
 
-[node name="BackButton" type="Button" parent="CanvasLayer2/CenterContainer/NameInputPanel/VBoxContainer/HBoxContainer" unique_id=265897607]
+[node name="BackButton" type="Button" parent="CanvasLayer2/CenterContainer/NameInputPanel/VBoxContainer/CenterContainer/HBoxContainer" unique_id=265897607]
 unique_name_in_owner = true
 layout_mode = 2
 text = "Back"

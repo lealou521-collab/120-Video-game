@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cnnpn4ey1h3dj"
-path="res://.godot/imported/Yoga Studio.jpg-65c5c31456c1789a634bdd2f26d7a6cf.ctex"
+path="res://.godot/imported/Yoga Studio.jpg-78bccd4368f5a1042e16ad1081242833.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/Background/Yoga Studio.jpg"
-dest_files=["res://.godot/imported/Yoga Studio.jpg-65c5c31456c1789a634bdd2f26d7a6cf.ctex"]
+source_file="res://Assets/Background/Yoga Studio.jpg"
+dest_files=["res://.godot/imported/Yoga Studio.jpg-78bccd4368f5a1042e16ad1081242833.ctex"]
 
 [params]
 

@@ -1,6 +1,7 @@
 [gd_resource type="Theme" format=3 uid="uid://bfge7ci05r2bm"]
 
 [ext_resource type="FontFile" uid="uid://finrhn8pvnes" path="res://Resources/Hugh is Life Personal Use .ttf" id="1_q1nvm"]
+[ext_resource type="FontFile" uid="uid://b7eh54p7etmyd" path="res://Resources/Modernnotes-Regular.otf" id="1_xprri"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ygkhe"]
 bg_color = Color(0.55953693, 0.31508568, 0.4544775, 0.28235295)
@@ -19,6 +20,8 @@ corner_radius_bottom_right = 1000
 corner_radius_bottom_left = 1000
 
 [resource]
+Button/font_sizes/font_size = 30
+Button/fonts/font = ExtResource("1_xprri")
 Button/styles/hover = SubResource("StyleBoxFlat_ygkhe")
 Button/styles/normal = SubResource("StyleBoxFlat_bkikp")
 Button/styles/pressed = SubResource("StyleBoxFlat_w43g7")

@@ -16,6 +16,13 @@ func _ready():
 	MC_button.pressed.connect(_on_MC_pressed)
 	SLC_button.pressed.connect(_on_SLC_pressed)
 	HH_button.pressed.connect(_on_HH_pressed)
+	 
+	DC_button.disabled = LocationManager.get_visit_count("DC") >= 3
+	EV3_button.disabled = LocationManager.get_visit_count("EV3") >= 3
+	E7_button.disabled = LocationManager.get_visit_count("E7") >= 3
+	MC_button.disabled = LocationManager.get_visit_count("MC") >= 3
+	SLC_button.disabled = LocationManager.get_visit_count("SLC") >= 3
+	HH_button.disabled = LocationManager.get_visit_count("HH") >= 3
 
 func _on_DC_pressed():
 	select_location("DC")

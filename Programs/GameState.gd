@@ -5,8 +5,6 @@ var player_name : String = "Y/N"
 # Current line index in the story JSON arrary
 var dialogue_index: int = 0
 var dialogue_file: String = ""
-# History of player choices (anchor names)
-var choices_made: Array[String] = []
 # Current location
 var current_location: String = "UW_map"
 # Tracks story progress
@@ -30,7 +28,6 @@ func reset() -> void:
 	player_name = DEFAULTS["player_name"]
 	dialogue_index = DEFAULTS["dialogue_index"]
 	dialogue_file = ""
-	choices_made = []
 	current_location = DEFAULTS["current_location"]
 	story_progress.clear()
 
@@ -41,7 +38,6 @@ func to_dict() -> Dictionary:
 		"dialogue_index": dialogue_index,
 		"dialogue_file": dialogue_file,
 		"current_location": current_location,
-		"choices_made": choices_made.duplicate(),
 		"story_progress": story_progress.duplicate(true),
 		"timestamp": Time.get_datetime_string_from_system()
 	}
@@ -50,7 +46,6 @@ func from_dict(data: Dictionary) -> void:
 	player_name = data.get("player_name", DEFAULTS["player_name"])
 	dialogue_index = data.get("dialogue_index", 0)
 	dialogue_file = data.get("dialogue_file", "")
-	choices_made.assign(data.get("choices_made", []))
 	current_location = data.get("current_location", DEFAULTS["current_location"])
 	story_progress = data.get("story_progress", {}).duplicate(true)
 

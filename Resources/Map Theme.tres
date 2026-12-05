@@ -1,15 +1,22 @@
 [gd_resource type="Theme" format=3 uid="uid://bpwpfsxaof2de"]
 
 [ext_resource type="FontFile" uid="uid://b7eh54p7etmyd" path="res://Resources/Modernnotes-Regular.otf" id="1_70rwl"]
+[ext_resource type="FontFile" uid="uid://finrhn8pvnes" path="res://Resources/Hugh is Life Personal Use .ttf" id="2_mpyvw"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_abqrc"]
-bg_color = Color(0.5254902, 0.47058824, 0.21960784, 0.5921569)
+bg_color = Color(0.59607846, 0.5372549, 0.25882354, 0.5921569)
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_4nfw1"]
 bg_color = Color(0.93333334, 0.8901961, 0.6901961, 0.5921569)
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_tuyib"]
-bg_color = Color(0.16078432, 0.16078432, 0.16078432, 1)
+bg_color = Color(0.31479537, 0.28000766, 0.11441664, 0.5921569)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_huv1k"]
+bg_color = Color(0.16078432, 0, 0.26666668, 0.28235295)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_4gxqj"]
+bg_color = Color(0.93333334, 0.8901961, 0.6901961, 0.5921569)
 
 [resource]
 Button/colors/font_color = Color(0.16078432, 0, 0.26666668, 1)
@@ -20,3 +27,16 @@ Button/fonts/font = ExtResource("1_70rwl")
 Button/styles/hover = SubResource("StyleBoxFlat_abqrc")
 Button/styles/normal = SubResource("StyleBoxFlat_4nfw1")
 Button/styles/pressed = SubResource("StyleBoxFlat_tuyib")
+Label/colors/font_color = Color(0.16078432, 0, 0.26666668, 1)
+Label/font_sizes/font_size = 40
+Label/fonts/font = ExtResource("1_70rwl")
+LineEdit/colors/font_color = Color(0.16078432, 0, 0.26666668, 1)
+LineEdit/font_sizes/font_size = 30
+LineEdit/fonts/font = ExtResource("1_70rwl")
+LineEdit/styles/normal = SubResource("StyleBoxFlat_huv1k")
+PanelContainer/styles/panel = SubResource("StyleBoxFlat_4gxqj")
+RichTextLabel/colors/default_color = Color(0.16078432, 0, 0.26666668, 1)
+RichTextLabel/colors/font_outline_color = Color(0.93333334, 0.8901961, 0.6901961, 1)
+RichTextLabel/constants/outline_size = 5
+RichTextLabel/font_sizes/normal_font_size = 100
+RichTextLabel/fonts/normal_font = ExtResource("2_mpyvw")
