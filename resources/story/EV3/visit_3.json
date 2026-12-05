@@ -62,6 +62,7 @@
 	{"goto": "forest"},
 	
 	{"anchor": "forest"},
+	{"location": "Forest", "transtition": "fade"},
 	{"speaker": "ENV", "text": "*The two of you head to the forest and begin down a trail.*"},
 	{"speaker": "ENV", "text": "What would you like to forage for?"},
 	{"choices":
@@ -163,7 +164,6 @@
 	{"anchor": "final"},
 	{"speaker": "ENV", "text": "*The two of you continue to forage until the sun goes down.*"},
 	{"speaker": "ENV", "text": "I had so much fun today, but I really need to get home to cook dinner."},
-	{"speaker": "ENV", "text": "...Is there anything you want to tell me before I go?"},
 	{"choices":
 		[
 			{"text": "I had a lot of fun too... goodnight Dawn", "goto": "end"},
@@ -181,6 +181,6 @@
 	
 	{"anchor" : "end_accept"},
 	{"speaker": "ENV", "text": "Cya!"},
-	{"Letter Screen":"env", "transition":"fade"}
+	{"Letter Screen": "env", "transition":"fade"}
 	
 ]

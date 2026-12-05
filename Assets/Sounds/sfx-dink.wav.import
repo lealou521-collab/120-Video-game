@@ -3,12 +3,12 @@
 importer="wav"
 type="AudioStreamWAV"
 uid="uid://f7wmvkqeqt4l"
-path="res://.godot/imported/sfx-dink.wav-d19ceb13e46b8e2dd85fea2c2a3057de.sample"
+path="res://.godot/imported/sfx-dink.wav-8d03eb536308a7c11fa2ffa4e756e848.sample"
 
 [deps]
 
-source_file="res://Assets/Sounds/sfx-dink.wav"
-dest_files=["res://.godot/imported/sfx-dink.wav-d19ceb13e46b8e2dd85fea2c2a3057de.sample"]
+source_file="res://assets/Sounds/sfx-dink.wav"
+dest_files=["res://.godot/imported/sfx-dink.wav-8d03eb536308a7c11fa2ffa4e756e848.sample"]
 
 [params]
 

@@ -1,0 +1,195 @@
+[
+	{"location": "DC Front"},
+	{"speaker": "SCI", "text": "*You're waiting in this yoga studio Joules' told you to meet her at.*"},
+	{"speaker": "SCI", "text": "*You're not exactly sure what you're doing, Joules said it was a surprise*"},
+	{"speaker": "SCI", "text": "*bzzt bzzt bzzt*"},
+	{"speaker": "SCI", "text": "*Joules' contact pops up on your phone*"},
+	{"choices":
+		[
+			{"text": "Accept", "goto": "pickup"},
+			{"text": "Decline", "goto": "decline", "affection": {"SCI":-1}}
+		]
+		},
+		
+	{"anchor": "decline"},
+	{"speaker": "SCI", "text": "*bbzt --PICK UP BRO*"},
+	{"speaker": "SCI", "text": "*She calls you again*"},
+	{"choices":
+		[
+			{"text": "accept", "goto": "pickup"}
+		]
+		},
+	
+	{"anchor": "pickup"},
+	{"speaker": "SCI", "text": "Hey! I'm going to be there in a sec!"},
+	{"speaker": "SCI", "text": "I've got our tickets so just wait for me!"},
+	{"speaker": "SCI", "text": "*Sure enough Joules pops in through the entrance to the studio, carrying two mats.*"},
+	{"speaker": "SCI", "text": "*You begin to hear barking from inside the other room*"},
+	{"choices":
+		[
+			{"text": "Wait I thought we were doing yoga?", "goto": "yoga"},
+			{"text": "What's all the barking coming from?", "goto": "yoga"}
+		]
+		},
+		
+	{"anchor": "yoga"},
+	{"speaker": "SCI", "text": "Surprise... I signed us up for puppy yoga!"},
+	{"choices":
+		[
+			{"text": "I'm afraid of dogs!", "goto": "afraid", "affection":{"SCI":-1}},
+			{"text": "THIS IS THE BEST DAY EVER", "goto": "best", "affection":{"SCI":1}}
+		]
+		},
+		
+	{"anchor": "afraid"},
+	{"speaker": "SCI", "text": "I said PUPPIES not dogs right? You'll be fine."},
+	{"goto": "yoga_start"},
+	
+	{"anchor": "best"},
+	{"speaker": "SCI", "text": "I'm glad you like the surprise she smiles softly."},
+	{"goto": "yoga_start"},
+	
+	{"anchor": "yoga_start"},
+	{"location": "Yoga Studio", "transition": "fade"},
+	{"speaker": "SCI", "text": "*The two of you set down your mats.*"},
+	{"speaker": "SCI", "text": "*The class begins and the puppies are let out*"},
+	{"speaker": "SCI", "text": "*while you are stretching a puppy climbs into your lap*"},
+	{"choices":
+		[
+			{"text": "Shoo it off so you can continue the pose", "goto": "shoo", "affection": {"SCI":-1}},
+			{"text": "Stop stretching to cuddle with the puppy", "goto": "cuddle"},
+			{"text": "Pick it up and bring it to Joules so you can pet it together.", "goto": "cuddle", "affection":{"SCI":1}}
+		]
+		},
+		
+	{"anchor": "shoo"},
+	{"speaker": "SCI", "text": "Hey, be nice to her, she just wants love!"},
+	{"choices":
+		[
+			{"text": "I want to focus on the yoga.", "goto": "piss"},
+			{"text": "Okay fine *pet her*", "goto": "cuddle"}
+		]
+		},
+		
+	{"anchor": "piss"},
+	{"speaker": "SCI", "text": "*The dog lifts her leg and pisses all over your mat*"},
+	{"speaker": "SCI", "text": "*Joules' starts cackling and the puppy runs over to her lap.*"},
+	{"speaker": "SCI", "text": "*A staff member comes to clean your mat*"},
+	{"speaker": "SCI", "text": "She showed you whose BOSS."},
+	{"goto": "cuddle"},
+	
+	{"anchor": "cuddle"},
+	{"speaker": "SCI", "text": "Awww aren't you just a sweet fluffy baby *she coos*"},
+	{"speaker": "SCI", "text": "*The puppy rolls around on her stomach looking for more pets.*"},
+	{"speaker": "SCI", "text": "*Another puppy comes and runs away with it as they are playing*"},
+	{"speaker": "SCI", "text": "*You continue to attempt the poses*"},
+	{"speaker": "SCI", "text": "That's not the correct posture, you're not activating your muscles properly for this move."},
+	{"choices": 
+		[
+			{"text": "I thought this was a beginners class–leave me alone", "text": "I thought this was a beginners class, leave me alone", "goto": "alone", "affection": {"SCI":-1}},
+			{"text": "Can you help me?", "goto": "help", "affection":{"SCI":1}}
+		]
+		},
+		
+	{"anchor": "alone"},
+	{"speaker": "SCI", "text": "Fine, suit yourself but you're not going to get any benefits out of the class."},
+	{"speaker": "SCI", "text": "I've taken a lot of kinesiology on the side."},
+	{"goto": "yoga_end"},
+	
+	{"anchor": "help"},
+	{"speaker": "SCI", "text": "You know what sure."},
+	{"speaker": "SCI", "text": "*Joules comes over and places her hand on your back*"},
+	{"speaker": "SCI", "text": "You need to fix your posture like this..."},
+	{"speaker": "SCI", "text": "*She puts another hand on your leg*"},
+	{"speaker": "SCI", "text": "And take this leg out further, but DONT bend your knees."},
+	{"choices": 
+		[
+			{"text": "Your hands are so soft", "goto": "soft", "affection":{"SCI":1}},
+			{"text": "Owww, this hurts.", "goto": "hurts"}
+		]
+		},
+		
+	{"anchor": "soft"},
+	{"speaker": "SCI", "text": "*Joules' cheeks go red for a moment*"},
+	{"speaker": "SCI", "text": "Uhhh thanks? *nervous laughter*"},
+	{"goto": "yoga_end"},
+	
+	{"anchor": "hurts"},
+	{"speaker": "SCI", "text": "That just means you need to stretch more! Your body is too tense."},
+	{"goto": "yoga_end"},
+	
+	{"anchor": "yoga_end"},
+	{"speaker": "SCI", "text": "Before you know it that class concludes, and you now get to spend alone time with the dogs"},
+	{"speaker": "SCI", "text": "*Joules' seems to really like this beige puppy with floppy ears.*"},
+	{"choices": 
+		[
+			{"text": "What's her nametag say?", "goto": "name"},
+			{"text": "She's a cute one", "goto": "cute"}
+		]
+		},
+		
+	{"anchor": "name"},
+	{"speaker": "SCI", "text": "Let'see... Molly!"},
+	{"choices":
+		[
+			{"text": "That explains why she's rolling around. Get it? Ha. Ha... ha.", "goto": "rolling", "affection":{"SCI":1}},
+			{"text": "It suits her", "goto": "suits"}
+		]
+		},
+		
+	{"anchor": "rolling"},
+	{"speaker": "SCI", "text": "*Joules starts laughing*"},
+	{"speaker": "SCI", "text": "That joke took actual years off my lifespan."},
+	{"speaker": "SCI", "text": "I do get it though, I watched all the seasons of Euphoria."},
+	{"goto": "cute"},
+	
+	{"anchor": "suits"},
+	{"speaker": "SCI", "text": "It really does"},
+	{"goto": "cute"},
+	
+	{"anchor": "cute"},
+	{"speaker": "SCI", "text": "Ugh I just wish I could take her home with me."},
+	{"speaker": "SCI", "text": "*This is when a worker chimes in and mentions the puppies are all up for adoption.*"},
+	{"choices": 
+		[
+			{"text": "This sounds like an impulsive decision", "goto": "impulsive"},
+			{"text": "Why not? Fill out a form and see how you feel in a few weeks.", "goto": "adopt", "affection":{"SCI":1}}
+		]
+		},
+		
+	{"anchor": "impulsive"},
+	{"speaker": "SCI", "text": "You might be right, *she stared longingly at Molly*"},
+	{"speaker": "SCI", "text": "The two of you say your goodbyes and exit the studio"},
+	{"goto": "final"},
+	
+	{"anchor": "adopt"},
+	{"speaker": "SCI", "text": "Might as well! I think I could really give her a good life."},
+	{"speaker": "SCI", "text": "*She takes down their business card and the two of you exit the studio.*"},
+	{"goto": "final"},
+	
+	{"anchor": "final"},
+	{"speaker": "SCI", "text": "I had so much fun with you today! Thanks for trusting me with this hangout."},
+	{"speaker": "SCI", "text": "You two lock eyes for a long time"},
+	{"choices":
+		[
+			{"text": "I had a lot of fun too, goodnight!", "goto":"end2"},
+			{"text": "Thank YOU for making this happen. You mean a lot to me", "goto": "letter"}
+		]
+		},
+		
+	{"anchor": "letter"},
+	{"speaker": "SCI", "text": "Joules gives you a quick peck on the lips before smiling and heading home."},
+	{"Letter Screen":"sci", "transition":"fade"},
+			
+	{"anchor": "end2"},
+	{"speaker": "SCI", "text": "Cya"},
+	{"choices": 
+		[
+			{"text": "Home Screen", "goto": "Map"}
+		]
+		},
+		
+	{"anchor": "Map"},
+	{"Home Screen": "UW_Map", "transition":"fade"}
+		
+]

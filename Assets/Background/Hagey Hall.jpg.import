@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://df684kqwkc2ef"
-path="res://.godot/imported/Hagey Hall.jpg-e9c26a4af0bbb3f5728cc9523dc488a8.ctex"
+path="res://.godot/imported/Hagey Hall.jpg-81252fc39177ae59de6d8fb375006f13.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/Background/Hagey Hall.jpg"
-dest_files=["res://.godot/imported/Hagey Hall.jpg-e9c26a4af0bbb3f5728cc9523dc488a8.ctex"]
+source_file="res://assets/Background/Hagey Hall.jpg"
+dest_files=["res://.godot/imported/Hagey Hall.jpg-81252fc39177ae59de6d8fb375006f13.ctex"]
 
 [params]
 

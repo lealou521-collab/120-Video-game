@@ -112,7 +112,7 @@
 	{"goto": "SLC"},
 	
 	{"anchor": "SLC"},
-	{"location": "SLC"},
+	{"location": "Tim Hortons", "transition": "fade"},
 	{"speaker": "ENV", "text": "*The two of you arrive at the Tim Hortons*"},
 	{"speaker": "ENV", "text": "Hmm.. I don't even know what do get... What do you think I'll like?"},
 	{"choices":
@@ -154,7 +154,7 @@
 	{"speaker": "ENV", "text": "And by the way you're coming with me. This isn't an option."},
 	{"goto": "EV3"},
 	
-	{"anchor": "EV3"},
+	{"anchor": "EV3", "transition": "fade"},
 	{"location": "EV3 Close up"},
 	{"speaker": "ENV", "text": "Around 200 photos and 2 hours later Dawn begins to crash."},
 	{"choices":

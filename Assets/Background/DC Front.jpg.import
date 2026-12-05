@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://md4ephni1qbr"
-path="res://.godot/imported/DC Front.jpg-dac66da39b197a7b30b5cea4b22fa06e.ctex"
+path="res://.godot/imported/DC Front.jpg-202645199c7a742c31a5a1507c7ed23c.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/Background/DC Front.jpg"
-dest_files=["res://.godot/imported/DC Front.jpg-dac66da39b197a7b30b5cea4b22fa06e.ctex"]
+source_file="res://assets/Background/DC Front.jpg"
+dest_files=["res://.godot/imported/DC Front.jpg-202645199c7a742c31a5a1507c7ed23c.ctex"]
 
 [params]
 
