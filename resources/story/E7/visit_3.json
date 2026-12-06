@@ -4,8 +4,8 @@
   {"speaker": "ENG", "text": "*Spots you walking past the building* Oh! Hey! Perfect timing."},
   {"choices": [
 	{"text": "How did the soap property tests go in the lab?", "goto": "ask_tests"},
-	{"text": "Did you survive the vortex mixers and spec machine without any errors?", "goto": "tease_lab", "affection": {"ENG": 1}},
-	{"text": "I was hoping I'd catch you coming out of E7.", "goto": "hoping_catch", "affection": {"ENG": 2}}
+	{"text": "Did you survive the vortex mixers and spec machine without any errors?", "goto": "tease_lab"},
+	{"text": "I was hoping I'd catch you coming out of E7.", "goto": "hoping_catch"}
   ]},
 
   {"anchor": "ask_tests"},
@@ -28,9 +28,9 @@
   {"speaker": "ENG", "text": "We had one extra bar left over after testing. It's the one stamped with my design you saw earlier."},
   {"speaker": "ENG", "text": "Since you helped me rescue the whole batch from the geese earlier, it's only fair you get an officially property-tested prototype."},
   {"choices": [
-	{"text": "Accept the soap and tell her you're impressed by her lab data.", "goto": "impressed_soap", "affection": {"ENG": 3}},
-	{"text": "Ask if it's safe to wash your hands with or if it belongs in a centrifuge tube.", "goto": "safe_joke", "affection": {"ENG": 2}},
-	{"text": "Tease her again about the stamp looking like a childhood cartoon.", "goto": "stamp_tease", "affection": {"ENG": 1}}
+	{"text": "Accept the soap and tell her you're impressed by her lab data.", "goto": "impressed_soap"},
+	{"text": "Ask if it's safe to wash your hands with or if it belongs in a centrifuge tube.", "goto": "safe_joke"},
+	{"text": "Tease her again about the stamp looking like a childhood cartoon.", "goto": "stamp_tease"}
   ]},
 
   {"anchor": "impressed_soap"},
@@ -50,8 +50,8 @@
   {"speaker": "ENG", "text": "Anyway... I'm officially done with lab hours for the day, and I don't have to touch a pipette or a balance for the rest of the afternoon."},
   {"speaker": "ENG", "text": "I was wondering... if you're free right now... do you want to walk over to the plaza and grab coffee or bubble tea? My treat."},
   {"choices": [
-	{"text": "I'd love to. Lead the way!", "goto": "accept_date", "affection": {"ENG": 3}},
-	{"text": "Only if we promise not to talk about spectrophotometers.", "goto": "tease_date", "affection": {"ENG": 2}}
+	{"text": "I'd love to. Lead the way!", "goto": "accept_date", "affection": {"ENG": 1}},
+	{"text": "Only if we promise not to talk about spectrophotometers.", "goto": "tease_date", "affection": {"ENG": 1}}
   ]},
 
   {"anchor": "accept_date"},
