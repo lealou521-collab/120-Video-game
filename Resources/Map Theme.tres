@@ -1,7 +1,7 @@
 [gd_resource type="Theme" format=3 uid="uid://bpwpfsxaof2de"]
 
-[ext_resource type="FontFile" uid="uid://b7eh54p7etmyd" path="res://Resources/Modernnotes-Regular.otf" id="1_70rwl"]
-[ext_resource type="FontFile" uid="uid://finrhn8pvnes" path="res://Resources/Hugh is Life Personal Use .ttf" id="2_mpyvw"]
+[ext_resource type="FontFile" uid="uid://b7eh54p7etmyd" path="res://resources/Modernnotes-Regular.otf" id="1_70rwl"]
+[ext_resource type="FontFile" uid="uid://finrhn8pvnes" path="res://resources/Hugh is Life Personal Use .ttf" id="2_mpyvw"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_abqrc"]
 bg_color = Color(0.59607846, 0.5372549, 0.25882354, 0.5921569)

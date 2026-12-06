@@ -8,7 +8,7 @@
   ]},
 
   {"anchor": "thanks"},
-  {"speaker": "MATH", "text": "No problem.", "goto":"ask_floor"},
+  {"speaker": "MATH", "text": "No problem.", "goto": "ask_floor"},
 
   {"anchor": "ask_floor"},
   {"speaker": "MATH", "text": "What floor?"},
@@ -27,12 +27,12 @@
 
   {"anchor": "soc_office"},
   {"speaker": "MATH", "text": "Oh yeah! It's down the hall."},
- {"speaker": "MATH", "text": "Actually you have to turn right then turn left then turn right again and it's right there."},
+  {"speaker": "MATH", "text": "Actually you have to turn right then turn left then turn right again and it's right there."},
   {"speaker": "MATH", "text": "Hm...sometimes that door is closed though and then..."},
 
-{"choices": [
+  {"choices": [
 	{"text": "...Can you just take me there", "goto": "take_me_1"},
-	{"text": "You seem like an expert, why don't you just take me there.", "goto": "take_me_2", "affection":{"MATH":1}},
+	{"text": "You seem like an expert, why don't you just take me there.", "goto": "take_me_2", "affection": {"MATH": 1}},
 	{"text": "Damn...okay thanks I guess", "goto": "thanks_anyway"}
   ]},
 
@@ -42,7 +42,7 @@
 
   {"anchor": "take_me_2"},
   {"speaker": "MATH", "text": "*Blushes* I just go there a lot! Come on I'll show you the best board game they got"},
-  {"Home Screen": "UW_Map", "transition":"fade"},
+  {"Home Screen": "UW_Map", "transition": "fade"},
 
   {"anchor": "thanks_anyway"},
   {"speaker": "MATH", "text": "Sorry, I get carried away! Good luck finding it though."},
@@ -62,7 +62,7 @@
   {"anchor": "applied_yes"},
   {"speaker": "MATH", "text": "Uh lame, pure math is sooooooooooo much better. If you need any help you know where the pro is."},
   {"choices": [
-	{"text": "Sure :) Let's meet up at DP", "goto": "meet_dp", "affection":{"MATH":1}},
+	{"text": "Sure :) Let's meet up at DP", "goto": "meet_dp", "affection": {"MATH": 1}},
 	{"text": "I'm good, I'm in excellent academic standing.", "goto": "good_standing"}
   ]},
 
@@ -70,21 +70,21 @@
   {"speaker": "MATH", "text": "Oh! Are you in pure math?"},
   {"choices": [
 	{"text": "Yes", "goto": "pure_yes"},
-	{"text": "No", "goto": "pure_no", "affection":{"MATH":1}}
+	{"text": "No", "goto": "pure_no", "affection": {"MATH": 1}}
   ]},
 
   {"anchor": "pure_yes"},
   {"speaker": "MATH", "text": "I'm in pure math too! If you need help studying hit me up. Only if you want to though like totally up to you you know"},
   {"choices": [
-	{"text": "Sure :) Let's meet up at DP", "goto": "meet_dp", "affection":{"MATH":1}},
+	{"text": "Sure :) Let's meet up at DP", "goto": "meet_dp", "affection": {"MATH": 1}},
 	{"text": "I'm good, I'm in excellent academic standing.", "goto": "good_standing"}
   ]},
 
   {"anchor": "pure_no"},
   {"speaker": "MATH", "text": "Aw man, you're way too good-looking to be in pure math anyways."},
-{"speaker": "MATH", "text": "Not like you can't be good-looking and in pure math!"},
-{"speaker": "MATH", "text": "Just like you're not and you're good-looking and like..."},
-{"goto": "end"},
+  {"speaker": "MATH", "text": "Not like you can't be good-looking and in pure math!"},
+  {"speaker": "MATH", "text": "Just like you're not and you're good-looking and like..."},
+  {"goto": "end"},
 
   {"anchor": "meet_dp"},
   {"speaker": "MATH", "text": "*Beams* Awesome! It's a plan then."},
@@ -95,11 +95,10 @@
   {"goto": "end"},
 
   {"anchor": "end"},
-{"speaker": "MATH", "text": "I'll see you around, bye :)"},
-{"choices":
-	[
-		{"text": "Home Screen","goto":"Map"},
-	]},
-{"anchor": "Map"},
-{"Home Screen": "UW_Map", "transition":"fade"},
+  {"speaker": "MATH", "text": "I'll see you around, bye :)"},
+  {"choices": [
+	{"text": "Home Screen", "goto": "Map"}
+  ]},
+  {"anchor": "Map"},
+  {"Home Screen": "UW_Map", "transition": "fade"}
 ]

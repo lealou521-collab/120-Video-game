@@ -3,12 +3,12 @@
 importer="font_data_dynamic"
 type="FontFile"
 uid="uid://finrhn8pvnes"
-path="res://.godot/imported/Hugh is Life Personal Use .ttf-3db7b74ab638259ead2115f950aa74ce.fontdata"
+path="res://.godot/imported/Hugh is Life Personal Use .ttf-34c85f58ecd23552c961551a5a63643e.fontdata"
 
 [deps]
 
-source_file="res://Resources/Hugh is Life Personal Use .ttf"
-dest_files=["res://.godot/imported/Hugh is Life Personal Use .ttf-3db7b74ab638259ead2115f950aa74ce.fontdata"]
+source_file="res://resources/Hugh is Life Personal Use .ttf"
+dest_files=["res://.godot/imported/Hugh is Life Personal Use .ttf-34c85f58ecd23552c961551a5a63643e.fontdata"]
 
 [params]
 

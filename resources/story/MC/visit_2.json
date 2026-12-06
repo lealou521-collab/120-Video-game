@@ -1,0 +1,93 @@
+[
+  {"location": "MC"},
+  {"speaker": "MATH", "text": "*Struggling to balance a ridiculously tall stack of board game boxes as he shuffles out of the MC doors, peeking around the side to see where he's walking*"},
+  {"choices": [
+	{"text": "Whoa, let me grab that top box before it goes.", "goto": "help_stack"},
+	{"text": "Are you building a furniture fort out here?", "goto": "joke_tower"},
+	{"text": "Hey! What's all this hauling for?", "goto": "casual_greet"}
+  ]},
+
+  {"anchor": "help_stack"},
+  {"speaker": "MATH", "text": "*Leans his shoulder against the brick wall, letting out a long breath* Oh, thank you. MathSoc game night prep. I always pack way too many boxes into one trip like an idiot."},
+  {"goto": "recognize_player"},
+
+  {"anchor": "joke_tower"},
+  {"speaker": "MATH", "text": "*Snorts and tilts his head back to see over the top* Right? If this collapses, it's entirely on me. MathSoc game night gear."},
+  {"goto": "recognize_player"},
+
+  {"anchor": "casual_greet"},
+  {"speaker": "MATH", "text": "*Perks up, looking relieved to see a familiar face* Hey! Just wrangling some board games for a MathSoc event. Turns out carrying five boxes at once is way harder than it looks."},
+  {"goto": "recognize_player"},
+
+  {"anchor": "recognize_player"},
+  {"speaker": "MATH", "text": "*Adjusts his grip on the bottom box and smiles* Good to see you again, by the way. I'm taking these over to the lounge before my next lecture. We're hosting a board game night tonight."},
+  {"speaker": "MATH", "text": "Honestly, after staring at abstract algebra proofs for three hours straight, sorting wooden game pieces feels like a vacation."},
+  {"choices": [
+	{"text": "What kind of games are in that stack?", "goto": "ask_games"},
+	{"text": "Are you actually good at these, or do you just like organizing them?", "goto": "tease_skill"},
+	{"text": "Sounds like you need an actual coffee break instead.", "goto": "coffee_break"}
+  ]},
+
+  {"anchor": "ask_games"},
+  {"speaker": "MATH", "text": "Mostly heavy strategy stuff... Catan, Terraforming Mars, things where you optimize resources. Though we threw in Codenames too, just in case people want pure chaos instead of math."},
+  {"goto": "game_philosophy"},
+
+  {"anchor": "tease_skill"},
+  {"speaker": "MATH", "text": "*Laughs* Hey, I'm undefeated in Catan this term! Mostly because nobody wants to trade with the guy who keeps calculating resource probabilities in his head."},
+  {"goto": "game_philosophy"},
+
+  {"anchor": "coffee_break"},
+  {"speaker": "MATH", "text": "*Chuckles* You're not wrong. My caffeine levels are definitely operating on empty right now, and I still have an assignment due at midnight."},
+  {"goto": "game_philosophy"},
+
+  {"anchor": "game_philosophy"},
+  {"speaker": "MATH", "text": "People always assume math majors only like games with strict formulas, you know?"},
+  {"speaker": "MATH", "text": "And okay, yeah, I definitely overthink my turns sometimes...but mostly I just like how everyone gets super competitive over cardboard."},
+  {"choices": [
+	{"text": "I'd totally beat you at Codenames.", "goto": "challenge_him"},
+	{"text": "Here, let me help you carry half of those inside.", "goto": "help_carry"},
+	{"text": "Do you ever take a break from MC?", "goto": "break_from_mc"}
+  ]},
+
+  {"anchor": "challenge_him"},
+  {"speaker": "MATH", "text": "Oh yeah? That sounds like a challenge. You should seriously swing by tonight! I'll hold a spot at my table so you can prove it."},
+  {"goto": "final_choice"},
+
+  {"anchor": "help_carry"},
+  {"speaker": "MATH", "text": "Oh, seriously? You totally don't have to, my lecture isn't for twenty minutes."},
+  {"speaker": "MATH", "text": "Though I'm definitely not going to say no to the company."},
+  {"goto": "final_choice"},
+
+  {"anchor": "break_from_mc"},
+  {"speaker": "MATH", "text": "Honestly? Barely. Between lectures, office hours, and the C&D downstairs, this building basically owns my soul during midterms."},
+  {"speaker": "MATH", "text": "Running into someone outside of my usual study group is actually really refreshing."},
+  {"goto": "final_choice"},
+
+  {"anchor": "final_choice"},
+  {"speaker": "MATH", "text": "*Shifts the boxes onto one hip as the MC automatic doors slide open behind him*"},
+  {"speaker": "MATH", "text": "Anyway, I should probably get these set up before people start showing up early."},
+  {"choices": [
+	{"text": "See you around! Good luck with game night.", "goto": "normal_bye"},
+	{"text": "Save me a seat tonight! I'm holding you to that :)", "goto": "heart_bye", "affection": {"MATH": 1}},
+	{"text": "Walk in with him to help drop off the boxes.", "goto": "heart_bye", "affection": {"MATH": 1}}
+  ]},
+
+  {"anchor": "normal_bye"},
+  {"speaker": "MATH", "text": "*Gives a small wave over the top of the stack* Thanks! Catch you later."},
+  {"goto": "end"},
+
+  {"anchor": "heart_bye"},
+  {"speaker": "MATH", "text": "Deal. Seriously, don't bail. I'll be looking out for you."},
+  {"goto": "end"},
+
+  {"anchor": "end"},
+  {"choices": [
+	{"text": "Home Screen", "goto": "Map"},
+	{"text": "Continue", "goto": "Continue"}
+  ]},
+  {"anchor": "Map"},
+  {"Home Screen": "UW_Map", "transition": "fade"},
+
+  {"anchor": "Continue"},
+  {"next_scene": "visit_3", "transition": "fade", "building": "MC"}
+]

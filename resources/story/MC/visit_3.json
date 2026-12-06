@@ -1,0 +1,73 @@
+[
+  {"location": "M4"},
+  {"speaker": "MATH", "text": "*Sitting right in the middle of the buzzing MC lounge, surrounded by half-empty pop cans and a chaotic game of Catan, waving you over*"},
+  {"speaker": "MATH", "text": "Hey! Glad you made it. We're right in the middle of a brutal trade negotiation, but pull up a chair."},
+  {"choices": [
+	{"text": "How's the game going? Are you winning?", "goto": "game_status"},
+	{"text": "Did you save me a seat, or did you just need a witness?", "goto": "tease_seat"},
+	{"text": "Sorry I'm a bit late. Took a wrong turn in the hallways.", "goto": "hallway_excuse"}
+  ]},
+
+  {"anchor": "game_status"},
+  {"speaker": "MATH", "text": "*Laughs, pointing at the board* Not even close. Someone just robbed me of all my brick resources, so my settlement is completely landlocked. Standard Catan experience."},
+  {"goto": "game_play"},
+
+  {"anchor": "tease_seat"},
+  {"speaker": "MATH", "text": "*Grins and nudges an empty chair forward* A bit of both, honestly. I definitely needed someone normal to talk to while everyone else argues over sheep trades."},
+  {"goto": "game_play"},
+
+  {"anchor": "hallway_excuse"},
+  {"speaker": "MATH", "text": "*Nods sympathetically* Valid. MC architecture is basically a psychological experiment designed to trap freshmen and lost visitors."},
+  {"goto": "game_play"},
+
+  {"anchor": "game_play"},
+  {"speaker": "MATH", "text": "Watch this, I've been holding onto these development cards for three turns waiting for the right roll."},
+  {"speaker": "MATH", "text": "*Rolls the dice across the table* Yes! An eight! That completely breaks the monopoly on wood resources. Take that, table."},
+  {"speaker": "MATH", "text": "Sorry, I get way too invested in board games. It's either calculate probabilities or actually play, and playing is more fun."},
+  {"choices": [
+	{"text": "I can tell you're taking this very seriously.", "goto": "serious_game"},
+	{"text": "Remind me never to play against you in a tournament.", "goto": "tournament_joke"},
+	{"text": "Not bad! Maybe you do have a strategy after all.", "goto": "strategy_praise"}
+  ]},
+
+  {"anchor": "serious_game"},
+  {"speaker": "MATH", "text": "Hey, when you've been staring at abstract algebra since 9 AM, building roads on a hexagonal grid is great to relax."},
+  {"goto": "wrap_up"},
+
+  {"anchor": "tournament_joke"},
+  {"speaker": "MATH", "text": "*Laughs* Oh, trust me, the actual MathSoc tournament gets way more intense than this. People start trading resources like it's Wall Street."},
+  {"goto": "wrap_up"},
+
+  {"anchor": "strategy_praise"},
+  {"speaker": "MATH", "text": "Thanks! Though half of it is just luck and the other half is pretending I know what I'm doing."},
+  {"goto": "wrap_up"},
+
+  {"anchor": "wrap_up"},
+  {"speaker": "MATH", "text": "Anyway, people are starting to pack up their pieces and fold up the boards for the night. It gets pretty loud once twenty math majors try to fit everything back into the right boxes."},
+  {"speaker": "MATH", "text": "I'm heading out to get some fresh air in a minute. Do you want to walk toward the plaza together?"},
+  {"choices": [
+	{"text": "I'd love to. Lead the way!", "goto": "heart_end", "affection": {"MATH": 1}},
+	{"text": "Only if you explain your entire Catan strategy on the walk.", "goto": "heart_end", "affection": {"MATH": 1}},
+	{"text": "I should probably head home, but great game!", "goto": "normal_end"}
+  ]},
+
+  {"anchor": "normal_end"},
+  {"speaker": "MATH", "text": "*Smiles and gives a friendly wave* Sounds good! Thanks for dropping by tonight. See you around MC."},
+  {"goto": "end"},
+
+  {"anchor": "heart_end"},
+  {"speaker": "MATH", "text": "*Brightens up, tossing his keys into his backpack* Awesome. Come on, let's head out before the rush gets to the exit."},
+  {"goto": "end"},
+
+  {"anchor": "end"},
+  {"speaker": "MATH", "text": "*Slings his bag over his shoulder, walking with you toward the exit as the lounge chatter fades behind you*"},
+  {"choices": [
+	{"text": "Home Screen", "goto": "Map"},
+	{"text": "Continue", "goto": "Continue"}
+  ]},
+  {"anchor": "Map"},
+  {"Home Screen": "UW_Map", "transition": "fade"},
+
+  {"anchor": "Continue"},
+  {"next_scene": "epilogue", "transition": "fade", "building": "MC"}
+]
