@@ -3,101 +3,107 @@
   {"speaker": "ENG", "text": "*Frozen on the bottom step, staring intensely at a flock of Canada geese blocking the middle of the stairs*"},
   {"choices": [
 	{"text": "Hey, why are you just standing there?", "goto": "why_standing"},
-	{"text": "Stand silently beside her and stare at the geese too.", "goto": "stare_together"},
+	{"text": "*Stand silently beside her and stare at the geese too.*", "goto": "stare_together"},
 	{"text": "Hey! It's you from the E7 study hall!", "goto": "recognize_her"}
   ]},
-
   {"anchor": "why_standing"},
   {"speaker": "ENG", "text": "*Whispers urgently without turning around* Shh! Don't make sudden movements! You'll provoke the lead goose!"},
   {"choices": [
 	{"text": "Take a dramatic step forward toward the geese.", "goto": "provoke_geese", "affection": {"ENG": -1}},
-	{"text": "Lower your voice and step carefully beside her.", "goto": "step_beside"}
+	{"text": "*Lower your voice and step carefully beside her*", "goto": "step_beside"}
   ]},
 
-  {"anchor": "stare_together"},
-  {"speaker": "ENG", "text": "*Glances over* Oh, it's you from E7. Thank goodness you understand the tactical danger here."},
-  {"goto": "explain_situation"},
 
-  {"anchor": "recognize_her"},
-  {"speaker": "ENG", "text": "Shh! Keep your voice down! Do you want us both to get chased by geese down the ION tracks?!"},
-  {"speaker": "ENG", "text": " ...Oh, hey. It's you from the study hall. Bad timing."},
-  {"goto": "explain_situation"},
+	  {"anchor": "stare_together"},
+	  {"speaker": "ENG", "text": "*Glances over* Oh, it's you from E7. Thank goodness you understand the tactical danger here."},
+	  {"goto": "explain_situation"},
 
-  {"anchor": "provoke_geese"},
-  {"speaker": "ENG", "text": "*Grabs your sleeve to pull you back* Are you crazy?! That goose has claimed the fourth step as sovereign territory!"},
-  {"goto": "explain_situation"},
+	  {"anchor": "recognize_her"},
+	  {"speaker": "ENG", "text": "Shh! Keep your voice down! Do you want us both to get chased by geese down the ION tracks?!"},
+	  {"speaker": "ENG", "text": " ...Oh, hey. It's you from the study hall. Bad timing."},
+	  {"goto": "explain_situation"},
 
-  {"anchor": "step_beside"},
-  {"speaker": "ENG", "text": "*Nods approvingly* Good instincts. Oh, wait, I recognize you from the E7 study hall."},
-  {"goto": "explain_situation"},
+	  {"anchor": "provoke_geese"},
+	  {"speaker": "ENG", "text": "*Grabs your sleeve to pull you back* Are you crazy?! That goose has claimed the fourth step as sovereign territory!"},
+	  {"Home Screen": "UW_Map", "transition": "fade"},
+
+	  {"anchor": "step_beside"},
+	  {"speaker": "ENG", "text": "*Nods approvingly* Good instincts. Oh, wait, I recognize you from the E7 study hall."},
+	  {"goto": "explain_situation"},
+
 
   {"anchor": "explain_situation"},
-  {"speaker": "ENG", "text": "*Holds up a plastic container* I'm carrying our soap samples upstairs to the lab so we can test if we got the properties rigth."},
-  {"speaker": "ENG", "text": "If one of those birds lunges at me and I drop fresh surfactant chemistry onto wet concrete, the entire E7 entrance turns into a giant bubble bath."},
+  {"speaker": "ENG", "text": "*Holds up a plastic container* I'm carrying our soap samples upstairs to the lab to test their properties."},
+  {"speaker": "ENG", "text": "If one of those birds lunges at me and I drop fresh surfactant onto wet concrete, the E7 stairs will turn into a giant bubble bath."},
   {"choices": [
 	{"text": "Ask which stamp design she ended up picking for the cube soap.", "goto": "ask_stamp"},
 	{"text": "Offer to hold the soap container while she keeps watch on the geese.", "goto": "offer_carry"},
 	{"text": "Joke that soapy stairs might actually make the geese slide away.", "goto": "soap_slide"}
   ]},
 
-  {"anchor": "ask_stamp"},
-  {"speaker": "ENG", "text": "You remembered that? ...I went with the one you saw earlier. Completely original. Definitely not from any childhood show."},
-  {"goto": "goose_standoff"},
 
-  {"anchor": "offer_carry"},
-  {"speaker": "ENG", "text": "*Hesitates before handing over the container* Okay, hold it completely level. If we lose these samples, I'm failing this lab."},
-  {"goto": "goose_standoff"},
+	  {"anchor": "ask_stamp"},
+	  {"speaker": "ENG", "text": "You remembered that? ...I went with the one you saw earlier. Completely original. Definitely not from any childhood show."},
+	  {"goto": "goose_standoff"},
 
-  {"anchor": "soap_slide"},
-  {"speaker": "ENG", "text": "*Suppresses a laugh* Don't tempt me. We haven't even run the creamy lather or foam stability tests yet, so who knows how much foam it'll make."},
-  {"goto": "goose_standoff"},
+	  {"anchor": "offer_carry"},
+	  {"speaker": "ENG", "text": "*Hesitates before handing over the container* Okay, hold it completely level. If we lose these samples, I'm failing this lab."},
+	  {"goto": "goose_standoff"},
+
+	  {"anchor": "soap_slide"},
+	  {"speaker": "ENG", "text": "*Suppresses a laugh* Don't tempt me. We haven't even run the creamy lather or foam stability tests yet, so who knows how much foam it'll make."},
+	  {"goto": "goose_standoff"},
+
 
   {"anchor": "goose_standoff"},
   {"speaker": "ENG", "text": "*The lead goose lets out a loud hiss, forcing both of you to take a synchronized step backward*"},
   {"speaker": "ENG", "text": "*Mutters* Unbelievable. I survived lin alg midterm, but i'm defeated by those stupid creatures."},
   {"choices": [
-	{"text": "Offer to act as a decoy so she can make a run for the E7 doors.", "goto": "decoy_plan"},
-	{"text": "Tell her you don't mind being stuck on the stairs if it's with her.", "goto": "flirt_stairs"},
-	{"text": "Suggest taking the long way around the building instead.", "goto": "long_way"}
+	{"text": "Offer to act as a decoy so she can make a run for the E7 doors.", "goto": "decoy_plan", "affection": {"ENG": 1}},
+	{"text": "Tell her you don't mind being stuck on the stairs if it's with her.", "goto": "flirt_stairs", "affection": {"ENG": 1}},
+	{"text": "Suggest taking the long way around the building instead.", "goto": "long_way", "affection": {"ENG": -1}}
   ]},
 
-  {"anchor": "decoy_plan"},
-  {"speaker": "ENG", "text": "*Blinks in surprise* You'd seriously sacrifice your ankles to a Waterloo goose just to save my soap samples? ...That's weirdly sweet."},
-  {"goto": "geese_clear"},
 
-  {"anchor": "flirt_stairs"},
-  {"speaker": "ENG", "text": "*Freezes and looks away toward the train tracks, flustered* W-what? Focus on the threat perimeter, okay?! ...Though I guess waiting isn't that bad."},
-  {"goto": "geese_clear"},
+	  {"anchor": "decoy_plan"},
+	  {"speaker": "ENG", "text": "*Blinks in surprise* You'd seriously sacrifice your ankles to a Waterloo goose just to save my soap samples? ...That's weirdly sweet."},
+	  {"goto": "geese_clear"},
 
-  {"anchor": "long_way"},
-  {"speaker": "ENG", "text": "*Sighs* That adds four minutes to my walk, which cuts into my 30-minute foam timer window... but it beats getting bitten."},
-  {"goto": "geese_clear"},
+	  {"anchor": "flirt_stairs"},
+	  {"speaker": "ENG", "text": "*Freezes and looks away toward the train tracks, flustered* W-what? Focus on the threat perimeter, okay?! ...Though I guess waiting isn't that bad."},
+	  {"goto": "geese_clear"},
+
+	  {"anchor": "long_way"},
+	  {"speaker": "ENG", "text": "*Sighs* That adds four minutes to my walk, which cuts into my 30-minute foam timer window... but it beats getting bitten."},
+	{"Home Screen": "UW_Map", "transition": "fade"},
+
 
   {"anchor": "geese_clear"},
   {"speaker": "ENG", "text": "*Suddenly, the ION train rumbles past behind you, startling the geese into waddling off toward the grass*"},
   {"speaker": "ENG", "text": "*Exhales deeply* Finally! Saved by public transit."},
   {"choices": [
 	{"text": "Walk up the stairs with her toward the E7 entrance.", "goto": "walk_up"},
-	{"text": "Wish her luck with the lather and hardness tests inside.", "goto": "wish_luck", "affection": {"ENG": 1}}
+	{"text": "Good luck on your lather and hardness tests.", "goto": "wish_luck"}
   ]},
 
-  {"anchor": "walk_up"},
-  {"speaker": "ENG", "text": "*Walks beside you up the steps* Thanks for backing me up out there. Seriously, I would've been stuck until dark."},
-  {"goto": "end"},
 
-  {"anchor": "wish_luck"},
-  {"speaker": "ENG", "text": "*Smiles slightly* Thanks! Wish me luck... if the durometer reading is too soft, I'm starting over from scratch tonight."},
-  {"goto": "end"},
+	  {"anchor": "walk_up"},
+	  {"speaker": "ENG", "text": "*Walks beside you up the steps* Thanks for backing me up out there. Seriously, I would've been stuck until dark."},
+	  {"goto": "end"},
 
-  {"anchor": "end"},
-  {"speaker": "ENG", "text": "*Pauses by the E7 doors with a small wave* See you around campus."},
-  {"choices": [
-	{"text": "Home Screen", "goto": "Map"},
-	{"text": "Continue", "goto": "Continue"}
-  ]},
-  {"anchor": "Map"},
-  {"Home Screen": "UW_Map", "transition": "fade"},
+	  {"anchor": "wish_luck"},
+	  {"speaker": "ENG", "text": "*Smiles slightly* Thanks! Wish me luck... if the durometer reading is too soft, I'm starting over from scratch tonight."},
+	  {"goto": "end"},
 
-  {"anchor": "Continue"},
-  {"next_scene": "visit_3", "transition": "fade", "building": "E7"}
+	  {"anchor": "end"},
+	  {"speaker": "ENG", "text": "*Pauses by the E7 doors with a small wave* See you around campus."},
+	  {"choices": [
+		{"text": "Home Screen", "goto": "Map"},
+		{"text": "Continue", "goto": "Continue"}
+	  ]},
+	  {"anchor": "Map"},
+	  {"Home Screen": "UW_Map", "transition": "fade"},
+
+	  {"anchor": "Continue"},
+	  {"next_scene": "visit_3", "transition": "fade", "building": "E7"}
 ]

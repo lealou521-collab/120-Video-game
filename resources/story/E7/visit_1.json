@@ -1,6 +1,6 @@
 [
 	{"location": "E7_inside"},
-	{"speaker": "ENG", "text": "You walk into a study room to see ENG filling up a white board with calculations"},
+	{"speaker": "ENG", "text": "*You walk into a study room to see ENG filling up a white board with calculations*"},
 	{"choices": [
 		{"text": "Hey, is it okay if I study here too?", "goto": "study_here"},
 		{"text": "Hey are you using both whiteboards?", "goto": "whiteboards"},
@@ -17,43 +17,36 @@
   {"choices": [
 	{"text": "What you writing?", "goto": "writing"}
   ]},
-
   {"anchor": "whiteboards"},
   {"speaker": "ENG", "text": "*Turns around slightly annoyed* Does it look like I'm using the other one?"},
   {"choices": [
 	{"text": "No, you just don't have a lotta space left", "goto": "no_space"},
 	{"text": "No...Just wanna give you space", "goto": "give_space"}
   ]},
-
-	  {"anchor": "no_space"},
-	  {"speaker": "ENG", "text": "Sorry. Working on a big project."},
-	  {"choices": [
-		{"text": "Oh my god! What's your final project?", "goto": "final_project"}
-	  ]},
-
-	  {"anchor": "give_space"},
-	  {"speaker": "ENG", "text": "*Nods*"},
-	  {"choices": [
-		{"text": "What you writing?", "goto": "writing"}
-	  ]},
-
+  {"anchor": "no_space"},
+  {"speaker": "ENG", "text": "Sorry. Working on a big project."},
+  {"choices": [
+	{"text": "Oh my god! What's your final project?", "goto": "final_project"}
+  ]},
+  {"anchor": "give_space"},
+  {"speaker": "ENG", "text": "*Nods*"},
+  {"choices": [
+	{"text": "What you writing?", "goto": "writing"}
+  ]},
   {"anchor": "writing"},
   {"speaker": "ENG", "text": "*Irritated* Something for design studio what's it to you?"},
   {"choices": [
 	{"text": "Oh my god! What's your final project?", "goto": "final_project"},
 	{"text": "Just curious it looks super detailed *show picture of whiteboard full of crude drawings of stamp designs*", "goto": "curious"}
   ]},
-
-	  {"anchor": "final_project"},
-	  {"speaker": "ENG", "text": "We're making soap."},
-	  {"goto": "stamp_choices"},
-
-	  {"anchor": "curious"},
-	  {"speaker": "ENG", "text": "Thanks I guess. I can't decide between which soap design to do."},
-	  {"goto": "stamp_choices"},
-
-	  {"anchor": "stamp_choices"},
-	  {"choices": [
+  {"anchor": "final_project"},
+  {"speaker": "ENG", "text": "We're making soap."},
+  {"goto": "stamp_choices"},
+  {"anchor": "curious"},
+  {"speaker": "ENG", "text": "Thanks I guess. I can't decide between which soap design to do."},
+  {"goto": "stamp_choices"},
+  {"anchor": "stamp_choices"},
+  {"choices": [
 		{"text": "Is that the LPS logo on the stamp?", "goto": "lps_denial"},
 		{"text": "Is this MLP?", "goto": "mlp_denial"},
 		{"text": "Is that a Lalaloopsy doll head on the stamp?", "goto": "lala_denial"}
@@ -62,23 +55,21 @@
   {"anchor": "lps_denial"},
   {"speaker": "ENG", "text": "*Embarrassed* What! No. I made these up. I'm not a child."},
   {"choices": [
-	{"text": "Oh sorry they look super similar. LPS is like my fav show.", "goto": "lps_fav_show"},
+	{"text": "Oh sorry they look super similar. LPS is like my fav show.", "goto": "lps_fav_show", "affection": {"ENG": 1}},
 	{"text": "Well they look super cool, I would buy this soap :)", "goto": "would_buy", "affection": {"ENG": 1}},
 	{"text": "That's good I don't think anybody would buy that soap.", "goto": "would_not_buy", "affection": {"ENG": -1}}
   ]},
-
   {"anchor": "mlp_denial"},
   {"speaker": "ENG", "text": "*Embarrassed* What! No. I made these up. I'm not a child."},
   {"choices": [
-	{"text": "Oh sorry they look super similar. MLP is like my fav show.", "goto": "mlp_fav_show"},
+	{"text": "Oh sorry they look super similar. MLP is like my fav show.", "goto": "mlp_fav_show", "affection": {"ENG": 1}},
 	{"text": "Well they look super cool, I would buy this soap :)", "goto": "would_buy", "affection": {"ENG": 1}},
 	{"text": "That's good I don't think anybody would buy that soap.", "goto": "would_not_buy", "affection": {"ENG": -1}}
   ]},
-
   {"anchor": "lala_denial"},
   {"speaker": "ENG", "text": "*Embarrassed* It's just a doll head why are you reading into it so much."},
   {"choices": [
-	{"text": "Oh sorry they look super similar. Lalaloopsy was my fav doll as a kid.", "goto": "lala_fav_show"},
+	{"text": "Oh sorry they look super similar. Lalaloopsy was my fav doll as a kid.", "goto": "lala_fav_show", "affection": {"ENG": 1}},
 	{"text": "Well they look super cool, I would buy this soap :)", "goto": "would_buy", "affection": {"ENG": 1}},
 	{"text": "That's good I don't think anybody would buy that soap.", "goto": "would_not_buy", "affection": {"ENG": -1}}
   ]},
@@ -86,58 +77,57 @@
 	  {"anchor": "would_buy"},
 	  {"speaker": "ENG", "text": "Thanks *slight smile before turning back to the board*"},
 	  {"goto": "end"},
-
+	
 	  {"anchor": "would_not_buy"},
 	  {"speaker": "ENG", "text": "Good thing you're not in my target demographic. *Turns back to whiteboard*"},
+
 	  {"goto": "end"},
-
-  {"anchor": "lps_fav_show"},
-  {"speaker": "ENG", "text": "*Quieter and hesitant* Really? I watched them a lot as a kid...who's your favorite character?"},
-  {"choices": [
-	{"text": "Zoe", "goto": "lps_same", "affection": {"ENG": 1}},
-	{"text": "Pepper", "goto": "diff_char"}
-  ]},
-  {"anchor": "lps_same"},
-  {"speaker": "ENG", "text": "Zoe! Oh cool, good choice."},
-  {"goto": "wrap_up"},
-
-  {"anchor": "mlp_fav_show"},
-  {"speaker": "ENG", "text": "*Quieter and hesitant* Really? I watched them a lot as a kid...who's your favorite character?"},
-  {"choices": [
-	{"text": "Twilight", "goto": "mlp_same", "affection": {"ENG": 1}},
-	{"text": "Pinkie Pie", "goto": "diff_char"}
-  ]},
-  {"anchor": "mlp_same"},
-  {"speaker": "ENG", "text": "Twilight! Oh cool, good choice."},
-  {"goto": "wrap_up"},
-
-  {"anchor": "lala_fav_show"},
-  {"speaker": "ENG", "text": "*Quieter and hesitant* Which one's your favorite?"},
-  {"choices": [
-	{"text": "Mittens", "goto": "lala_same", "affection": {"ENG": 1}},
-	{"text": "Spot", "goto": "diff_char"}
-  ]},
-  {"anchor": "lala_same"},
-  {"speaker": "ENG", "text": "Mittens! Oh cool, good choice."},
-  {"goto": "wrap_up"},
+	  {"Home Screen": "UW_Map", "transition":"fade"},
+	  {"anchor": "lps_fav_show"},
+	  {"speaker": "ENG", "text": "*Quieter and hesitant* Really? I watched them a lot as a kid...who's your favorite character?"},
+	  {"choices": [
+		{"text": "Zoe", "goto": "lps_same", "affection": {"ENG": 1}},
+		{"text": "Pepper", "goto": "diff_char", "affection": {"ENG": -1}}
+	  ]},
+	  {"anchor": "lps_same"},
+	  {"speaker": "ENG", "text": "Zoe! Oh cool, good choice."},
+	  {"goto": "wrap_up"},
+	  {"anchor": "mlp_fav_show"},
+	  {"speaker": "ENG", "text": "*Quieter and hesitant* Really? I watched them a lot as a kid...who's your favorite character?"},
+	  {"choices": [
+		{"text": "Twilight", "goto": "mlp_same", "affection": {"ENG": 1}},
+		{"text": "Pinkie Pie", "goto": "diff_char", "affection": {"ENG": -1}}
+	  ]},
+	  {"anchor": "mlp_same"},
+	  {"speaker": "ENG", "text": "Twilight! Oh cool, good choice."},
+	  {"goto": "wrap_up"},
+	  {"anchor": "lala_fav_show"},
+	  {"speaker": "ENG", "text": "*Quieter and hesitant* Which one's your favorite?"},
+	  {"choices": [
+		{"text": "Mittens", "goto": "lala_same", "affection": {"ENG": 1}},
+		{"text": "Spot", "goto": "diff_char", "affection": {"ENG": -1}}
+	  ]},
+	  {"anchor": "lala_same"},
+	  {"speaker": "ENG", "text": "Mittens! Oh cool, good choice."},
+	  {"goto": "wrap_up"},
 
 	  {"anchor": "diff_char"},
 	  {"speaker": "ENG", "text": "They're alright I guess."},
 	  {"goto": "wrap_up"},
-
+	
 	  {"anchor": "wrap_up"},
 	  {"speaker": "ENG", "text": "I have to get back to work. It was nice meeting you."},
 	  {"goto": "end"},
-
-  {"anchor": "end"},
-  {"speaker": "ENG", "text": "*Goes back to sketching on the whiteboard, glancing over once before you leave*"},
-  {"choices": [
-	{"text": "Home Screen", "goto": "Map"},
-	{"text": "Continue", "goto": "Continue"}
-  ]},
-  {"anchor": "Map"},
-  {"Home Screen": "UW_Map", "transition": "fade"},
-
-  {"anchor": "Continue"},
-  {"next_scene": "visit_2", "transition": "fade", "building": "E7"}
+	
+	  {"anchor": "end"},
+	  {"speaker": "ENG", "text": "*Goes back to sketching on the whiteboard, glancing over once before you leave*"},
+	  {"choices": [
+		{"text": "Home Screen", "goto": "Map"},
+		{"text": "Continue", "goto": "Continue"}
+	  ]},
+	  {"anchor": "Map"},
+	  {"Home Screen": "UW_Map", "transition": "fade"},
+	
+	  {"anchor": "Continue"},
+	  {"next_scene": "visit_2", "transition": "fade", "building": "E7"}
 ]

@@ -15,12 +15,14 @@ const MAX_SLOTS: int = 3
 const CURRENT_SAVE_VERSION: int = 1
 
 func _ready() -> void:
-	#Ensure the saves directory exists when teh game starts
-	#DirAccess.make_dir_recursive_absolute(SAVE_DIR)
-	var absolute_path = ProjectSettings.globalize_path(SAVE_DIR)
-	DirAccess.make_dir_recursive_absolute(absolute_path)
-	for i in range(MAX_SLOTS):
-		delete_save(i)
+	#Ensure the saves directory exists when the game starts
+	DirAccess.make_dir_recursive_absolute(SAVE_DIR)
+	
+	#Deletes every save (ONLY for TESTING)
+	#var absolute_path = ProjectSettings.globalize_path(SAVE_DIR)
+	#DirAccess.make_dir_recursive_absolute(absolute_path)
+	#for i in range(MAX_SLOTS):
+		#delete_save(i)
 
 # Save the current game state to the given slot (0-index)
 # Reads all data from the GameState autoload and writes it to a file

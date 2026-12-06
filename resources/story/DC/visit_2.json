@@ -1,0 +1,215 @@
+[
+	{"location": "DC Front"},
+	{"speaker": "SCI", "text": "*You enter the Starbucks in SLC and see Joules leaning against the wall, AirPods in and bopping her head*"},
+	{"choices":
+		[
+			{"text": "Hey Joules!", "goto": "hi"},
+			{"text": "*Tap her on the shoulder*", "goto": "tap"}
+		]
+		},
+		
+	{"anchor": "hi"},
+	{"speaker": "SCI", "text":"*She doesn't seem to hear you and continues scrolling on her phone*"},
+	{"choices":
+		[
+			{"text": "*Tap her on the shoulder*", "goto": "tap"}
+		]
+		},
+		
+	{"anchor": "tap"},
+	{"speaker": "SCI", "text": "Oh! Y/N hey! Glad you made it!"},
+	{"speaker": "SCI", "text": "Didn't notice you for a minute there, I was blasting my music"},
+	{"choices": 
+		[
+			{"text": "How loud are your airpods at???", "goto": "loud"},
+			{"text": "What were you listening to?", "goto": "listening"}
+		]
+		},
+		
+	{"anchor": "loud"},
+	{"speaker": "SCI", "text": "Like... 100 dBA?"},
+	{"choices":
+		[
+			{"text": "I could never hurt my ears like that, you have to be more careful.", "goto": "careful", "affection": {"SCI":-1}},
+			{"text": "I get you, I'm surprised I haven't lost my hearing yet.", "goto": "hearing", "affection": {"SCI":1}}
+		]
+		},
+		
+	{"anchor": "careful"},
+	{"speaker": "SCI", "text": "Good for you?"},
+	{"goto": "hearing"},
+	
+	{"anchor": "hearing"},
+	{"speaker": "SCI", "text": "It's fine, in a couple decades there will probably be some kind of surgery to fix that."},
+	{"speaker": "SCI", "text": "Or we'll all be dead haha."},
+	{"choices":
+		[
+			{"text": "What were you listening to?", "goto": "listening"}
+		]
+		},
+		
+	{"anchor": "listening"},
+	{"speaker": "SCI", "text": "*The two of you begin to line up.*"},
+	{"speaker": "SCI", "text": "The Weeknd, for some reason that's all I've been listening to all week."},
+	{"choices":
+		[
+			{"text": "I love the Weeknd! What's your fav song?", "goto": "fav", "affection": {"SCI":1}},
+			{"text": "Oh, he's alright", "goto": "alright"}
+		]
+		},
+		
+	{"anchor": "fav"},
+	{"speaker": "SCI", "text": "Kissland–UGH his voice is gorgeous in it."},
+	{"goto": "order"},
+	
+	{"anchor": "alright"},
+	{"speaker": "SCI", "text": "He's not everybody's taste I guess"},
+	{"goto": "order"},
+	
+	{"anchor": "order"},
+	{"speaker": "SCI", "text": "*You reach the front of the line.*"},
+	{"speaker": "SCI", "text": "Remember this one's on me, what do you want?"},
+	{"choices":
+		[
+			{"text": "A refresher", "goto": "refresher"},
+			{"text": "Cake pops!", "goto": "cake_pops", "affection": {"SCI":1}},
+			{"text": "A Frappacino", "goto": "frap"}
+		]
+		},
+		
+	{"anchor": "refresher"},
+	{"speaker": "SCI", "text": "DELICIOUS."},
+	{"goto": "sci_order"},
+	
+	{"anchor": "cake_pops"},
+	{"speaker": "SCI", "text": "I'll match with you! Two cakepops!"},
+	{"goto": "sci_order"},
+	
+	{"anchor": "frap"},
+	{"speaker": "SCI", "text": "Sure thing!"},
+	{"goto": "sci_order"},
+	
+	{"anchor": "sci_order"},
+	{"speaker": "SCI", "text": "I'll have a Venti iced brown sugar oat milk shaken espresso with 12 shots of blonde espresso, 8 pumps of brown sugar syrup, 6 pumps of vanilla, 4 pumps of caramel, 3 pumps of white mocha, extra cinnamon powder..."},
+	{"speaker": "SCI", "text": "...cinnamon cold foam, vanilla sweet cream cold foam, caramel cold foam, extra caramel drizzle around the cup, mocha drizzle on top."},
+	{"choices": 
+		[
+			{"text": "These are some insane sugar levels.", "goto": "sugar", "affection": {"SCI":-1}},
+			{"text": "i didn't even know these addons were a thing...", "goto": "addons"},
+			{"text": "That sounds so good, you have to let me try a sip!", "goto": "sip", "affection": {"SCI":1}}
+		]
+		},
+		
+	{"anchor": "sugar"},
+	{"speaker": "SCI", "text": "I can eat whatever I want it's none of your business"},
+	{"goto": "table"},
+	
+	{"anchor": "addons"},
+	{"speaker": "SCI", "text": "I take my coffee VERY seriously."},
+	{"speaker": "SCI", "text": "I used to be a barista y'know!"},
+	{"speaker": "SCI", "text": "The BEST barista I may add."},
+	{"goto": "table"},
+	
+	{"anchor": "sip"},
+	{"speaker": "SCI", "text": "Of course, have a taste!"},
+	{"speaker": "SCI", "text": "*The sweetness is overwhelming but at the same time it tastes REALLY good*"},
+	{"goto": "table"},
+	
+	{"anchor": "table"},
+	{"speaker": "SCI", "text": "*The two of you walk towards a table to sit down and eat*"},
+	{"speaker": "SCI", "text": "*The silence get's a little awkward after a while.*"},
+	{"speaker": "SCI", "text": "Want to play two truths and a lie?"},
+	{"choices": 
+		[
+			{"text": "No", "goto": "no", "affection": {"SCI": -1}},
+			{"text": "Haha sure", "goto": "sure"}
+		]
+		},
+		
+	{"anchor": "no"},
+	{"speaker": "SCI", "text": "*the two of you make small talk for half an hour*"},
+	{"goto": "end_bad"},
+	
+	{"anchor": "sure"},
+	{"speaker": "SCI", "text": "Okay tell which one you think is the lie!"},
+	{"speaker": "SCI", "text": "First, During my orientation week a goose shit on my head in the middle of an activity."},
+	{"speaker": "SCI", "text": "Second, My favourite course is organic chemistry"},
+	{"speaker": "SCI", "text": "Third, I once was stalking my old prof on instagram and accidentally liked one of their old posts"},
+	{"speaker": "SCI", "text": "So, which do you think is the lie?"},
+	{"choices":
+		[
+			{"text": "First", "goto": "first"},
+			{"text": "Second", "goto": "second", "affection": {"SCI":1}},
+			{"text": "Third", "goto": "third"}
+		]
+		},
+		
+	{"anchor": "first"},
+	{"speaker": "SCI", "text": "No this actually happened! It was sooo disgusting it happened in front of EVERYONE."},
+	{"speaker": "SCI", "text": "Not to mentioned it stained my baby pink lululemon tank!!"},
+	{"choices":
+		[
+			{"text": "Nooo I bet that tanktop was expensive too!", "goto": "ikr"},
+			{"text": "The geese strike again oh no ToT", "goto": "ikr"},
+		]
+		},
+		
+	{"anchor": "ikr"},
+	{"speaker": "SCI", "text": "I know right!"},
+	{"speaker": "SCI", "text": "UGH I hate my life."},
+	{"goto": "end"},
+	
+	{"anchor": "second"},
+	{"speaker": "SCI", "text": "CORRECT!"},
+	{"speaker": "SCI", "text": "No hate to orgo, I just hate memorization. My actual favourite is analytical chem."},
+	{"choices":
+		[
+			{"text": "This is the most unhinged take ever.", "goto": "unhinged"},
+			{"text": "Valid", "goto": "unhinged"}
+		]
+		},
+		
+	{"anchor": "unhinged"},
+	{"speaker": "SCI", "text": "I just really love lab work I don't know haha."},
+	{"goto": "end"},
+	
+	{"anchor": "third"},
+	{"speaker": "SCI", "text": "Dude I WISH this was a lie. I pray everyday that she didn't actually see that."},
+	{"speaker": "SCI", "text": "MY INSTAGRAM HAS MY FULL NAME TOO."},
+	{"choices":
+		[
+			{"text": "Ok but looking up your teacher's profiles is a canon event.", "goto": "canon", "affection": {"SCI":1}},
+			{"text": "That's kind of creepy.", "goto": "creepy", "affection": {"SCI":-1}}
+		]
+		},
+	
+	{"anchor": "canon"},
+	{"speaker": "SCI", "text": "THANK YOU."},
+	{"goto": "end"},
+	
+	{"anchor": "creepy"},
+	{"speaker": "SCI", "text": "Wow this is not a safe space"},
+	{"goto": "end"},
+	
+	{"anchor" : "end"},
+	{"speaker": "SCI", "text": "It was nice catching up with you Y/N, I really have to study for this huge test I have in a few days though."},
+	{"speaker": "SCI", "text": "I'd like to spend more time with you though!"},
+	{"choices":
+		[
+			{"text": "Home Screen","goto":"Map"},
+			{"text":"Continue", "goto":"Continue"}
+		]
+		},
+	
+	{"anchor":"Continue"},
+	{"next_scene":"visit_3", "transition": "fade", "building": "DC"},
+	
+	{"anchor" : "end"},
+	{"speaker": "SCI", "text": "It was nice catching up with you Y/N, I really have to study for this huge test I have in a few days though."},
+	{"choices": 
+		[
+			{"text": "Home Screen", "goto": "Map"}
+		]
+		}
+
+]

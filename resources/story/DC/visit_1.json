@@ -2,10 +2,10 @@
 	{"location": "DC Front"},
 	{"speaker": "SCI", "text": "*You heard there was an orientation event for science outside DC, you quickly run over to check it out...*"},
 	{"speaker": "SCI", "text": "*An orientation leader comes up to you.*"},
-	{"speaker": "SCI", "text": "Hey! What's your name?"},
+	{"speaker": "SCI", "text": "Hey!"},
 	{"choices":
 		[
-			{"text": "[y/n]", "goto": "neutral"},
+			{"text": "Hi :)", "goto": "neutral"},
 			{"text": "Who are you?", "goto": "neutral"},
 			{"text": "Can you move? I'm trying to get to the booth.", "goto": "move"}
 		]},
@@ -28,8 +28,8 @@
 	{"speaker": "SCI", "text": "But, oh my God there's a Starbucks in STC. So like sweet treat after :P"},
 	{"choices": 
 		[
-			{"text": "Ooooh love Starbucks, what's your favourite drink?", "goto": "fav_drink"},
-			{"text": "Oh I don't drink coffee :c", "goto": "no_coffee"}
+			{"text": "Ooooh love Starbucks, what's your favourite drink?", "goto": "fav_drink", "affection":{"SCI":1}},
+			{"text": "Oh I don't drink coffee :c", "goto": "no_coffee", "affection":{"SCI":1}}
 		]
 		},
 		
@@ -43,8 +43,8 @@
 		},
 
 	{"anchor": "coop"},
-	{"speaker": "SCI", "text": "Uh yeah... So what? Science co-ops are line non-existent okay."},
-	{"goto": "end"},
+	{"speaker": "SCI", "text": "Uh yeah... So what? Science co-ops are line non-existent okay.", "affection":{"SCI":-1}},
+	{"goto": "end2"},
 	
 	{"anchor": "fav_drink"},
 	{"speaker": "SCI", "text": "Ube! We should got there someime."},
@@ -60,7 +60,7 @@
 		[
 			{"text": "That sounds fun! Let's do it.", "goto": "compliment"},
 			{"text": "If I see you around I'll say hi :]", "goto": "compliment"},
-			{"text": "I'm good.", "goto": "end"}
+			{"text": "I'm good.", "goto": "end2", "affection":{"SCI":-1}}
 		]
 		},
 	
@@ -75,12 +75,12 @@
 		
 	{"anchor": "prof_story"},
 	{"speaker": "SCI", "text": "One of them kept telling us we were stupid and to ask someone smarter instead of asking him questions."},
-	{"speaker": "SCI", "text": "Like you're the professor , hello. ;-;"},
+	{"speaker": "SCI", "text": "Like you're the professor, hello. ;-;"},
 	{"choices": 
 		[
-			{"text": "Well, he's wrong, you seem super smart.", "goto": "thanks"},
+			{"text": "Well, he's wrong, you seem super smart.", "goto": "thanks", "affection":{"SCI":1}},
 			{"text": "He's so rude >:C I'm sorry about that.", "goto": "rude"},
-			{"text": "Well maybe he's right.", "goto": "hes_right"}
+			{"text": "Well maybe he's right.", "goto": "hes_right", "affection":{"SCI":-1}}
 		]
 		},
 		
@@ -94,7 +94,7 @@
 	
 	{"anchor": "hes_right"},
 	{"speaker": "SCI", "text": "Oh."},
-	{"goto": "end"},
+	{"goto":"end2"},
 	
 	{"anchor" : "end"},
 	{"speaker": "SCI", "text": "*phone buzzing* Oh! I gotta take this, it was nice meeting you."},
@@ -108,17 +108,13 @@
 	{"Home Screen": "UW_Map", "transition":"fade"},
 	
 	{"anchor":"Continue"},
-	{"next_scene":"visit_2", "transition": "fade", "building": "DC"}
+	{"next_scene":"visit_2", "transition": "fade", "building": "DC"},
 	
-	
-		
-	
-	
-	
-	
-	
-	
-	
-	
+	{"anchor":"end2"},
+	{"speaker": "SCI", "text": "*phone buzzing* Oh! I gotta take this."},
+	{"choices":
+		[
+			{"text": "Home Screen","goto":"Map"},
+		]}
 	
 ]
