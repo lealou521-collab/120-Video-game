@@ -1,3 +1,15 @@
+#AI Disclosure
+#ChatGPT, November 26 2026
+#Planning
+#Prompt: Give me a high level plan to create an interactive map based on the code 
+#I've given you before don't provide me any scripts 
+#+ should I put the affection requirments in a dictionary
+#+ describe the dictionary structure without using code
+
+#Reflection: I was able to understand how to implement a large scale autoload similar to my SceneManager
+#Additionally, it helped me decide how to organize the affection requirements and debug
+
+#Documentation
 #Asher du Plooy (ADP)
 extends Node
 
@@ -78,14 +90,14 @@ var location_visits = {
 
 #Stores the current location
 var current_location: String = ""
-#Stores the current scene, which visit the player is on
+#Stores the current scene -> which visit the player is on
 var current_scene: String = ""
 
 func visit_location(location: String):
 	"""(str) -> (int)
 	Increases the visit_count only if the player has the affection to access the scene
-	Otherwise the next scene stays locked
 	Returns the next_visit value which updates the location_visits dictionary
+	Otherwise the next scene stays locked and the functions returns -1 for the current_visit number
 	"""
 	if not location_visits.has(location):
 		location_visits[location] = 0

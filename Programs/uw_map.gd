@@ -54,11 +54,12 @@ func _on_HH_pressed():
 
 func select_location(location: String):
 	"""
-	Matches the inputted fucntion and current visits to the .json file
+	Matches the inputted location and current visits to the .json file
 	Sends the dialogue file path to the SceneManager
 	"""
 	#Record the visit
 	var visit_number = LocationManager.visit_location(location)
+	#Blocks the player from progressing if they don't meet the affection requirement
 	if visit_number == -1:
 		return
 	#Determine which dialogue file to load

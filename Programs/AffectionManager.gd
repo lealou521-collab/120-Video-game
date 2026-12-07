@@ -1,3 +1,15 @@
+#AI Disclosure
+#ChatGPT, November 28 2026
+#Planning
+#Prompt: Give me a detailed plan on how to create an affection system that increases or decreases based on the player choices
+#and every interactable character has their own individual affection meters
+#+ how would I link this to main_scene? Through process_current_line()?
+#+ Can I add this in the .json file
+
+#Reflection: I was able to understand how to create a personalized affection system as well as
+#how to implement it into my JSON file processing in my main_scene file
+
+#Documentation
 #Asher du Plooy (ADP)
 extends Node
 
@@ -29,8 +41,11 @@ func change_affection(character: String, amount: int):
 		affection_levels[character] = 0
 	
 	#Editing the amount based on the inputted number from the .json file (1 or -1)
-	affection_levels[character] = clamp(
-	affection_levels[character] + amount, 0, MAX_AFFECTION)
+	affection_levels[character] = affection_levels[character] + amount
+	#Ensuring that the affection can't go above 3 or below 0
+	if affection_levels[character] == 0 or affection_levels[character] == 3:
+		return
+	#Emits a signal that the affection was changed to be received by AffectionManager
 	affection_changed.emit(character, affection_levels[character])
 	return affection_levels[character]
 
