@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dn7qx7e4ii6xm"
-path="res://.godot/imported/transparent (1).jpg-75c6536056fa8976b6c6a63c12be5fbe.ctex"
+uid="uid://qkoroiryxmi"
+path="res://.godot/imported/download (1).png-328db498ff4567d79bc8ab3a43019f98.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/Sprite/transparent (1).jpg"
-dest_files=["res://.godot/imported/transparent (1).jpg-75c6536056fa8976b6c6a63c12be5fbe.ctex"]
+source_file="res://Resources/Themes/download (1).png"
+dest_files=["res://.godot/imported/download (1).png-328db498ff4567d79bc8ab3a43019f98.ctex"]
 
 [params]
 

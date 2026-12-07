@@ -1,0 +1,142 @@
+[gd_scene format=3 uid="uid://6dul0tmth5dw"]
+
+[ext_resource type="Script" uid="uid://7qr8c8pi1g5a" path="res://Programs/main_scene.gd" id="1_x6ack"]
+[ext_resource type="Texture2D" uid="uid://7hts2ld77lh4" path="res://Assets/Background/Arts Hall Back.jpg" id="2_x6ack"]
+[ext_resource type="PackedScene" uid="uid://dr63n6ab73pkg" path="res://Scenes/character.tscn" id="3_6ev3c"]
+[ext_resource type="PackedScene" uid="uid://c5lnn6i3y35rr" path="res://Scenes/dialogue_ui.tscn" id="4_maf8m"]
+[ext_resource type="Texture2D" uid="uid://dlad306ntoaph" path="res://Assets/acceptance letters/eng_letter.png" id="5_6ev3c"]
+[ext_resource type="Theme" uid="uid://bfge7ci05r2bm" path="res://Resources/Themes/letter_theme.tres" id="6_maf8m"]
+
+[node name="Main Scene" type="Node2D" unique_id=956872831]
+script = ExtResource("1_x6ack")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=879232422]
+layer = -1
+
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer" unique_id=541792234]
+unique_name_in_owner = true
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -28.0
+offset_top = -183.0
+offset_right = 2820.0
+offset_bottom = 2169.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.305, 0.305)
+texture = ExtResource("2_x6ack")
+
+[node name="CanvasLayer2" type="CanvasLayer" parent="." unique_id=452922159]
+unique_name_in_owner = true
+layer = -1
+
+[node name="Control" type="Control" parent="CanvasLayer2" unique_id=982363553]
+layout_mode = 3
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 0
+
+[node name="Character" parent="CanvasLayer2/Control" unique_id=212107181 instance=ExtResource("3_6ev3c")]
+unique_name_in_owner = true
+position = Vector2(-190, 0)
+scale = Vector2(0.35, 0.35)
+
+[node name="Dialogue UI" parent="CanvasLayer2" unique_id=1311287659 instance=ExtResource("4_maf8m")]
+unique_name_in_owner = true
+
+[node name="NextSentenceSound" type="AudioStreamPlayer" parent="." unique_id=2080987294]
+unique_name_in_owner = true
+
+[node name="CanvasLayer3" type="CanvasLayer" parent="." unique_id=1719197648]
+unique_name_in_owner = true
+visible = false
+
+[node name="CenterContainer" type="CenterContainer" parent="CanvasLayer3" unique_id=971950699]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 97.12
+offset_bottom = 97.119995
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="AcceptanceLetter" type="TextureRect" parent="CanvasLayer3/CenterContainer" unique_id=1326516702]
+unique_name_in_owner = true
+custom_maximum_size = Vector2(500, 350)
+layout_mode = 2
+texture = ExtResource("5_6ev3c")
+
+[node name="Welcome_to_Waterloo" type="RichTextLabel" parent="CanvasLayer3" unique_id=1437286272]
+unique_name_in_owner = true
+visible = false
+custom_minimum_size = Vector2(0, 100)
+anchors_preset = 14
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_top = -221.0
+offset_bottom = -121.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("6_maf8m")
+text = "Welcome to Waterloo"
+horizontal_alignment = 1
+
+[node name="CanvasLayer4" type="CanvasLayer" parent="." unique_id=1386610559]
+unique_name_in_owner = true
+visible = false
+
+[node name="Control" type="Control" parent="CanvasLayer4" unique_id=796142476]
+layout_mode = 3
+anchors_preset = 14
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_top = 43.0
+offset_bottom = 43.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("6_maf8m")
+
+[node name="CenterContainer" type="CenterContainer" parent="CanvasLayer4/Control" unique_id=1595662897]
+layout_mode = 1
+anchors_preset = 14
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_top = 101.5
+offset_bottom = 124.5
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="CanvasLayer4/Control/CenterContainer" unique_id=786013606]
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="Accept" type="Button" parent="CanvasLayer4/Control/CenterContainer/HBoxContainer" unique_id=1484487140]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(133, 75)
+layout_mode = 2
+
+[node name="Reject" type="Button" parent="CanvasLayer4/Control/CenterContainer/HBoxContainer" unique_id=1853085004]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(133, 75)
+layout_mode = 2
+text = "
+"
+
+[node name="QuitButton" type="Button" parent="CanvasLayer4" unique_id=1185053143]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(100, 30)
+offset_left = 529.0
+offset_top = 606.5
+offset_right = 629.0
+offset_bottom = 636.5
+theme = ExtResource("6_maf8m")
+text = "Quit
+"

@@ -1,6 +1,6 @@
 [gd_resource type="Theme" format=3 uid="uid://drv3mjdgvdcbk"]
 
-[ext_resource type="FontFile" uid="uid://b7eh54p7etmyd" path="res://resources/Modernnotes-Regular.otf" id="1_e6kqw"]
+[ext_resource type="FontFile" uid="uid://b7eh54p7etmyd" path="res://Resources/Themes/Modernnotes-Regular.otf" id="1_e6kqw"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_xl4hb"]
 bg_color = Color(0.6252016, 0.5625109, 0.27688628, 0.5921569)

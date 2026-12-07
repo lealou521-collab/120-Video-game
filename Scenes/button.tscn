@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://bghjnn8l1kami"]
 
-[ext_resource type="Theme" uid="uid://drv3mjdgvdcbk" path="res://Resources/new_theme.tres" id="1_4pj8n"]
+[ext_resource type="Theme" uid="uid://drv3mjdgvdcbk" path="res://Resources/Themes/new_theme.tres" id="1_4pj8n"]
 
 [node name="FirstChoice" type="Button" unique_id=548465628]
 custom_minimum_size = Vector2(700, 50)

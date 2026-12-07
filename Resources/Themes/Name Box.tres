@@ -1,6 +1,6 @@
 [gd_resource type="Theme" format=3 uid="uid://dsim1aqiry7cy"]
 
-[ext_resource type="FontFile" uid="uid://b7eh54p7etmyd" path="res://Resources/Modernnotes-Regular.otf" id="1_m8s17"]
+[ext_resource type="FontFile" uid="uid://b7eh54p7etmyd" path="res://Resources/Themes/Modernnotes-Regular.otf" id="1_m8s17"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_e6kqw"]
 content_margin_left = 100.0

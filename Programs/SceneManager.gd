@@ -1,6 +1,7 @@
+#Asher du Plooy (ADP)
 extends Node2D
 
-#Signals
+#Signals to communicate when the transitions are finished
 signal transition_out_completed
 signal transition_in_completed
 
@@ -12,11 +13,14 @@ var next_dialogue_file: String = ""
 var changing_scene := false
 
 func _ready() -> void:
+	#Creates a new canvas layer
 	transition_layer = CanvasLayer.new()
-	transition_layer.layer = 100 #top most layer
+	#Sets it to the top most layer to cover the other nodes in the main_scene
+	transition_layer.layer = 100 
+	#Creates a new ColorRect and sets it to black
 	transition_rect = ColorRect.new()
 	transition_rect.color = Color.BLACK
-	#Make colorrect fill the entire screen
+	#Make ColorRect fill the entire screen
 	transition_rect.anchor_right = 1.0
 	transition_rect.anchor_bottom = 1.0
 	#Hide and add transition later on
@@ -25,26 +29,31 @@ func _ready() -> void:
 	get_tree().root.add_child.call_deferred(transition_layer)
 
 func transition_out(effect: String = "fade"):
+	"""
+	Calls the corresponding transition depending on string entered
+	If nothing is entered the transition defaults to fade.
+	"""
 	match effect:
 		"fade":
 			_fade_out()
-		
-		"slide":
-			_slide_out()
 		_:
 			_fade_out()
 
 func transition_in(effect : String = "fade"):
+	"""
+	Calls the corresponding transition depending on string entered
+	If nothing is entered the transition defaults to fade.
+	"""
 	match effect:
 		"fade":
 			_fade_in()
-		
-		"slide":
-			_slide_in()
 		_:
 			_fade_in()
 
 func _fade_out():
+	"""
+	Makes the black ColorRect less and less visible to emulate a fade out transition
+	"""
 	transition_rect.position = Vector2.ZERO
 	transition_rect.modulate.a = 0
 	transition_rect.visible = true
@@ -55,6 +64,9 @@ func _fade_out():
 		transition_out_completed.emit())
 
 func _fade_in():
+	"""
+	Makes the black ColorRect more and more visible to emulate a fade in transition
+	"""
 	transition_rect.position = Vector2.ZERO
 	transition_rect.modulate.a = 1
 	transition_rect.visible = true
@@ -66,39 +78,8 @@ func _fade_in():
 		transition_in_completed.emit()
 	)
 
-func _slide_out():
-	transition_rect.modulate.a = 1
-	transition_rect.z_index = 999
-	transition_rect.visible = true
-	
-	var viewport_size = get_viewport_rect().size
-	transition_rect.position.x = viewport_size.x
-	transition_rect.position.y = 0
-	var tween = create_tween()
-	tween.tween_property(transition_rect, "position:x", 0, transition_time)
-	tween.tween_callback(func():
-		transition_out_completed.emit()
-	)
-
-func _slide_in():
-	transition_rect.modulate.a = 1
-	transition_rect.z_index = 999
-	transition_rect.visible = true
-	
-	var viewport_size = get_viewport_rect().size
-	transition_rect.position.x = 0
-	transition_rect.position.y = 0
-	var tween = create_tween()
-	tween.tween_property(transition_rect, "position:x", -viewport_size.x, transition_time)
-	tween.tween_callback(func():
-		transition_rect.visible = false
-		transition_in_completed.emit()
-	)
-
 func change_scene(path :String):
-	changing_scene = true
+	"""
+	Change the scene to the designated path
+	"""
 	get_tree().change_scene_to_file(path)
-	await get_tree().scene_changed
-	await get_tree().process_frame
-	changing_scene = true
-	transition_in()

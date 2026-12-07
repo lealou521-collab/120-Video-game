@@ -1,5 +1,7 @@
+#Asher du Plooy (ADP)
 extends Node2D
 
+#Creating variables for the 2D ui buttons
 @onready var DC_button: Button = %DC
 @onready var EV3_button: Button = %EV3
 @onready var E7_button: Button = %E7
@@ -7,8 +9,14 @@ extends Node2D
 @onready var SLC_button: Button = %SLC
 @onready var HH_button: Button = %HH
 
-# Called when the node enters the scene tree for the first time.
+#Called when the node enters the scene tree for the first time.
 func _ready():
+	"""
+	Transitions in the map every time
+	Conencts every button to their allocated functions
+	If the visits for the location the button is allocated for exceeds 3 (player has reached letter stage and rejected)
+	then the button is disabled
+	"""
 	SceneManager.transition_in()
 	DC_button.pressed.connect(_on_DC_pressed)
 	EV3_button.pressed.connect(_on_EV3_pressed)
@@ -24,6 +32,7 @@ func _ready():
 	SLC_button.disabled = LocationManager.get_visit_count("SLC") >= 3
 	HH_button.disabled = LocationManager.get_visit_count("HH") >= 3
 
+#All the functions below call the selec_location function for their own location
 func _on_DC_pressed():
 	select_location("DC")
 
@@ -42,12 +51,17 @@ func _on_SLC_pressed():
 func _on_HH_pressed():
 	select_location("HH")
 
+
 func select_location(location: String):
-	# Record the visit
+	"""
+	Matches the inputted fucntion and current visits to the .json file
+	Sends the dialogue file path to the SceneManager
+	"""
+	#Record the visit
 	var visit_number = LocationManager.visit_location(location)
 	if visit_number == -1:
 		return
-	# Determine which dialogue file to load
+	#Determine which dialogue file to load
 	var dialogue_path = ""
 	match location:
 		"HH":
@@ -63,6 +77,6 @@ func select_location(location: String):
 		"DC":
 			dialogue_path = "res://Resources/story/DC/visit_%d.json" % visit_number
 	
-	# Send the dialogue path to your dialogue scene
+	#Send the dialogue path to your dialogue scene
 	SceneManager.next_dialogue_file = dialogue_path
 	SceneManager.change_scene("res://Scenes/main_scene.tscn")

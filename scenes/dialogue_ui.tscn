@@ -1,15 +1,15 @@
 [gd_scene format=3 uid="uid://c5lnn6i3y35rr"]
 
-[ext_resource type="Theme" uid="uid://drv3mjdgvdcbk" path="res://Resources/new_theme.tres" id="1_3gjcu"]
+[ext_resource type="Theme" uid="uid://drv3mjdgvdcbk" path="res://Resources/Themes/new_theme.tres" id="1_3gjcu"]
 [ext_resource type="Script" uid="uid://dfs46okvg6uws" path="res://Programs/dialogue_ui.gd" id="2_ethgc"]
-[ext_resource type="Theme" uid="uid://dsim1aqiry7cy" path="res://Resources/Name Box.tres" id="3_01l7h"]
-[ext_resource type="Texture2D" uid="uid://qkoroiryxmi" path="res://Resources/download (1).png" id="3_xl4hb"]
+[ext_resource type="Theme" uid="uid://dsim1aqiry7cy" path="res://Resources/Themes/Name Box.tres" id="3_01l7h"]
+[ext_resource type="Texture2D" uid="uid://qkoroiryxmi" path="res://Resources/Themes/download (1).png" id="3_xl4hb"]
 [ext_resource type="PackedScene" uid="uid://bghjnn8l1kami" path="res://Scenes/button.tscn" id="4_ethgc"]
 [ext_resource type="PackedScene" uid="uid://dq6pfjm1n0f2p" path="res://Scenes/hearts.tscn" id="6_01l7h"]
-[ext_resource type="Theme" uid="uid://bpwpfsxaof2de" path="res://Resources/Map Theme.tres" id="6_jhuoq"]
-[ext_resource type="Theme" uid="uid://b6watt374vnff" path="res://Resources/save_slot.tres" id="7_84eoy"]
+[ext_resource type="Theme" uid="uid://bpwpfsxaof2de" path="res://Resources/Themes/Map Theme.tres" id="6_jhuoq"]
+[ext_resource type="Theme" uid="uid://b6watt374vnff" path="res://Resources/Themes/save_slot.tres" id="7_84eoy"]
 [ext_resource type="Script" uid="uid://wu80vef6mpp0" path="res://Programs/hearts.gd" id="7_coevy"]
-[ext_resource type="Theme" uid="uid://bc3xcectrpc3m" path="res://Resources/save_theme.tres" id="8_tyrvu"]
+[ext_resource type="Theme" uid="uid://bc3xcectrpc3m" path="res://Resources/Themes/save_theme.tres" id="8_tyrvu"]
 
 [node name="Dialogue UI" type="Control" unique_id=1311287659]
 layout_mode = 3
@@ -109,7 +109,7 @@ one_shot = true
 unique_name_in_owner = true
 wait_time = 0.09
 
-[node name="TextBlipSound" type="AudioStreamPlayer2D" parent="." unique_id=1026417206]
+[node name="TextBlipSound" type="AudioStreamPlayer" parent="." unique_id=879153846]
 unique_name_in_owner = true
 
 [node name="Hearts" parent="." unique_id=828415497 instance=ExtResource("6_01l7h")]

@@ -2,13 +2,13 @@
 
 importer="font_data_dynamic"
 type="FontFile"
-uid="uid://finrhn8pvnes"
-path="res://.godot/imported/Hugh is Life Personal Use .ttf-34c85f58ecd23552c961551a5a63643e.fontdata"
+uid="uid://b7eh54p7etmyd"
+path="res://.godot/imported/Modernnotes-Regular.otf-d23945f65376612ac2b407cf91be69d3.fontdata"
 
 [deps]
 
-source_file="res://resources/Hugh is Life Personal Use .ttf"
-dest_files=["res://.godot/imported/Hugh is Life Personal Use .ttf-34c85f58ecd23552c961551a5a63643e.fontdata"]
+source_file="res://Resources/Themes/Modernnotes-Regular.otf"
+dest_files=["res://.godot/imported/Modernnotes-Regular.otf-d23945f65376612ac2b407cf91be69d3.fontdata"]
 
 [params]
 

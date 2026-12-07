@@ -2,10 +2,10 @@
 
 [ext_resource type="Script" uid="uid://7qr8c8pi1g5a" path="res://Programs/main_scene.gd" id="1_x6ack"]
 [ext_resource type="Texture2D" uid="uid://7hts2ld77lh4" path="res://Assets/Background/Arts Hall Back.jpg" id="2_x6ack"]
-[ext_resource type="PackedScene" uid="uid://dr63n6ab73pkg" path="res://Assets/Sprite/character.tscn" id="3_6ev3c"]
-[ext_resource type="PackedScene" uid="uid://c5lnn6i3y35rr" path="res://scenes/dialogue_ui.tscn" id="4_maf8m"]
+[ext_resource type="PackedScene" uid="uid://dr63n6ab73pkg" path="res://Scenes/character.tscn" id="3_6ev3c"]
+[ext_resource type="PackedScene" uid="uid://c5lnn6i3y35rr" path="res://Scenes/dialogue_ui.tscn" id="4_maf8m"]
 [ext_resource type="Texture2D" uid="uid://dlad306ntoaph" path="res://Assets/acceptance letters/eng_letter.png" id="5_6ev3c"]
-[ext_resource type="Theme" uid="uid://bfge7ci05r2bm" path="res://resources/letter_theme.tres" id="6_maf8m"]
+[ext_resource type="Theme" uid="uid://bfge7ci05r2bm" path="res://Resources/Themes/letter_theme.tres" id="6_maf8m"]
 
 [node name="Main Scene" type="Node2D" unique_id=956872831]
 script = ExtResource("1_x6ack")
@@ -49,10 +49,9 @@ scale = Vector2(0.35, 0.35)
 [node name="Dialogue UI" parent="CanvasLayer2" unique_id=1311287659 instance=ExtResource("4_maf8m")]
 unique_name_in_owner = true
 
-[node name="NextSentenceSound" type="AudioStreamPlayer2D" parent="." unique_id=1991718778]
+[node name="NextSentenceSound" type="AudioStreamPlayer" parent="." unique_id=2080987294]
 unique_name_in_owner = true
-position = Vector2(386, 648)
-scale = Vector2(0.35, 0.35)
+volume_db = -20.0
 
 [node name="CanvasLayer3" type="CanvasLayer" parent="." unique_id=1719197648]
 unique_name_in_owner = true

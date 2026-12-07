@@ -1,6 +1,8 @@
+#Asher du Plooy (ADP)
 class_name Character
 extends Node
 
+#A constant for every characters' details; name, gender and sprite to load
 const CHARACTER_DETAILS: Dictionary = {
 	Name.ARTS: {
 		"name": "ARTS",
@@ -34,6 +36,7 @@ const CHARACTER_DETAILS: Dictionary = {
 	}
 }
 
+#List of Names available for characters.
 enum Name {
 	ARTS,
 	ENV,
@@ -44,6 +47,10 @@ enum Name {
 }
 
 static func get_enum_from_string(string_value: String) -> int:
+	"""(str) -> (int)
+	Returns the Name of the character if it exists in the Name list. 
+	Otherwise it returns an error and -1
+	"""
 	var upper_string = string_value.to_upper()
 	if Name.has(upper_string):
 		return Name[upper_string]

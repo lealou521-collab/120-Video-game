@@ -2,8 +2,8 @@
 
 [ext_resource type="Script" uid="uid://cs4hwo4mpjk5g" path="res://Programs/title_screen.gd" id="1_4gxqj"]
 [ext_resource type="Texture2D" uid="uid://b3ot8bxvf6jya" path="res://Assets/Background/title_screen.jpg" id="1_klylv"]
-[ext_resource type="Theme" uid="uid://bpwpfsxaof2de" path="res://Resources/Map Theme.tres" id="3_4gxqj"]
-[ext_resource type="Theme" uid="uid://bc3xcectrpc3m" path="res://Resources/save_theme.tres" id="4_twnyg"]
+[ext_resource type="Theme" uid="uid://bpwpfsxaof2de" path="res://Resources/Themes/Map Theme.tres" id="3_4gxqj"]
+[ext_resource type="Theme" uid="uid://bc3xcectrpc3m" path="res://Resources/Themes/save_theme.tres" id="4_twnyg"]
 
 [node name="TitleScreen" type="Node2D" unique_id=1309015564]
 script = ExtResource("1_4gxqj")
