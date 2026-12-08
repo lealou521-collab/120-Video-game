@@ -1,0 +1,149 @@
+
+[
+	{"location": "SLC"},
+	{"speaker": "HEALTH", "text": "*You're walking through SLC when you accidentally kick a massive water bottle across the floor.*"},
+	{"speaker": "HEALTH", "text": "YO! My water bottle!"},
+	{"speaker": "HEALTH", "text": "*A guy runs over and picks it up, inspecting it for dents.*"},
+	{"choices":
+		[
+			{"text": "OMG I'm so sorry!", "goto": "sorry"},
+			{"text": "Why is your water bottle the size of a small child?", "goto": "water_bottle"},
+			{"text": "Maybe don't leave your stuff on the floor?", "goto": "rude"}
+		]
+	},
+
+	{"anchor": "sorry"},
+	{"speaker": "HEALTH", "text": "Nah you're good! This thing has been through worse."},
+	{"speaker": "HEALTH", "text": "Dropped it down the PAC stairs last week."},
+	{"goto": "intro"},
+
+	{"anchor": "water_bottle"},
+	{"speaker": "HEALTH", "text": "It's only two litres bro."},
+	{"speaker": "HEALTH", "text": "Hydration is important! I refill this thing like three times a day."},
+	{"goto": "intro"},
+
+	{"anchor": "rude"},
+	{"speaker": "HEALTH", "text": "Okay damn, my bad."},
+	{"speaker": "HEALTH", "text": "*Picks up his bag and walks towards PAC.*"},
+	{"Home Screen": "UW_Map", "transition": "fade"},
+
+    {"anchor": "intro"},
+    {"speaker": "HEALTH", "text": "Anyways, I'm from the Faculty of Health."},
+    {"speaker": "HEALTH", "text": "Wait, are you thinking of coming to Waterloo?"},
+    {"speaker": "HEALTH", "text": "You should totally consider Health. We've got the best faculty AND the best gym bros."},
+    {"speaker": "HEALTH", "text": "*Points at himself.*"},
+    {"speaker": "HEALTH", "text": "I was just about to head to the gym. Do you lift?"},
+	{"choices":
+		[
+			{"text": "Obviously. Never skip leg day.", "goto": "lift"},
+			{"text": "Not really, but I've been wanting to start.", "goto": "beginner"},
+			{"text": "Does carrying my backpack count?", "goto": "backpack"}
+		]
+	},
+
+	{"anchor": "lift"},
+	{"speaker": "HEALTH", "text": "FINALLY someone who gets it."},
+	{"speaker": "HEALTH", "text": "What's your favourite day?"},
+	{"choices":
+		[
+			{"text": "Leg day for sure.", "goto": "leg_day"},
+			{"text": "Push day!", "goto": "push_day"},
+			{"text": "Rest day :)", "goto": "rest_day"}
+		]
+	},
+
+	{"anchor": "leg_day"},
+	{"speaker": "HEALTH", "text": "Respect. Nobody appreciates a good leg day anymore."},
+	{"speaker": "HEALTH", "text": "You should come with me sometime!"},
+	{"goto": "protein"},
+
+	{"anchor": "push_day"},
+	{"speaker": "HEALTH", "text": "*Immediately flexes his biceps.*"},
+	{"speaker": "HEALTH", "text": "Can you tell I went yesterday?"},
+	{"goto": "protein"},
+
+	{"anchor": "rest_day"},
+	{"speaker": "HEALTH", "text": "You know what, fair. Recovery is part of the process."},
+	{"speaker": "HEALTH", "text": "My kinesiology prof would probably love you."},
+	{"goto": "protein"},
+
+	{"anchor": "beginner"},
+	{"speaker": "HEALTH", "text": "Oh sick! I can show you around PAC sometime."},
+	{"speaker": "HEALTH", "text": "I had no idea what I was doing when I started either."},
+	{"speaker": "HEALTH", "text": "Don't tell anyone I said that though."},
+	{"goto": "protein"},
+
+	{"anchor": "backpack"},
+	{"speaker": "HEALTH", "text": "LMAO that's basically resistance training."},
+	{"goto": "protein"},
+
+	{"anchor": "protein"},
+	{"speaker": "HEALTH", "text": "*Takes a sip from his protein shaker.*"},
+	{"speaker": "HEALTH", "text": "Want some? It's cookies and cream."},
+	{"choices":
+		[
+			{"text": "Omg yes, that's my favourite flavour!", "goto": "try_protein"},
+			{"text": "How much protein do you even consume?", "goto": "protein_amount"},
+			{"text": "Ew, that looks like wet cement.", "goto": "cement"}
+		]
+	},
+
+	{"anchor": "try_protein"},
+	{"speaker": "HEALTH", "text": "NO WAY. Everyone tells me chocolate is better."},
+	{"speaker": "HEALTH", "text": "Finally, someone with good taste."},
+	{"goto": "invite"},
+
+	{"anchor": "protein_amount"},
+	{"speaker": "HEALTH", "text": "*Pulls out his phone and opens a spreadsheet.*"},
+	{"speaker": "HEALTH", "text": "Okay so I've been tracking it since September..."},
+	{"speaker": "HEALTH", "text": "Wait sorry, you probably don't want to see all that."},
+	{"goto": "invite"},
+
+	{"anchor": "cement"},
+	{"speaker": "HEALTH", "text": "It's called BULKING."},
+	{"speaker": "HEALTH", "text": "*Looks down at his protein shake.*"},
+	{"speaker": "HEALTH", "text": "Okay it does kinda look like cement."},
+	{"goto": "invite"},
+
+	{"anchor": "invite"},
+	{"speaker": "HEALTH", "text": "You're pretty fun to talk to actually."},
+	{"speaker": "HEALTH", "text": "I'm usually around here or the Health buildings if you ever wanna hang out."},
+	{"choices":
+		[
+			{"text": "I'd love to! Maybe you can teach me a thing or two :)", "goto": "yes", "affection":{"HEALTH":1}},
+			{"text": "Only if you promise to share your protein shakes.", "goto": "protein_deal", "affection":{"HEALTH":1}},
+			{"text": "Maybe if I have time.", "goto": "maybe"}
+		]
+	},
+
+	{"anchor": "yes"},
+	{"speaker": "HEALTH", "text": "Bet! I'll make a whole plan for us."},
+	{"speaker": "HEALTH", "text": "*Smiles and nearly drops his water bottle again.*"},
+	{"goto": "end"},
+
+	{"anchor": "protein_deal"},
+	{"speaker": "HEALTH", "text": "Deal. I'll even bring you your own shaker."},
+	{"speaker": "HEALTH", "text": "Can't have you missing out on the gains."},
+	{"goto": "end"},
+
+	{"anchor": "maybe"},
+	{"speaker": "HEALTH", "text": "Yeah for sure, no worries."},
+	{"speaker": "HEALTH", "text": "Enjoy exploring campus!"},
+	{"Home Screen": "UW_Map", "transition": "fade"},
+
+	{"anchor": "end"},
+	{"speaker": "HEALTH", "text": "Oh shoot, my workout was supposed to start ten minutes ago."},
+	{"speaker": "HEALTH", "text": "See you around Y/N!"},
+	{"choices":
+		[
+			{"text": "Home Screen", "goto": "Map"},
+			{"text": "Continue", "goto": "Continue"}
+		]
+	},
+
+	{"anchor": "Map"},
+	{"Home Screen": "UW_Map", "transition": "fade"},
+
+	{"anchor": "Continue"},
+	{"next_scene": "visit_2", "transition": "fade", "building": "SLC"}
+]

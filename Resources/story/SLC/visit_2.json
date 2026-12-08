@@ -1,0 +1,217 @@
+
+[
+	{"location": "Health Back"},
+	{"speaker": "HEALTH", "text": "*You're walking past the Health buildings when you notice a familiar face staring intensely at a stack of flashcards.*"},
+	{"speaker": "HEALTH", "text": "Sternocleidomastoid... sternocleidomastoid..."},
+	{"choices":
+		[
+			{"text": "Hey! What are you doing?", "goto": "hey"},
+			{"text": "Are you summoning something?", "goto": "summoning"},
+			{"text": "*Slowly approach him from behind*", "goto": "scare"}
+		]
+	},
+
+	{"anchor": "hey"},
+	{"speaker": "HEALTH", "text": "Y/N! What's up!"},
+	{"speaker": "HEALTH", "text": "Just trying to memorize every muscle in the human body."},
+	{"goto": "studying"},
+
+	{"anchor": "summoning"},
+	{"speaker": "HEALTH", "text": "Yeah, a passing grade hopefully."},
+	{"speaker": "HEALTH", "text": "*Laughs and puts down his flashcards.*"},
+	{"speaker": "HEALTH", "text": "Good to see you again!"},
+	{"goto": "studying"},
+
+	{"anchor": "scare"},
+	{"speaker": "HEALTH", "text": "AHHHHH"},
+	{"speaker": "HEALTH", "text": "*Drops half his flashcards on the ground.*"},
+	{"speaker": "HEALTH", "text": "BRO. My heart rate just hit a new PR."},
+	{"speaker": "HEALTH", "text": "Oh it's you! Hey :)"},
+	{"goto": "studying"},
+
+	{"anchor": "studying"},
+	{"speaker": "HEALTH", "text": "I've been studying for this anatomy midterm for like four hours."},
+	{"speaker": "HEALTH", "text": "I thought knowing all the muscles I train would make this class easy."},
+	{"speaker": "HEALTH", "text": "Turns out there's a few more than just biceps and triceps."},
+	{"choices":
+		[
+			{"text": "Do you want some help studying?", "goto": "help"},
+			{"text": "Why did you choose Health anyways?", "goto": "why_health"},
+			{"text": "Four hours? That's embarrassing.", "goto": "embarrassing"}
+		]
+	},
+
+	{"anchor": "help"},
+	{"speaker": "HEALTH", "text": "You'd actually help me?"},
+	{"speaker": "HEALTH", "text": "Everyone I know is too busy with their own classes."},
+	{"speaker": "HEALTH", "text": "It'd be nice to have some company for once."},
+	{"goto": "why_health"},
+
+	{"anchor": "embarrassing"},
+	{"speaker": "HEALTH", "text": "Some of us actually care about our grades."},
+	{"speaker": "HEALTH", "text": "Anyways, I should get back to studying."},
+	{"Home Screen": "UW_Map", "transition": "fade"},
+
+	{"anchor": "why_health"},
+	{"speaker": "HEALTH", "text": "Everyone thinks I'm in Health because I like going to the gym."},
+	{"speaker": "HEALTH", "text": "Which is true... but that's not the only reason."},
+	{"speaker": "HEALTH", "text": "I wanna become a physiotherapist one day."},
+	{"choices":
+		[
+			{"text": "Wait that's actually really cool! Why physiotherapy?", "goto": "physio"},
+			{"text": "So basically a professional gym bro?", "goto": "gym_bro"},
+			{"text": "Why not just become a doctor?", "goto": "doctor"}
+		]
+	},
+
+	{"anchor": "physio"},
+	{"speaker": "HEALTH", "text": "I injured my knee playing sports in high school."},
+	{"speaker": "HEALTH", "text": "Couldn't really do anything for a while and it sucked."},
+	{"speaker": "HEALTH", "text": "My physio helped me get back into everything."},
+	{"speaker": "HEALTH", "text": "I guess I wanna do that for other people too."},
+	{"goto": "future"},
+
+	{"anchor": "gym_bro"},
+	{"speaker": "HEALTH", "text": "PROFESSIONAL gym bro. Exactly."},
+	{"speaker": "HEALTH", "text": "*Laughs*"},
+	{"speaker": "HEALTH", "text": "But seriously, I think helping people recover would be really rewarding."},
+	{"goto": "future"},
+
+	{"anchor": "doctor"},
+	{"speaker": "HEALTH", "text": "Everyone asks me that."},
+	{"speaker": "HEALTH", "text": "Being a doctor is cool but it's not what I wanna do."},
+	{"speaker": "HEALTH", "text": "I wanna help people get back to doing the things they love."},
+	{"goto": "future"},
+
+	{"anchor": "future"},
+	{"speaker": "HEALTH", "text": "What about you? Have you figured out what you wanna do yet?"},
+	{"choices":
+		[
+			{"text": "Yeah! I've got my whole future planned out.", "goto": "planned"},
+			{"text": "Not really, I'm still figuring things out.", "goto": "unsure"},
+			{"text": "My only goal right now is to get into university.", "goto": "midterms"}
+		]
+	},
+
+	{"anchor": "planned"},
+	{"speaker": "HEALTH", "text": "That's awesome. I love people who know what they want."},
+	{"speaker": "HEALTH", "text": "I've got a five year plan on my notes app."},
+	{"speaker": "HEALTH", "text": "And a ten year plan..."},
+	{"speaker": "HEALTH", "text": "Okay and maybe a fifteen year plan."},
+	{"goto": "break"},
+
+	{"anchor": "unsure"},
+	{"speaker": "HEALTH", "text": "That's completely fine! You've got plenty of time."},
+	{"speaker": "HEALTH", "text": "I wanted to be a professional basketball player until I realized I stopped growing."},
+	{"speaker": "HEALTH", "text": "Tragic stuff really."},
+	{"goto": "break"},
+
+	{"anchor": "midterms"},
+	{"speaker": "HEALTH", "text": "You'll get in, I believe in you!"},
+	{"speaker": "HEALTH", "text": "You should've seen how stressed I was when I was applying."},
+	{"speaker": "HEALTH", "text": "Trust me, I know how stressful it is."},
+	{"goto": "break"},
+
+	{"anchor": "break"},
+	{"speaker": "HEALTH", "text": "*Checks the time on his phone.*"},
+	{"speaker": "HEALTH", "text": "I should probably go to the gym soon."},
+	{"speaker": "HEALTH", "text": "I haven't missed a scheduled workout since September."},
+	{"choices":
+		[
+			{"text": "You know you're allowed to take a break sometimes, right?", "goto": "take_break"},
+			{"text": "How do you stay so motivated?", "goto": "motivation"},
+			{"text": "Is the gym your entire personality?", "goto": "personality"}
+		]
+	},
+
+	{"anchor": "take_break"},
+	{"speaker": "HEALTH", "text": "Yeah... I know."},
+	{"speaker": "HEALTH", "text": "I think I just feel bad whenever I'm not being productive."},
+	{"speaker": "HEALTH", "text": "Which is kinda ironic considering my entire degree is about health."},
+	{"goto": "reassure"},
+
+	{"anchor": "motivation"},
+	{"speaker": "HEALTH", "text": "Honestly some days I'm not motivated at all."},
+	{"speaker": "HEALTH", "text": "I just like having goals to work towards."},
+	{"speaker": "HEALTH", "text": "But sometimes I forget that I can actually enjoy university too."},
+	{"goto": "reassure"},
+
+	{"anchor": "personality"},
+	{"speaker": "HEALTH", "text": "I mean... I have other hobbies."},
+	{"speaker": "HEALTH", "text": "I just spent like twenty minutes telling you about them."},
+	{"speaker": "HEALTH", "text": "Nevermind. I've gotta go."},
+	{"Home Screen": "UW_Map", "transition": "fade"},
+
+	{"anchor": "reassure"},
+	{"choices":
+		[
+			{"text": "Taking care of yourself includes resting too!", "goto": "rest", "affection":{"HEALTH":1}},
+			{"text": "Maybe we could take a break together sometime :)", "goto": "together", "affection":{"HEALTH":1}},
+			{"text": "Nah, you've gotta keep grinding 24/7.", "goto": "grind", "affection":{"HEALTH":-1}}
+		]
+	},
+
+	{"anchor": "rest"},
+	{"speaker": "HEALTH", "text": "You sound exactly like my anatomy prof LOL."},
+	{"speaker": "HEALTH", "text": "But yeah, you're right."},
+	{"speaker": "HEALTH", "text": "It's nice having someone remind me of that."},
+	{"goto": "date_invite"},
+
+	{"anchor": "together"},
+	{"speaker": "HEALTH", "text": "Wait... together?"},
+	{"speaker": "HEALTH", "text": "*Suddenly becomes very interested in the lid of his water bottle.*"},
+	{"speaker": "HEALTH", "text": "Yeah! I mean... I'd really like that actually."},
+	{"goto": "date_invite"},
+
+	{"anchor": "grind"},
+	{"speaker": "HEALTH", "text": "Yeah, I guess."},
+	{"speaker": "HEALTH", "text": "*Packs up his flashcards and grabs his bag.*"},
+	{"speaker": "HEALTH", "text": "I'll see you around."},
+	{"Home Screen": "UW_Map", "transition": "fade"},
+
+	{"anchor": "date_invite"},
+	{"speaker": "HEALTH", "text": "Hey, are you free sometime later this week?"},
+	{"speaker": "HEALTH", "text": "We could grab something to drink. Somewhere that isn't the gym."},
+	{"speaker": "HEALTH", "text": "And I promise I won't talk about protein the entire time."},
+	{"choices":
+		[
+			{"text": "Is this your way of asking me on a date?", "goto": "date"},
+			{"text": "I'd love to! :)", "goto": "accept"},
+			{"text": "Only if you leave your enormous water bottle at home.", "goto": "no_bottle"}
+		]
+	},
+
+	{"anchor": "date"},
+	{"speaker": "HEALTH", "text": "UH."},
+	{"speaker": "HEALTH", "text": "*His face turns red.*"},
+	{"speaker": "HEALTH", "text": "Yeah... if that's okay with you?"},
+	{"speaker": "HEALTH", "text": "Man, this is more nerve-racking than my midterm."},
+	{"goto": "end"},
+
+	{"anchor": "accept"},
+	{"speaker": "HEALTH", "text": "SWEET. Okay cool. Cool cool cool."},
+	{"speaker": "HEALTH", "text": "*Tries very hard to contain his excitement.*"},
+	{"goto": "end"},
+
+	{"anchor": "no_bottle"},
+	{"speaker": "HEALTH", "text": "You're asking a lot from me here."},
+	{"speaker": "HEALTH", "text": "Fine. But I'm bringing the smaller one."},
+	{"goto": "end"},
+
+	
+	{"anchor": "end"},
+	{"speaker": "HEALTH", "text": "Anyways, thanks for hanging out with me."},
+	{"speaker": "HEALTH", "text": "I'm really glad we met, Y/N."},
+	{"choices":
+		[
+			{"text": "Home Screen", "goto": "Map"},
+			{"text": "Continue", "goto": "Continue"}
+		]
+	},
+
+	{"anchor": "Map"},
+	{"Home Screen": "UW_Map", "transition": "fade"},
+
+	{"anchor": "Continue"},
+	{"next_scene": "visit_3", "transition": "fade", "building": "SLC"}
+]

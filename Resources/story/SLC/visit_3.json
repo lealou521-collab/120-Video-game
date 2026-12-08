@@ -1,0 +1,200 @@
+
+[
+	{"location": "Tim Hortons"},
+	{"speaker": "HEALTH", "text": "*You arrive at Tim Hortons and spot him sitting at a table with two drinks.*"},
+	{"speaker": "HEALTH", "text": "Y/N! Over here!"},
+	{"speaker": "HEALTH", "text": "*He stands up and immediately knocks his water bottle over.*"},
+	{"speaker": "HEALTH", "text": "Before you say anything, this IS the smaller one."},
+	{"choices":
+		[
+			{"text": "You actually brought a smaller water bottle LOL", "goto": "bottle"},
+			{"text": "Wow, you got me a drink?", "goto": "drink"},
+			{"text": "Did you seriously bring a water bottle to Tim Hortons?", "goto": "hydration"}
+		]
+	},
+
+	{"anchor": "bottle"},
+	{"speaker": "HEALTH", "text": "Of course! I made a promise didn't I?"},
+	{"speaker": "HEALTH", "text": "Although I've already had to refill it twice today."},
+	{"goto": "order"},
+
+	{"anchor": "drink"},
+	{"speaker": "HEALTH", "text": "Yeah! I wasn't sure what you'd like so I got you a hot chocolate."},
+	{"speaker": "HEALTH", "text": "Hopefully that's okay?"},
+	{"goto": "order"},
+
+	{"anchor": "hydration"},
+	{"speaker": "HEALTH", "text": "You never know when dehydration might strike."},
+	{"speaker": "HEALTH", "text": "Always gotta be prepared."},
+	{"goto": "order"},
+
+	{"anchor": "order"},
+	{"speaker": "HEALTH", "text": "*You notice him pouring something from a small container into his coffee.*"},
+	{"choices":
+		[
+			{"text": "PLEASE tell me that's not protein powder.", "goto": "powder"},
+			{"text": "What are you putting in your coffee?", "goto": "coffee"},
+			{"text": "*Stare at him in silence*", "goto": "stare"}
+		]
+	},
+
+	{"anchor": "powder"},
+	{"speaker": "HEALTH", "text": "..."},
+	{"speaker": "HEALTH", "text": "Okay but hear me out. Vanilla protein powder is basically coffee creamer."},
+	{"speaker": "HEALTH", "text": "AND it has 25 grams of protein."},
+	{"goto": "midterm"},
+
+	{"anchor": "coffee"},
+	{"speaker": "HEALTH", "text": "Protein powder! You should try it sometime."},
+	{"speaker": "HEALTH", "text": "*He takes a sip and immediately makes a face.*"},
+	{"speaker": "HEALTH", "text": "Actually maybe don't."},
+	{"goto": "midterm"},
+
+	{"anchor": "stare"},
+	{"speaker": "HEALTH", "text": "What?"},
+	{"speaker": "HEALTH", "text": "*He slowly puts the protein powder back into his bag.*"},
+	{"speaker": "HEALTH", "text": "Okay fine."},
+	{"goto": "midterm"},
+
+	{"anchor": "midterm"},
+	{"speaker": "HEALTH", "text": "OH! I almost forgot to tell you!"},
+	{"speaker": "HEALTH", "text": "I got my anatomy midterm back yesterday."},
+	{"speaker": "HEALTH", "text": "I actually did pretty well! All those flashcards finally paid off."},
+	{"choices":
+		[
+			{"text": "OMG congratulations! I'm proud of you!", "goto": "proud"},
+			{"text": "Guess all that muscle memory came in handy.", "goto": "muscle_memory"},
+			{"text": "It's just a midterm, it's not that serious.", "goto": "just_midterm"}
+		]
+	},
+
+	{"anchor": "proud"},
+	{"speaker": "HEALTH", "text": "*His face lights up.*"},
+	{"speaker": "HEALTH", "text": "Thanks! That actually means a lot coming from you."},
+	{"goto": "university"},
+
+	{"anchor": "muscle_memory"},
+	{"speaker": "HEALTH", "text": "..."},
+	{"speaker": "HEALTH", "text": "THAT WAS TERRIBLE."},
+	{"speaker": "HEALTH", "text": "*He starts laughing.*"},
+	{"speaker": "HEALTH", "text": "I'm stealing that joke."},
+	{"goto": "university"},
+
+	{"anchor": "just_midterm"},
+	{"speaker": "HEALTH", "text": "Well... it was pretty important to me."},
+	{"speaker": "HEALTH", "text": "*He awkwardly takes another sip of his coffee.*"},
+	{"goto": "university"},
+
+	{"anchor": "university"},
+	{"speaker": "HEALTH", "text": "So, have you given any more thought to coming to Waterloo?"},
+	{"speaker": "HEALTH", "text": "I know you've been exploring all the different faculties."},
+	{"choices":
+		[
+			{"text": "Health is definitely growing on me.", "goto": "health"},
+			{"text": "I still haven't decided what I want to study.", "goto": "undecided"},
+			{"text": "I think I've found another reason to come to Waterloo.", "goto": "another_reason"}
+		]
+	},
+
+	{"anchor": "health"},
+	{"speaker": "HEALTH", "text": "YESSSS."},
+	{"speaker": "HEALTH", "text": "*He raises his fist in celebration.*"},
+	{"speaker": "HEALTH", "text": "Sorry. Got a little excited there."},
+	{"speaker": "HEALTH", "text": "It'd be really nice having you around campus."},
+	{"goto": "goals"},
+
+	{"anchor": "undecided"},
+	{"speaker": "HEALTH", "text": "That's okay! It's a pretty big decision."},
+	{"speaker": "HEALTH", "text": "Just make sure you're choosing something because YOU want to do it."},
+	{"speaker": "HEALTH", "text": "Not because someone else wants you to."},
+	{"goto": "goals"},
+
+	{"anchor": "another_reason"},
+	{"speaker": "HEALTH", "text": "Oh yeah? What's that?"},
+	{"speaker": "HEALTH", "text": "*You stare directly at him.*"},
+	{"speaker": "HEALTH", "text": "OH."},
+	{"speaker": "HEALTH", "text": "*His face immediately turns red.*"},
+	{"goto": "goals"},
+
+	{"anchor": "goals"},
+	{"speaker": "HEALTH", "text": "Y'know, I usually have everything planned out."},
+	{"speaker": "HEALTH", "text": "My workouts, my meals, my grades, becoming a physiotherapist..."},
+	{"speaker": "HEALTH", "text": "I've even got a spreadsheet for how much money I wanna save before I graduate."},
+	{"speaker": "HEALTH", "text": "But recently I've been looking forward to something that isn't on any of my spreadsheets."},
+	{"choices":
+		[
+			{"text": "Your next protein powder shipment?", "goto": "shipment"},
+			{"text": "What is it?", "goto": "what"},
+			{"text": "Is it me? :)", "goto": "me"}
+		]
+	},
+
+	{"anchor": "shipment"},
+	{"speaker": "HEALTH", "text": "Well that's coming on Thursday actually."},
+	{"speaker": "HEALTH", "text": "WAIT. That's not what I meant."},
+	{"goto": "confession"},
+
+	{"anchor": "what"},
+	{"speaker": "HEALTH", "text": "*He fiddles with the sleeve of his coffee cup.*"},
+	{"speaker": "HEALTH", "text": "It's kinda embarrassing actually."},
+	{"goto": "confession"},
+
+	{"anchor": "me"},
+	{"speaker": "HEALTH", "text": "BRO HOW DID YOU KNOW."},
+	{"speaker": "HEALTH", "text": "*He covers his face with his hands.*"},
+	{"speaker": "HEALTH", "text": "I'm really bad at this aren't I?"},
+	{"goto": "confession"},
+
+	{"anchor": "confession"},
+	{"speaker": "HEALTH", "text": "Okay, I'm just gonna say it."},
+	{"speaker": "HEALTH", "text": "I really like spending time with you."},
+	{"speaker": "HEALTH", "text": "You make me feel like I don't have to be doing something productive every second of the day."},
+	{"speaker": "HEALTH", "text": "And honestly, I'd really like to see where this goes."},
+	{"speaker": "HEALTH", "text": "*He nervously looks up at you.*"},
+	{"choices":
+		[
+			{"text": "I really like you too.", "goto": "accept", "affection":{"HEALTH":1}},
+			{"text": "Can you fit another date into that spreadsheet of yours?", "goto": "spreadsheet", "affection":{"HEALTH":1}},
+			{"text": "I think we're better off as friends.", "goto": "reject", "affection":{"HEALTH":-1}}
+		]
+	},
+
+	{"anchor": "accept"},
+	{"speaker": "HEALTH", "text": "Wait, ACTUALLY?"},
+	{"speaker": "HEALTH", "text": "*He smiles uncontrollably.*"},
+	{"speaker": "HEALTH", "text": "That's actually made my entire week."},
+	{"goto": "successful_date"},
+
+	{"anchor": "spreadsheet"},
+	{"speaker": "HEALTH", "text": "*He immediately pulls out his phone.*"},
+	{"speaker": "HEALTH", "text": "I'm clearing my schedule right now."},
+	{"speaker": "HEALTH", "text": "*You both start laughing.*"},
+	{"goto": "successful_date"},
+
+	{"anchor": "reject"},
+	{"speaker": "HEALTH", "text": "Oh... yeah, of course."},
+	{"speaker": "HEALTH", "text": "I appreciate you being honest with me."},
+	{"speaker": "HEALTH", "text": "*He gives you a small smile and starts packing up his things.*"},
+	{"speaker": "HEALTH", "text": "Good luck with your university applications, Y/N."},
+	{"goto": "end"},
+
+	{"anchor": "successful_date"},
+	{"speaker": "HEALTH", "text": "*He reaches across the table and takes your hand.*"},
+	{"speaker": "HEALTH", "text": "Maybe next year I can show you around campus properly."},
+	{"speaker": "HEALTH", "text": "We could grab coffee between classes, study together, go to the gym..."},
+	{"speaker": "HEALTH", "text": "Okay sorry, I'm getting ahead of myself."},
+	{"speaker": "HEALTH", "text": "*You spend the rest of the afternoon talking until you realise it's getting dark outside.*"},
+	{"speaker": "HEALTH", "text": "*Before leaving, he gives you a hug and a quick kiss on the cheek.*"},
+	{"speaker": "HEALTH", "text": "See you around, future Waterloo student :)"},
+	{"Letter Screen":"health", "transition":"fade"},
+
+	{"anchor": "end"},
+	{"choices":
+		[
+			{"text": "Home Screen", "goto": "Map"}
+		]
+	},
+
+	{"anchor": "Map"},
+	{"Home Screen": "UW_Map", "transition":"fade"}
+]
