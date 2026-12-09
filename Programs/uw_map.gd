@@ -1,3 +1,4 @@
+#Documentation
 #Asher du Plooy (ADP)
 extends Node2D
 
@@ -24,7 +25,8 @@ func _ready():
 	MC_button.pressed.connect(_on_MC_pressed)
 	SLC_button.pressed.connect(_on_SLC_pressed)
 	HH_button.pressed.connect(_on_HH_pressed)
-	 
+	
+	#Disables the respective button if their location visits are over or equal to 3 
 	DC_button.disabled = LocationManager.get_visit_count("DC") >= 3
 	EV3_button.disabled = LocationManager.get_visit_count("EV3") >= 3
 	E7_button.disabled = LocationManager.get_visit_count("E7") >= 3

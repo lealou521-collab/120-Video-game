@@ -1,3 +1,4 @@
+#Documentation
 #Asher du Plooy (ADP)
 class_name Character
 extends Node
@@ -51,6 +52,7 @@ static func get_enum_from_string(string_value: String) -> int:
 	Returns the Name of the character if it exists in the Name list. 
 	Otherwise it returns an error and -1
 	"""
+	#Retrieve the respective name from the JSON file speaker object
 	var upper_string = string_value.to_upper()
 	if Name.has(upper_string):
 		return Name[upper_string]

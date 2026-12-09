@@ -1,3 +1,4 @@
+#Documentation
 #Asher du Plooy (ADP)
 extends Node2D
 @onready var sprite = %Sprite2D

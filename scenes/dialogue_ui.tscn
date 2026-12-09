@@ -21,6 +21,30 @@ grow_vertical = 2
 theme = ExtResource("1_3gjcu")
 script = ExtResource("2_ethgc")
 
+[node name="Hearts" parent="." unique_id=828415497 instance=ExtResource("6_01l7h")]
+unique_name_in_owner = true
+position = Vector2(990, 461.99997)
+scale = Vector2(0.19, 0.19)
+script = ExtResource("7_coevy")
+
+[node name="PanelContainer" type="PanelContainer" parent="Hearts" unique_id=1542763395]
+custom_minimum_size = Vector2(1000, 300)
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -63.15918
+offset_top = -5.2631836
+offset_right = 936.8408
+offset_bottom = 294.73685
+grow_horizontal = 0
+grow_vertical = 0
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme = ExtResource("3_01l7h")
+metadata/_edit_use_anchors_ = true
+
 [node name="Dialogue box" type="PanelContainer" parent="." unique_id=213422748]
 custom_minimum_size = Vector2(0, 130)
 layout_mode = 1
@@ -111,20 +135,6 @@ wait_time = 0.09
 
 [node name="TextBlipSound" type="AudioStreamPlayer" parent="." unique_id=879153846]
 unique_name_in_owner = true
-
-[node name="Hearts" parent="." unique_id=828415497 instance=ExtResource("6_01l7h")]
-unique_name_in_owner = true
-position = Vector2(990, 461.99997)
-scale = Vector2(0.19, 0.19)
-script = ExtResource("7_coevy")
-
-[node name="PanelContainer" type="PanelContainer" parent="Hearts" unique_id=1542763395]
-custom_minimum_size = Vector2(1000, 300)
-offset_left = -73.68457
-offset_top = -5.2631836
-offset_right = 926.3155
-offset_bottom = 294.73685
-theme = ExtResource("3_01l7h")
 
 [node name="CenterContainer2" type="CenterContainer" parent="." unique_id=166693962]
 layout_mode = 1

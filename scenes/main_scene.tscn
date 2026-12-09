@@ -18,14 +18,14 @@ unique_name_in_owner = true
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
-offset_left = -28.0
-offset_top = -183.0
-offset_right = 2820.0
-offset_bottom = 2169.0
+offset_top = -133.0
+offset_right = 2848.0
+offset_bottom = 2219.0
 grow_horizontal = 2
 grow_vertical = 2
 scale = Vector2(0.305, 0.305)
 texture = ExtResource("2_x6ack")
+stretch_mode = 6
 
 [node name="CanvasLayer2" type="CanvasLayer" parent="." unique_id=452922159]
 unique_name_in_owner = true
@@ -43,7 +43,7 @@ grow_vertical = 0
 
 [node name="Character" parent="CanvasLayer2/Control" unique_id=212107181 instance=ExtResource("3_6ev3c")]
 unique_name_in_owner = true
-position = Vector2(-190, 0)
+position = Vector2(-190, 7.775)
 scale = Vector2(0.35, 0.35)
 
 [node name="Dialogue UI" parent="CanvasLayer2" unique_id=1311287659 instance=ExtResource("4_maf8m")]

@@ -1,3 +1,4 @@
+#Documentation
 #Asher du Plooy (ADP)
 extends Node
 #Emitted after a succesful save, with slot number
@@ -95,16 +96,16 @@ func _save_json(slot: int) -> bool:
 	
 	Returns true if the JSON file was successfully written, false if the file could not be opened.
 	"""
-	# Get all game states as a dictionary
+	#Get all game states as a dictionary
 	var data: Dictionary = GameState.to_dict()
-	# Save individual affection levels
+	#Save individual affection levels
 	data["affection_levels"] = AffectionManager.to_dict()
-	# Save location visits
+	#Save location visits
 	data["location_data"] = LocationManager.to_dict()
-	# Convert the dictionary to a JSON string
-	# The second argument adds indentation for readability (2 spaces).
+	#Convert the dictionary to a JSON string
+	#The second argument adds indentation for readability (2 spaces).
 	var json_string: String = JSON.stringify(data, "	")
-	# Open the file for writing. FileAccess.open() returns null on failure
+	#Open the file for writing. FileAccess.open() returns null on failure
 	var file := FileAccess.open(_get_path(slot, "json"), FileAccess.WRITE)
 	if file == null:
 		push_error("SaveManager: Failed to open JSON file for writing: "+ error_string(FileAccess.get_open_error()))
@@ -125,36 +126,36 @@ func _load_json(slot: int) -> bool:
 	"""
 	var path := _get_path(slot, "json")
 
-	# Always check if the file exists before trying to open it.
+	#Always check if the file exists before trying to open it.
 	if not FileAccess.file_exists(path):
 		push_warning("SaveManager: No JSON save file found at " + path)
 		return false
 
-	# Open the file for reading.
+	#Open the file for reading.
 	var file := FileAccess.open(path, FileAccess.READ)
 	if file == null:
 		push_error("SaveManager: Failed to open JSON file for reading: " + error_string(FileAccess.get_open_error()))
 		return false
 
-	# Read the entire file as a string and parse it as JSON.
+	#Read the entire file as a string and parse it as JSON.
 	var json_string: String = file.get_as_text()
 	var data = JSON.parse_string(json_string)
 
-	# JSON.parse_string() returns null if parsing fails.
+	#JSON.parse_string() returns null if parsing fails.
 	if data == null or not data is Dictionary:
 		push_error("SaveManager: Failed to parse JSON save file")
 		return false
 
-	# JSON doesn't distinguish int from float — dialogue_index comes back as float.
-	# We need to explicitly cast it back to int.
+	#JSON doesn't distinguish int from float — dialogue_index comes back as float.
+	#We need to explicitly cast it back to int.
 	if data.has("dialogue_index"):
 		data["dialogue_index"] = int(data["dialogue_index"])
 
-	# If the save is from an older version, upgrade it before applying.
+	#If the save is from an older version, upgrade it before applying.
 	if data.get("save_version", 1) < CURRENT_SAVE_VERSION:
 		data = _migrate_save_data(data)
 
-	# Apply the loaded data to GameState.
+	#Apply the loaded data to GameState.
 	GameState.from_dict(data)
 	AffectionManager.from_dict(data.get("affection_levels", {}))
 	LocationManager.from_dict(data.get("location_data", {}))

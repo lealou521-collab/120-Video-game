@@ -189,12 +189,5 @@
 	{"Letter Screen":"health", "transition":"fade"},
 
 	{"anchor": "end"},
-	{"choices":
-		[
-			{"text": "Home Screen", "goto": "Map"}
-		]
-	},
-
-	{"anchor": "Map"},
 	{"Home Screen": "UW_Map", "transition":"fade"}
 ]

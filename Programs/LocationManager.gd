@@ -135,7 +135,7 @@ func increase_visit_from_continue(location: String):
 	current_visit  += 1
 	return current_visit
 
-# Convert location data into a dictionary for saving
+#Convert location data into a dictionary for saving
 func to_dict() -> Dictionary:
 	"""
 	Returns the current visits, location and scene
@@ -147,7 +147,7 @@ func to_dict() -> Dictionary:
 		"current_scene": current_scene
 	}
 
-# Restore location data from a save file
+#Restore location data from a save file
 func from_dict(data: Dictionary) -> void:
 	"""
 	Calls the below variables from the data in SaveManager when a save is loaded
@@ -156,7 +156,7 @@ func from_dict(data: Dictionary) -> void:
 	current_location = data.get("current_location", "")
 	current_scene = data.get("current_scene", "")
 
-# Reset location progress for a new game
+#Reset location progress for a new game
 func reset() -> void:
 	"""
 	Resets the value of every locations' visits to 0

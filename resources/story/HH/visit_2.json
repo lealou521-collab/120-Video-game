@@ -31,7 +31,7 @@
 		},
 	{"anchor": "love_ludwig"},
 	{"speaker": "ARTS", "text": "You have great taste."},
-	{"speaker": "ARTS", "text": "I know this great jazz club, we should go together!"},
+	{"speaker": "ARTS", "text": "You know I work part time at an animal shelther you should come by sometime"},
 	{"choices":
 		[
 			{"text": "Home Screen","goto":"Map"},
@@ -63,25 +63,18 @@
 	{"speaker": "ARTS", "text": "*whistles*"},
 	{"choices":
 		[
-			{"text": "Love it!","goto":"love_ludwig"},
+			{"text": "Love it!","goto":"love_ludwig", "affection":{"ARTS":1}},
 			{"text": "Stop. My ears hurt :(", "goto":"insult_talent", "affection":{"ARTS":-1}},
-			{"text": "Oh I'm deaf I can't hear you I forgot", "goto":"ludwig_like", "affection":{"ARTS":1}}
 		]
 		},
 	{"anchor": "insult_talent"},
 	{"speaker": "ARTS", "text": "You can't handle supreme unrestrained talent like mine."},
 	{"Home Screen": "UW_Map", "transition":"fade"},
 	
-	{"anchor": "ludwig_like"},
-	{"speaker": "ARTS", "text": "Wow! just like my favorite Ludwig van Beethoven."},
-	{"speaker": "ARTS", "text": "Maybe prolonged exposure to amazing music will repair your hearing."},
-	{"speaker": "ARTS", "text": "You should come to the jazz club with me."},
-	
 	{"anchor": "singer_woman"},
 	{"speaker": "ARTS", "text": "Ah...those songs have no rhythm."},
 	{"choices":
 		[
-			{"text": "I love her though :(","goto":"love_singer"},
 			{"text": "The chorus has rhythm just do that.", "goto":"rhythm"},
 			{"text": "Ah okay sorry. I'm a beginner whistler", "goto":"level_one"}
 		]
@@ -103,15 +96,12 @@
 	
 	{"anchor": "recovery"},
 	{"speaker": "ARTS", "text": "Yeah...heh."},
-	{"speaker": "ARTS", "text": "He's not as good as the niche artist I found at the local jazz club. Let me take you to one of his shows."},
+	{"speaker": "ARTS", "text": "He's not as good as the niche artist I found at the local thrift club. Let me take you to one of his shows."},
 	{"CHOICE":"HOME"},
 	
 	{"anchor": "level_one"},
 	{"speaker": "ARTS", "text": "That's okay I'll whistle you some Bach instead."},
 	{"speaker": "ARTS", "text": "A much more advanced performance.", "goto":"bach"},
-	
-	{"anchor": "love_singer"},
-	{"speaker": "ARTS", "text": "FIX DIALOGUE"},
 	
 	{"anchor":"third_choice"},
 	{"speaker": "ARTS", "text": "Heh that's cute."},
@@ -138,7 +128,8 @@
 	{"anchor":"soul"},
 	{"speaker": "ARTS", "text": "Wow! T-that's really beautiful."},
 	{"speaker": "ARTS", "text": "*wipes tear from his eye because he's a sensitive boy and men can cry too.*"},
-	{"speaker": "ARTS", "text": "Speaking of soul...heh. You should come with me to the jazz club downtown."},
+	{"speaker": "ARTS", "text": "Speaking of soul...heh. You should come with me to the thrift downtown."},
+	{"speaker": "ARTS", "text": "Every piece of cloth tells a story..."},
 	
 	{"anchor":"thrift"},
 	{"speaker": "ARTS", "text": "Thanks, I frequent my local family owned small business third space, Goodwill for all my accessories."},
@@ -207,6 +198,7 @@
 	{"anchor":"useless"},
 	{"speaker": "ARTS", "text": "How dare you!"},
 	{"speaker": "ARTS", "text": "My voice has touched the hearts of millions."},
+	{"Home Screen": "UW_Map", "transition":"fade"},
 	
 	{"anchor":"non_violent"},
 	{"speaker": "ARTS", "text": "Finally someone agrees."},
@@ -218,7 +210,7 @@
 		]
 		},
 	{"anchor":"human_animal"},
-	{"speaker": "ARTS", "text": "Oh! I wasn't talking about people I was the local wildlife."},
+	{"speaker": "ARTS", "text": "Oh! I wasn't talking about people I was talking about the local wildlife."},
 	{"speaker": "ARTS", "text": "I volunteer at the family owned local animal shelter."},
 	{"speaker": "ARTS", "text": "We should go there sometime."},
 	{"choices":
@@ -255,7 +247,8 @@
 	
 	{"anchor":"buzzfeed"},
 	{"speaker": "ARTS", "text": "Really? What a coincidence I love to eat"},
-	{"speaker": "ARTS", "text": "I know a jazz club that has amazzzzing food. Let me take you out sometime."},
+	{"speaker": "ARTS", "text": "You know I work at a local family-owned animal shelter."},
+	{"speaker": "ARTS", "text": "They don't have an anteater but maybe we can find your second spirit animal :)"},
 	{"choices":
 		[
 			{"text": "Home Screen","goto":"Map"},

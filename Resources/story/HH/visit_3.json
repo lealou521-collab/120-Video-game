@@ -1,5 +1,315 @@
 [
 	{"location": "Arts Hall Front"},
-	{"speaker": "ARTS" , "text": "letter"},
-	{"Letter Screen":"arts", "transition":"fade"}
+	{"speaker": "ARTS" , "text": "*Continue where you left off*"},
+	{"choices":
+		[
+			{"text": "Animal Shelter", "goto":"animal_shelter"},
+			{"text": "Thrifting", "goto":"thrifting"}
+		]
+		},
+	
+	{"anchor":"animal_shelter"},
+	{"location": "shelter"},
+	{"speaker": "ARTS" , "text": "You came! My shift's almost over, come let me show you the doggos."},
+	{"speaker": "ARTS" , "text": "*He walks you to the back of the shelter"},
+	{"location": "dog park"},
+	{"speaker": "ARTS" , "text": "there's an outside play area*"},
+	{"speaker": "ARTS" , "text": "Voila, my children :p"},
+	{"choices":
+		[
+			{"text": "Aw they're so cute!","goto":"cute_dog"},
+			{"text": "Do you have a favourite?", "goto":"fav_dog"},
+			{"text": "Eek! I'm scared of dogs", "goto":"scared"}
+		]
+		},
+	{"anchor":"scared"},
+	{"speaker": "ARTS" , "text": "*A dachshund walks over pulling on ARTS' pant leg*"},
+	{"speaker": "ARTS" , "text": "Don't worry I'll protect you."},
+	{"speaker": "ARTS" , "text": "Not like you need it you're so strong and independent ;)"} ,
+	{"goto":"baby"},
+	
+	{"anchor":"cute_dog"},
+	{"speaker": "ARTS" , "text": "Not as cute as you *bops you on the nose*"},
+	{"speaker": "ARTS" , "text": "Heh yeah they're great."},
+	{"goto":"pant"},
+	
+	{"anchor":"pant"},
+	{"speaker": "ARTS" , "text": "*A dachshund walks over pulling on ARTS' pant leg*"},
+	{"speaker": "ARTS" , "text": "Aw hey buddy *starts petting the dog*"},
+	{"goto":"baby"},
+	
+	{"anchor":"fav_dog"},
+	{"speaker": "ARTS" , "text": "*A dachshund walks over pulling on ARTS' pant leg*"},
+	{"speaker": "ARTS" , "text": "Well it'd have to be this little guy."},
+	{"goto":"baby"},
+	
+	{"anchor":"baby"},
+	{"speaker": "ARTS" , "text": "*In an aggravating baby voice*"},
+	{"speaker": "ARTS" , "text": "Are you jealous you don't get all my attention~"},
+	{"choices":
+		[
+			{"text": "He's probably just excited to see you :)","goto":"excited"},
+			{"text": "Haha...it's just a dog", "goto":"dogless"},
+			{"text": "Aw do you wanna play fetch boy?", "goto":"fetch"}
+		]
+		},
+	{"anchor":"dogless"},
+	{"speaker": "ARTS" , "text": "He's more than just a dog."},
+	{"speaker": "ARTS" , "text": "He has feelings and emotions just like we do."},
+	{"speaker": "ARTS" , "text": "I became vegetarian for him."},
+	{"choices":
+		[
+			{"text": "I didn't mean it like that I'm sorry.","goto":"game"},
+			{"text": "Vegetarian for a dog? Were you eating dog before?", "goto":"eat_dog", "affection":{"ARTS":-1}},
+		]
+		},
+	{"anchor":"eat_dog"},
+	{"speaker": "ARTS" , "text": "I was eating meat."},
+	{"speaker": "ARTS" , "text": "And I'd rather be letting free roaming dogs eat the meat that would've gone to waste in my body."},
+	{"speaker": "ARTS" , "text": "But clearly you wouldn't understand what it means to be an empath."},
+	{"Home Screen": "UW_Map", "transition":"fade"},
+	
+	{"anchor":"excited"},
+	{"speaker": "ARTS" , "text": "Who wouldn't be."},
+	{"goto":"game"},
+	
+	{"anchor":"game"},
+	{"speaker": "ARTS" , "text": "What game should we play with him?"},
+	{"choices":
+		[
+			{"text": "Fetch","goto":"fetch"},
+			{"text": "Tug of war", "goto":"tug_of_war"},
+			{"text": "Let's make him do tricks! :D", "goto":"tricks", "affection":{"ARTS":-1}}
+		]
+		},
+	{"anchor":"tricks"},
+	{"speaker": "ARTS" , "text": "He's a living breathing being."},
+	{"speaker": "ARTS" , "text": "We shouldn't make him perform for our sick twisted entertainment >:("},
+	{"Home Screen": "UW_Map", "transition":"fade"},
+	
+	{"anchor":"tug_of_war"},
+	{"speaker": "ARTS" , "text": "*He takes out a destroyed rope and the dog grabs it eagerly*"},
+	{"choices":
+		[
+			{"text": "Pull hard","goto":"hard", "affection":{"ARTS":-1}},
+			{"text": "Pull just right", "goto":"right"},
+			{"text": "Pull lightly", "goto":"chance"}
+		]
+		},
+	{"anchor":"hard"},
+	{"speaker": "ARTS" , "text": "WHOA."},
+	{"speaker": "ARTS" , "text": "Stop."},
+	{"speaker": "ARTS" , "text": "You're going to hurt him you beast."},
+	{"speaker": "ARTS" , "text": "*Takes the rope away from you.*"},
+	{"speaker": "ARTS" , "text": "I think you should leave."},
+	{"Home Screen": "UW_Map", "transition":"fade"},
+	
+	{"anchor":"right"},
+	{"speaker": "ARTS" , "text": "*You and the dog fight before you give in and let him win*"}, 
+	{"goto":"chance"},
+	
+	{"anchor":"fetch"},
+	{"speaker": "ARTS" , "text": "Good idea *He hands you a tennis ball*"},
+	{"choices":
+		[
+			{"text": "Throw far","goto":"far"},
+			{"text": "Throw close by", "goto":"close"}
+		]
+		},
+	{"anchor":"close"},
+	{"speaker": "ARTS" , "text": "*The dachshund catches it before it can even hit the ground*"},
+	{"goto":"chance"},
+	
+	{"anchor":"chance"},
+	{"speaker": "ARTS" , "text": "Aw you're giving him a chance, that's so...empatheic."},
+	{"goto":"second_ball"},
+	
+	
+	{"anchor":"far"},
+	{"speaker": "ARTS" , "text": "*The ball goes over the shelter's fence and hits a parked car*"},
+	{"speaker": "ARTS" , "text": "Oh god, quick! Let's go back inside!"},
+	{"location": "shelter"},
+	{"choices":
+		[
+			{"text": "Oh my god I'm so sorry","goto":"comfort"},
+			{"text": "People always park in the way >:(","goto":"comfort"},
+			{"text": "This is what car centric infrastructure does to the little man.", "goto":"little_man"}
+		]
+		},
+	{"anchor":"little_man"},
+	{"speaker": "ARTS" , "text": "I KNOW RIGHT. God I hate cars."},
+	{"goto":"questrade"},
+	
+	{"anchor":"comfort"},
+	{"speaker": "ARTS" , "text": "Aw it's okay"},
+	{"goto":"questrade"},
+	
+	{"anchor":"questrade"},
+	{"speaker": "ARTS" , "text": "All the people that park there work for QuestTrade."},
+	{"speaker": "ARTS" , "text": "They can afford a broken windshield...or two"},
+	{"goto":"second_ball"},
+	
+	{"anchor":"second_ball"},
+	{"speaker": "ARTS" , "text": "*Hands you another ball* You're smarter than I give you credit for"},
+	{"choices":
+		[
+			{"text": "Thanks :)","goto":"kiss"},
+			{"text": "Uh okay? Did you think I was dumb or something?","goto":"not_dumb"}
+		]
+		},
+	{"anchor":"kiss"},
+	{"speaker": "ARTS" , "text": "*Leans in and puckers his lips*"},
+	{"choices":
+		[
+			{"text": "Dodge his kiss and kiss him on the cheek instead","goto":"cheek", "affection":{"ARTS":1}},
+			{"text": "Walk away","goto":"away", "affection":{"ARTS":-1}}
+		]
+		},
+	{"anchor":"cheek"},
+	{"speaker": "ARTS" , "text": "Chivalrous. I like it."},
+	{"Letter Screen": "arts", "transition":"fade"},
+	
+	{"anchor":"away"},
+	{"speaker": "ARTS" , "text": "Oh sorry totally misread the room"},
+	{"Home Screen": "UW_Map", "transition":"fade"},
+	
+	{"anchor":"not_dumb"},
+	{"speaker": "ARTS" , "text": "I never said that haha"}, 
+	{"goto":"kiss"},
+	
+	
+	{"anchor":"thrifting"},
+	{"location": "goodwill"},
+	{"speaker": "ARTS" , "text": "Welcome to my safe space :)"},
+	{"choices":
+		[
+			{"text": "Value Village is way better.","goto":"VV", "affection":{"ARTS":-1}},
+			{"text": "Let's start in the home goods section first :P","goto":"home"},
+			{"text": "Where's the heat at?","goto":"heat"}
+		]
+		},
+	{"anchor":"VV"},
+	{"speaker": "ARTS" , "text": "And they don't return back to the community."},
+	{"speaker": "ARTS" , "text": "Go shop at the capitalistic for profit ludicrous prices of Value Village."},
+	{"Home Screen": "UW_Map", "transition":"fade"},
+	
+	{"anchor":"home"},
+	{"location": "homegoods"},
+	{"speaker": "ARTS" , "text": "*ARTS picks up a AI generated Halloween decoration*"},
+	{"speaker": "ARTS" , "text": "Ew. This trash should be burned."},
+	{"choices":
+		[
+			{"text": "I agree it's so ugly.","goto":"ugly"},
+			{"text": "It's kinda cute.","goto":"cute", "affection":{"ARTS":-1}},
+			{"text": "What if its from a small business?","goto":"small"}
+		]
+		},
+	{"anchor":"cute"},
+	{"speaker": "ARTS" , "text": "Oh...you're different than I thought."},
+	{"Home Screen": "UW_Map", "transition":"fade"},
+	
+	{"anchor":"small"},
+	{"speaker": "ARTS" , "text": "That's even worse imagine your community being more robot than human!"},
+	{"goto":"ugly"},
+	
+	{"anchor":"ugly"},
+	{"speaker": "ARTS" , "text": "It's more than ugly."},
+	{"speaker": "ARTS" , "text": "It's a stain on humankind as a whole."},
+	{"speaker": "ARTS" , "text": "Uh whatever let's keep looking."},
+	{"choices":
+		[
+			{"text": "*Show him a cool vase*","goto":"vase"},
+			{"text": "*Show him a gag gift*","goto":"gag"}
+		]
+		},
+	{"anchor":"vase"},
+	{"speaker": "ARTS" , "text": "Whoa! This is so nice."},
+	{"speaker": "ARTS" , "text": "Such intricate glasswork, if you get it I promise to get you flowers ;)"},
+	{"goto":"like"},
+	
+	{"anchor":"gag"},
+	{"speaker": "ARTS" , "text": "*Reading the gag trophy* Number one dad, you did nothing."},
+	{"speaker": "ARTS" , "text": "Ugh! Men are so lazy and this is just rewarding them for it!"},
+	{"choices":
+		[
+			{"text": "It's a joke relax","goto":"joke", "affection":{"ARTS":-1}},
+			{"text": "Yeah! This reinforces so many bad gender roles!","goto":"fight"}
+		]
+		},
+	{"anchor":"joke"},
+	{"speaker": "ARTS" , "text": "Ah, you're one of those that can't think critically."},
+	{"Home Screen": "UW_Map", "transition":"fade"},
+	
+	{"anchor":"fight"},
+	{"speaker": "ARTS" , "text": "So annoying. Let's fight back together, come on follow me..."},
+	{"goto":"heat"},
+	
+	{"anchor":"heat"},
+	{"location": "womenwills"},
+	{"speaker": "ARTS" , "text": "*Brings you to women's section*"},
+	{"choices":
+		[
+			{"text": "Aren't you a man?","goto":"closed_mind", "affection":{"ARTS":-1}},
+			{"text": "This sweater is exactly your style!","goto":"sweater"},
+			{"text": "God soccer mom uniforms everywhere","goto":"faith"}
+		]
+		},
+	{"anchor":"closed_mind"},
+	{"speaker": "ARTS" , "text": "God forbid I want something more than a sweat stained nike tech."},
+	{"Home Screen": "UW_Map", "transition":"fade"},
+	
+	{"anchor":"sweater"},
+	{"speaker": "ARTS" , "text": "Hehe you know me so well :)"},
+	{"goto":"try"},
+	
+	{"anchor":"faith"},
+	{"speaker": "ARTS" , "text": "Have some faith"},
+	{"speaker": "ARTS" , "text": "See look at this *holds up a sweater that looks exactly the same as the one he's wearing*"},
+	{"goto":"try"},
+	
+	{"anchor":"try"},
+	{"speaker": "ARTS" , "text": "You should try it on I think you'd look great"},
+	{"choices":
+		[
+			{"text": "Oh I don't know...","goto":"fun"},
+			{"text": "Sure!","goto":"change"},
+			{"text": "I'm not your barbie doll.","goto":"object", "affection":{"ARTS":-1}}
+		]
+		},
+	{"anchor":"fun"},
+	{"speaker": "ARTS" , "text": "Come on it'll be fun!"},
+	{"goto":"change"},
+	
+	{"anchor":"change"},
+	{"speaker": "ARTS" , "text": "*You step out of the changing room in the sweater*"},
+	{"speaker": "ARTS" , "text": "You look...amazing."},
+	{"choices":
+		[
+			{"text": "*blushes* Thanks...","goto":"like"},
+			{"text": "All thanks to you :)","goto":"like"},
+		]
+		},
+	{"anchor":"like"},
+	{"speaker": "ARTS" , "text": "I've been meaning to tell you this for while..."},
+	{"choices":
+		[
+			{"text": "What are you talking about?","goto":"question"},
+			{"text": "I don't like you.","goto":"reject"},
+		]
+		},
+	{"anchor":"question"},
+	{"speaker": "ARTS" , "text": "I-I like you!"},
+	{"choices":
+		[
+			{"text": "Me too <3","goto":"accept", "affection":{"ARTS":1}},
+			{"text": "Oh...","goto":"reject", "affection":{"ARTS":-1}},
+		]
+		},
+	{"anchor":"reject"},
+	{"speaker": "ARTS" , "text": "Oh sorry, I thought our queer platonic relationship was maybe... queer romantic..."},
+	{"Home Screen": "UW_Map", "transition":"fade"},
+	
+	{"anchor":"accept"},
+	{"speaker": "ARTS" , "text": "Oh my god...Oh my god."},
+	{"Letter Screen": "arts", "transition":"fade"}
 ]

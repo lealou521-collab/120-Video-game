@@ -57,17 +57,9 @@
 
   {"anchor": "heart_end"},
   {"speaker": "MATH", "text": "*Brightens up, tossing his keys into his backpack* Awesome. Come on, let's head out before the rush gets to the exit."},
-  {"goto": "end"},
+  {"Letter Screen":"math", "transition":"fade"},
 
   {"anchor": "end"},
   {"speaker": "MATH", "text": "*Slings his bag over his shoulder, walking with you toward the exit as the lounge chatter fades behind you*"},
-  {"choices": [
-	{"text": "Home Screen", "goto": "Map"},
-	{"text": "Continue", "goto": "Continue"}
-  ]},
-  {"anchor": "Map"},
   {"Home Screen": "UW_Map", "transition": "fade"},
-
-  {"anchor": "Continue"},
-  {"next_scene": "epilogue", "transition": "fade", "building": "MC"}
 ]
