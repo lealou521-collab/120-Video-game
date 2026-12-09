@@ -69,7 +69,7 @@
   {"choices": [
 	{"text": "See you around! Good luck with game night.", "goto": "normal_bye"},
 	{"text": "Save me a seat tonight! I'm holding you to that :)", "goto": "heart_bye", "affection": {"MATH": 1}},
-	{"text": "Walk in with him to help drop off the boxes.", "goto": "heart_bye", "affection": {"MATH": 1}}
+	{"text": "*Walk in with him to help drop off the boxes.*", "goto": "heart_bye", "affection": {"MATH": 1}}
   ]},
 
   {"anchor": "normal_bye"},

@@ -14,7 +14,6 @@
   {"speaker": "MATH", "text": "What floor?"},
   {"choices": [
 	{"text": "Floor 3, it's already pressed :)", "goto": "floor3"},
-	{"text": "Floor 4", "goto": "floor4"},
 	{"text": "Floor 5", "goto": "floor5"},
 	{"text": "Floor 6", "goto": "pure_math_q"}
   ]},
@@ -46,10 +45,6 @@
 
   {"anchor": "thanks_anyway"},
   {"speaker": "MATH", "text": "Sorry, I get carried away! Good luck finding it though."},
-  {"goto": "end"},
-
-  {"anchor": "floor4"},
-  {"speaker": "MATH", "text": "Ah lecture, good luck :)"},
   {"goto": "end"},
 
   {"anchor": "floor5"},
