@@ -17,7 +17,7 @@
 		},
 		
 	{"anchor": "tap"},
-	{"speaker": "SCI", "text": "Oh! Y/N hey! Glad you made it!"},
+	{"speaker": "SCI", "text": "Oh! Hey! Glad you made it!"},
 	{"speaker": "SCI", "text": "Didn't notice you for a minute there, I was blasting my music"},
 	{"choices": 
 		[
@@ -192,7 +192,7 @@
 	{"goto": "end"},
 	
 	{"anchor" : "end"},
-	{"speaker": "SCI", "text": "It was nice catching up with you Y/N, I really have to study for this huge test I have in a few days though."},
+	{"speaker": "SCI", "text": "It was nice catching up with you, I really have to study for this huge test I have in a few days though."},
 	{"speaker": "SCI", "text": "I'd like to spend more time with you though!"},
 	{"choices":
 		[
@@ -205,7 +205,7 @@
 	{"next_scene":"visit_3", "transition": "fade", "building": "DC"},
 	
 	{"anchor" : "end"},
-	{"speaker": "SCI", "text": "It was nice catching up with you Y/N, I really have to study for this huge test I have in a few days though."},
+	{"speaker": "SCI", "text": "It was nice catching up with you, I really have to study for this huge test I have in a few days though."},
 	{"choices": 
 		[
 			{"text": "Home Screen", "goto": "Map"}
